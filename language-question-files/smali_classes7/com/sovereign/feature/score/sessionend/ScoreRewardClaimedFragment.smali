@@ -1,0 +1,165 @@
+.class public final Lcom/sovereign/feature/score/sessionend/ScoreRewardClaimedFragment;
+.super Lcom/sovereign/feature/score/sessionend/Hilt_ScoreRewardClaimedFragment;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/sovereign/feature/score/sessionend/Hilt_ScoreRewardClaimedFragment<",
+        "Lkjg;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public e:Lly00;
+
+.field public final f:Landroidx/lifecycle/ViewModelLazy;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 6
+
+    sget-object v0, Lusz;->b:Lusz;
+
+    invoke-direct {p0}, Lcom/sovereign/feature/score/sessionend/Hilt_ScoreRewardClaimedFragment;-><init>()V
+
+    new-instance v0, Ltsz;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p0, v1}, Ltsz;-><init>(Ljava/lang/Object;I)V
+
+    new-instance v1, Lqiz;
+
+    const/16 v2, 0x11
+
+    invoke-direct {v1, v2, p0, v0}, Lqiz;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    new-instance v0, Lriz;
+
+    const/16 v2, 0x1a
+
+    invoke-direct {v0, p0, v2}, Lriz;-><init>(Ljava/lang/Object;I)V
+
+    sget-object v2, Lkotlin/LazyThreadSafetyMode;->NONE:Lkotlin/LazyThreadSafetyMode;
+
+    new-instance v3, Lriz;
+
+    const/16 v4, 0x1b
+
+    invoke-direct {v3, v0, v4}, Lriz;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v2, v3}, Lkotlin/a;->a(Lkotlin/LazyThreadSafetyMode;Lkotlin/jvm/functions/Function0;)Lqvl;
+
+    move-result-object v0
+
+    const-class v2, Lctz;
+
+    invoke-static {v2}, Llfx;->a(Ljava/lang/Class;)Ld77;
+
+    move-result-object v2
+
+    new-instance v3, Lq6z;
+
+    const/16 v4, 0x13
+
+    invoke-direct {v3, v0, v4}, Lq6z;-><init>(Lqvl;I)V
+
+    new-instance v4, Lriz;
+
+    const/16 v5, 0x1c
+
+    invoke-direct {v4, v1, v0, v5}, Lriz;-><init>(Lkotlin/jvm/functions/Function0;Ljava/lang/Object;I)V
+
+    new-instance v1, Lqiz;
+
+    const/16 v5, 0x12
+
+    invoke-direct {v1, v5, p0, v0}, Lqiz;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    new-instance v0, Landroidx/lifecycle/ViewModelLazy;
+
+    invoke-direct {v0, v2, v3, v1, v4}, Landroidx/lifecycle/ViewModelLazy;-><init>(Lkotlin/reflect/KClass;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+
+    iput-object v0, p0, Lcom/sovereign/feature/score/sessionend/ScoreRewardClaimedFragment;->f:Landroidx/lifecycle/ViewModelLazy;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onViewCreated(Lnha0;Landroid/os/Bundle;)V
+    .locals 5
+
+    check-cast p1, Lkjg;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget-object p2, p0, Lcom/sovereign/feature/score/sessionend/ScoreRewardClaimedFragment;->e:Lly00;
+
+    const/4 v0, 0x1
+
+    const/4 v0, 0x0
+
+    if-eqz p2, :cond_0
+
+    iget-object v1, p1, Lkjg;->b:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v1}, Landroid/view/View;->getId()I
+
+    move-result v1
+
+    invoke-virtual {p2, v1}, Lly00;->b(I)Lo310;
+
+    move-result-object p2
+
+    iget-object v1, p0, Lcom/sovereign/feature/score/sessionend/ScoreRewardClaimedFragment;->f:Landroidx/lifecycle/ViewModelLazy;
+
+    invoke-interface {v1}, Lqvl;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lctz;
+
+    iget-object v2, v1, Lctz;->q:Ldo7;
+
+    new-instance v3, Lv9s;
+
+    const/4 v4, 0x5
+
+    invoke-direct {v3, p2, v4}, Lv9s;-><init>(Lo310;I)V
+
+    invoke-interface {p0, v2, v0, v3}, Ljar;->whileStarted(Lohf;Ljava/lang/String;Lqqh;)V
+
+    iget-object p2, v1, Lctz;->r:Lxp7;
+
+    new-instance v2, Ltsz;
+
+    const/4 v3, 0x1
+
+    const/4 v3, 0x0
+
+    invoke-direct {v2, p1, v3}, Ltsz;-><init>(Ljava/lang/Object;I)V
+
+    invoke-interface {p0, p2, v0, v2}, Ljar;->whileStarted(Lohf;Ljava/lang/String;Lqqh;)V
+
+    new-instance p0, Lqhy;
+
+    const/16 p1, 0x12
+
+    invoke-direct {p0, v1, p1}, Lqhy;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v1, p0}, Lvz2;->D0(Lkotlin/jvm/functions/Function0;)V
+
+    return-void
+
+    :cond_0
+    const-string p0, "sessionEndFragmentHelper"
+
+    invoke-static {p0}, Lszk;->x(Ljava/lang/String;)V
+
+    throw v0
+.end method

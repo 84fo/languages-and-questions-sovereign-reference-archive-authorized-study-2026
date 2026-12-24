@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sovereign.session.challenges.ChallengeTableView android:id="@id/tableContent" android:background="@drawable/challenge_table_rounded_stroke" android:layout_width="match_parent" android:layout_height="wrap_content" android:stretchColumns="*" android:shrinkColumns="*" />
+    <View android:background="@drawable/challenge_table_rounded_stroke" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/tableContent" app:layout_constraintEnd_toEndOf="@id/tableContent" app:layout_constraintStart_toStartOf="@id/tableContent" app:layout_constraintTop_toTopOf="@id/tableContent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

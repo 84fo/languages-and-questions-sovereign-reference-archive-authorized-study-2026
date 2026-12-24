@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="57.0dp" android:width="70.0dp" android:viewportWidth="70.0" android:viewportHeight="57.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="?mathMatchPracticeIconBackgroundColor" android:pathData="M17,28.003C17,18.905 24.93,11.305 35,11.305C45.07,11.305 53,18.905 53,28.003C53,37.099 45.07,44.7 35,44.7C24.93,44.7 17,37.099 17,28.003Z" android:strokeColor="?mathMatchPracticeIconOuterColor" android:strokeWidth="4.0" />
+    <path android:fillColor="?mathMatchPracticeIconInnerColor" android:pathData="M35.986,32.802C38.246,32.802 40.134,31.105 40.134,28.946C40.134,26.788 38.246,25.091 35.986,25.091C35.443,25.091 34.923,25.188 34.445,25.366L29.977,21.084C29.318,20.452 28.239,20.434 27.559,21.044L27.519,21.079C26.828,21.698 26.811,22.728 27.48,23.369L32.045,27.743C31.911,28.122 31.839,28.526 31.839,28.946C31.839,31.105 33.726,32.802 35.986,32.802Z" android:strokeAlpha="0.4" />
+</vector>

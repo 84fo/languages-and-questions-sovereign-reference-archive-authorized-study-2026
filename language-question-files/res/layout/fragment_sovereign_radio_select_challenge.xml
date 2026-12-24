@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/sovereign_radio_border_drawable" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sovereign.core.text.JuicyTransliterableTextView android:id="@id/prompt" android:layout_marginTop="@dimen/sovereignSpacing24" android:layout_marginBottom="@dimen/sovereignSpacing24" android:textAlignment="center" style="@style/H2" />
+</LinearLayout>

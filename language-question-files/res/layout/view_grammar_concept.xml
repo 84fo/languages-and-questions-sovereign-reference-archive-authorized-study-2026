@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/grammarConceptBorder" android:background="@color/juicySwan" android:layout_width="0.0dp" android:layout_height="@dimen/juicyStrokeWidth1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/grammarConceptContainer" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/grammarConceptContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="@dimen/sovereignSpacing24">
+        <com.sovereign.core.design.juicy.ui.JuicyTextView android:textColor="@color/juicyEel" android:id="@id/grammarConceptTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sovereignSpacing16" app:layout_constraintStart_toStartOf="parent" style="@style/H2" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/caret" android:layout_width="wrap_content" android:layout_height="0.0dp" android:src="@drawable/section_menu" android:layout_marginEnd="@dimen/sovereignSpacing16" app:layout_constraintEnd_toEndOf="@id/grammarConceptTitle" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/grammarConceptContentRecyclerView" android:paddingBottom="@dimen/sovereignSpacing16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="@dimen/sovereignSpacing24" app:layout_constraintTop_toBottomOf="@id/grammarConceptTitle" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

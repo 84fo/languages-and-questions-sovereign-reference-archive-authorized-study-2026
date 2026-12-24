@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/startGuideline" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.15" />
+    <com.sovereign.onboarding.WelcomeSovereignTopView android:id="@id/welcomeSovereign" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/startGuideline" />
+    <FrameLayout android:id="@id/buttonsContainer" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sovereignSpacing16" app:layout_constraintBottom_toTopOf="@id/systemNavigationBarTop" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <include layout="@layout/system_bar_guidelines" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/roleplay_topic_background_gradient" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sovereign.core.design.juicy.ui.JuicyTextView android:textStyle="bold" android:textColor="@color/juicyWhite" android:id="@id/title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sovereignSpacing16" android:layout_marginEnd="@dimen/sovereignSpacing16" android:hyphenationFrequency="full" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/characterImage" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/H1" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/characterImage" android:layout_width="150.0dp" android:layout_height="150.0dp" android:scaleType="fitEnd" android:layout_marginEnd="@dimen/sovereignSpacing32" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/container" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/icon" android:layout_width="20.0dp" android:layout_height="16.0dp" app:srcCompat="@drawable/challenge_timer" />
+    <com.sovereign.core.design.juicy.ui.JuicyTextTimerView android:gravity="center_vertical" android:id="@id/textView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" app:autoSizeMinTextSize="@dimen/juicyAutoSizeMinTextSize" app:autoSizeTextType="uniform" style="@style/LabelMedium" />
+</LinearLayout>

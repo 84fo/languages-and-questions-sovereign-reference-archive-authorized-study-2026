@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/sovereignSpacing24"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sovereign.core.design.juicy.ui.JuicyTextView android:id="@id/sectionName" android:paddingTop="@dimen/sovereignSpacing16" android:paddingBottom="@dimen/sovereignSpacing16" style="@style/H1" />
+</FrameLayout>

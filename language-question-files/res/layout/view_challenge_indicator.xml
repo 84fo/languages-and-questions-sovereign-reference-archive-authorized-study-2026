@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/indicator" android:layout_width="@dimen/indicatorImageSize" android:layout_height="@dimen/indicatorImageSize" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.sovereign.core.animation.view.lottie.LottieAnimationWrapperView android:id="@id/juicyBoostIndicatorContainer" android:layout_width="28.0dp" android:layout_height="28.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.sovereign.core.rive.RiveWrapperView2 android:id="@id/new_word_indicator_rive" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="40.0dp" app:allowFallback="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <FrameLayout android:id="@id/amp_up_rive_container" android:visibility="gone" android:clipChildren="false" android:layout_width="40.0dp" android:layout_height="40.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.sovereign.core.rive.RiveWrapperView2 android:id="@id/new_word_indicator_amp_up_rive" android:layout_width="wrap_content" android:layout_height="wrap_content" app:allowFallback="false" />
+    </FrameLayout>
+    <com.sovereign.core.design.juicy.ui.JuicyTextView android:textSize="15.0sp" android:textStyle="bold" android:id="@id/label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAllCaps="true" android:layout_marginStart="@dimen/sovereignSpacing8" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/indicator" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/words_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sovereignSpacing8" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/indicator" app:layout_constraintTop_toTopOf="parent" />
+</merge>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/delegate" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="start|top" android:id="@id/sparkleTopStart" android:visibility="gone" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginTop="-6.0dp" android:scaleX="0.0" android:scaleY="0.0" android:layout_marginStart="-6.0dp" app:srcCompat="@drawable/atomic_delight_sparkle" />
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end|bottom" android:id="@id/sparkleBottomEnd" android:visibility="gone" android:layout_width="8.0dp" android:layout_height="8.0dp" android:layout_marginBottom="-4.0dp" android:scaleX="0.0" android:scaleY="0.0" android:layout_marginEnd="-4.0dp" app:srcCompat="@drawable/atomic_delight_sparkle" />
+    </FrameLayout>
+    <com.sovereign.core.design.juicy.challenge.ButtonSparklesViewStub android:id="@id/buttonSparklesViewStub" android:layout_width="match_parent" android:layout_height="match_parent" />
+</merge>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gradient android:angle="0.0" android:type="radial" android:centerX="86.85" android:centerY="129.39" android:gradientRadius="9.41"
+  xmlns:aapt="http://schemas.android.com/aapt" xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="#0059deda" android:offset="0.73" />
+    <item android:color="#ff59deda" android:offset="1.0" />
+</gradient>

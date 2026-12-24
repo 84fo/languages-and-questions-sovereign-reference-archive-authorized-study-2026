@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/maxStickyBlack" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sovereign.core.sessionend.ui.sessioncomplete.SessionCompleteAnimationView android:id="@id/sessionCompleteAnimationView" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/systemStatusBarBottom" />
+    <com.sovereign.core.design.juicy.ui.JuicyButton android:id="@id/continueButton" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/juicyLength1" android:text="@string/button_continue" android:layout_marginStart="@dimen/juicyLength1" android:layout_marginEnd="@dimen/juicyLength1" app:layout_constraintBottom_toTopOf="@id/systemNavigationBarTop" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/SolidStickyMaxPrimaryButton" />
+    <include layout="@layout/system_bar_guidelines" />
+</androidx.constraintlayout.widget.ConstraintLayout>

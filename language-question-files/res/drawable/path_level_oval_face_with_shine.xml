@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="57.0dp" android:width="70.0dp">
+        <shape android:dither="true" android:shape="oval">
+            <solid android:color="?faceColor" />
+        </shape>
+    </item>
+    <item android:gravity="left|top" android:drawable="@drawable/path_level_oval_shine" android:left="6.0dp" android:top="5.0dp" />
+</layer-list>

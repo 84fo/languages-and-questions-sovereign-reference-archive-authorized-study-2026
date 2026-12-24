@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="36.0dp" android:width="61.0dp" android:viewportWidth="61.0" android:viewportHeight="36.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="?licensedSongShineColor" android:pathData="M31,36C43.15,36 53,27.941 53,18C53,8.059 43.15,0 31,0C18.85,0 9,8.059 9,18C9,27.941 18.85,36 31,36ZM31,24C34.866,24 38,21.314 38,18C38,14.686 34.866,12 31,12C27.134,12 24,14.686 24,18C24,21.314 27.134,24 31,24Z" android:fillAlpha="0.7" android:fillType="evenOdd" />
+    <path android:fillColor="?licensedSongShineColor" android:pathData="M28.5,18a2.5,2 0,1 0,5 0a2.5,2 0,1 0,-5 0z" />
+    <path android:fillColor="?licensedSongShineColor" android:pathData="M47.14,15.741C45.916,10.732 41.312,6.734 35.379,5.442L32.853,12.213C35.516,12.838 37.546,14.777 37.933,17.167L47.14,15.741Z" />
+    <path android:fillColor="?licensedSongShineColor" android:pathData="M26.422,31.217L29.191,23.797C26.358,23.149 24.232,21.016 24.018,18.431L15.088,19.814C15.77,25.212 20.328,29.658 26.422,31.217Z" android:fillType="evenOdd" />
+    <path android:fillColor="?licensedSongTonearmColor" android:pathData="M58.732,8.921C59.291,9.533 59.247,10.482 58.635,11.04L46.073,22.495C45.461,23.053 44.512,23.009 43.954,22.397C43.396,21.785 43.44,20.836 44.052,20.278L56.613,8.823C57.225,8.265 58.174,8.309 58.732,8.921Z" android:fillType="evenOdd" />
+    <path android:fillColor="?licensedSongStylusColor" android:pathData="M45.16,19.267L47.181,21.484A2,2 55.901,0 1,47.051 24.309L45.573,25.657A2,2 78.69,0 1,42.748 25.526L40.727,23.31A2,2 113.693,0 1,40.857 20.484L42.335,19.137A2,2 84.271,0 1,45.16 19.267z" />
+    <path android:fillColor="?licensedSongShineColor" android:pathData="M57.075,10.432m-2.358,-2.586a3.5,3.5 107.993,1 1,4.717 5.172a3.5,3.5 107.993,1 1,-4.717 -5.172" />
+</vector>

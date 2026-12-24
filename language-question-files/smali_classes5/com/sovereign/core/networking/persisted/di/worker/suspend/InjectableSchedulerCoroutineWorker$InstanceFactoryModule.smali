@@ -1,0 +1,26 @@
+.class public interface abstract Lcom/sovereign/core/networking/persisted/di/worker/suspend/InjectableSchedulerCoroutineWorker$InstanceFactoryModule;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/sovereign/core/networking/persisted/di/worker/suspend/InjectableSchedulerCoroutineWorker;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "InstanceFactoryModule"
+.end annotation
+
+
+# virtual methods
+.method public abstract bindInstanceFactory(Lcom/sovereign/core/networking/persisted/di/worker/suspend/InjectableSchedulerCoroutineWorker$InstanceFactory;)Ljlc;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/sovereign/core/networking/persisted/di/worker/suspend/InjectableSchedulerCoroutineWorker$InstanceFactory;",
+            ")",
+            "Ljlc;"
+        }
+    .end annotation
+.end method

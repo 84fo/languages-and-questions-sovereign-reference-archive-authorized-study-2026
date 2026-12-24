@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/juicySnow" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sovereign.core.animation.view.lottie.LottieAnimationView android:id="@id/chestAnimationView" android:layout_width="200.0dp" android:layout_height="250.0dp" android:scaleType="centerCrop" app:layout_constraintBottom_toTopOf="@id/title" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/systemStatusBarBottom" app:layout_constraintVertical_chainStyle="packed" />
+    <com.sovereign.core.design.juicy.ui.JuicyTextView android:gravity="center" android:id="@id/title" android:layout_margin="@dimen/sovereignSpacing16" app:layout_constraintBottom_toTopOf="@id/buttonsContainer" app:layout_constraintTop_toBottomOf="@id/chestAnimationView" style="@style/H1" />
+    <FrameLayout android:id="@id/buttonsContainer" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sovereignSpacing16" app:layout_constraintBottom_toTopOf="@id/systemNavigationBarTop" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <include layout="@layout/system_bar_guidelines" />
+</androidx.constraintlayout.widget.ConstraintLayout>

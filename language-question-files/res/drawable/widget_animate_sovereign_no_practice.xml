@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="820.0dp" android:width="1140.0dp" android:viewportWidth="114.0" android:viewportHeight="82.0"
+  xmlns:aapt="http://schemas.android.com/aapt" xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <clip-path android:pathData="M0,0h114v82h-114z" />
+        <path android:fillColor="@drawable/$widget_animate_sovereign_no_practice__0" android:pathData="M4.44,88.25H105.2C120.03,37.36 119.71,6.77 72.25,13.7C42.88,-6.49 -14.77,-17.25 4.44,88.25Z" />
+        <path android:fillColor="#fdff55" android:pathData="M72.27,13.7C87.64,11.45 98.07,13.15 104.63,18.2C96.51,14.01 83.07,15.1 76.89,17.04C75.77,16.32 73.11,14.33 72.27,13.7Z" />
+        <path android:fillColor="#fdff55" android:pathData="M4.44,88.25C-8.68,16.2 14.05,-1.62 39.14,0.75C17.65,2.98 0.97,24.17 12.64,88.25H4.44Z" />
+        <path android:fillColor="#ace246" android:pathData="M53.67,9.47C62.91,21.2 70.01,38.87 82.66,39.44C89.05,39.72 94.86,31.86 97.31,28.03C98.06,26.84 99.54,26.25 100.58,27.19C101.58,28.1 102.6,29.63 102.75,32.12L103.64,31.34C104.65,30.42 106.26,30.26 107,31.42C108.34,33.49 107.81,36 107.14,37.24C109.9,39.79 109.87,43.5 109.37,46.62C108.86,49.73 106.5,61.72 105,67.07C103.5,72.42 99.93,75.52 96.17,75.43C93.17,75.35 90.04,73.2 88.85,72.14L76.08,71.3C73.29,73.42 65.05,77.83 54.38,78.43C41.05,79.18 34.95,72.52 31.1,68.1C27.25,63.69 21.65,52.47 19.12,38.01C16.58,23.44 26.52,19.03 30.43,18.76C29.51,14.44 31.06,11.79 33.07,10.43C34.77,9.29 36.98,9.71 38.7,10.82C39.84,11.56 41.23,12.62 42.68,14.07C42.4,10.65 44.34,8.64 46.39,7.48C48.89,6.07 51.89,7.21 53.67,9.47Z" />
+        <path android:fillColor="#fdff55" android:pathData="M46.39,7.48C47.46,6.87 48.64,6.74 49.76,6.96C46.7,8.35 48.09,12.3 46.43,13.9C44.83,15.44 43.19,14.74 42.68,14.06C42.4,10.65 44.34,8.64 46.39,7.48Z" />
+        <path android:fillColor="#00000000" android:pathData="M33.22,29.86C31.79,31.56 29.33,35.43 29.19,40.34" android:strokeColor="#80b837" android:strokeWidth="2.0" android:strokeLineCap="round" />
+        <path android:fillColor="#00000000" android:pathData="M70.83,40.68C72.12,41.98 73.89,45.33 74.37,48.49" android:strokeColor="#80b837" android:strokeWidth="2.0" android:strokeLineCap="round" />
+        <path android:name="eyelid_1" android:fillColor="#00000000" android:pathData="M49.31,62.69C52.95,63.41 55.88,63.6 59.76,63.03" android:strokeColor="#80b837" android:strokeWidth="2.0" android:strokeLineCap="round" android:strokeAlpha="1.0" />
+        <path android:fillColor="#fbfffe" android:pathData="M36.13,61.06C34.44,58.44 30.7,51.96 29.25,47.06C50.85,39.32 62.08,53.91 74.48,54.41C74.78,58.56 73.31,62.19 73.31,62.19C57.57,59.89 54.48,54.41 36.13,61.06Z" />
+        <path android:fillColor="#5c320d" android:pathData="M41.76,44.8C52.08,44.88 59.71,49.89 66.94,52.65C67.12,56.48 66.31,58.51 64.66,60.43C58.46,58.84 54.16,57.29 47.51,58.1C44.66,55.04 42.87,48.95 41.76,44.8Z" />
+        <path android:fillColor="@drawable/$widget_animate_sovereign_no_practice__1" android:pathData="M33.07,10.43C33.99,9.82 35.05,9.66 36.1,9.81C34.5,10.6 33.42,14.47 33.81,18.72C33.94,20.11 33.28,21.46 32.02,22.05C27.99,23.93 22.23,27.46 24,37.95C26.14,50.56 28.65,58.69 37.02,67.44C44.14,74.88 52.46,77.62 58.96,77.93C57.5,78.17 55.97,78.34 54.38,78.43C41.05,79.18 34.95,72.52 31.1,68.1C27.25,63.69 21.65,52.46 19.12,38.01C16.58,23.44 26.52,19.03 30.43,18.76C29.51,14.44 31.06,11.79 33.07,10.43Z" />
+        <path android:fillColor="#fbfffe" android:pathData="M105.48,42.12C106.28,43.88 106.72,46.65 104.19,56.5C103.12,60.66 102.17,64.03 100.9,66.4C97.94,71.91 90,71.23 88.96,64.65C88.39,61.02 88.78,56.28 89.35,51.3C89.35,51.3 97.45,49.22 105.48,42.12Z" />
+        <path android:fillColor="#5c320d" android:pathData="M99.92,46.33C99.59,50.8 99.01,56.55 97.47,60.1C96.02,63.44 91.24,64.58 88.73,62.32C88.56,59.09 88.89,55.27 89.35,51.3C89.39,51.29 94.12,50.07 99.92,46.33Z" />
+        <path android:fillColor="#ace246" android:pathData="M48.5,43.5C41.3,41.9 31.83,45.67 28,47L32,41.5L35.5,37.5L66,40L70.5,46L75,54.5C73.33,53.83 68.8,51.3 66,50.5C62.5,49.5 57.5,45.5 48.5,43.5Z" />
+        <path android:name="eyelid_2" android:fillColor="#ace246" android:pathData="M27.5,44.5L50.5,44L75.5,52.5L73.5,63L51.51,59.75L35,62L27.5,44.5Z" android:fillAlpha="0.0" />
+        <path android:name="eyelid_3" android:fillColor="#00000000" android:pathData="M38.5,56C41,58 46.76,60.4 54.5,61C61,61.5 66.5,60.17 69.5,58.67" android:strokeColor="#80b837" android:strokeWidth="3.0" android:strokeLineCap="round" android:strokeAlpha="0.0" />
+        <path android:name="eyelid_4" android:fillColor="#ace246" android:pathData="M87,40L108,41.03L102.88,71H87V40Z" android:fillAlpha="0.0" />
+        <path android:name="eyelid_5" android:fillColor="#00000000" android:pathData="M89.96,60.19C90.5,60.5 92,62.5 96.5,63C100.01,63.39 102.5,62.5 103.5,62" android:strokeColor="#80b837" android:strokeWidth="3.0" android:strokeLineCap="round" android:strokeAlpha="0.0" />
+        <path android:fillColor="#ef8a33" android:pathData="M78.89,78.92C73.35,77.61 73.42,72.79 74.42,69.19C77.79,70.35 86.7,73.63 89.67,74.13C88.1,77.53 83.96,80.11 78.89,78.92Z" />
+        <path android:fillColor="#f5c142" android:pathData="M87.66,75.93C82.77,75.63 78.67,73.98 75.04,70.67C73.95,69.67 73.91,67.98 75,66.98C81.11,61.4 89.7,61.84 91.54,68.49C92.83,73.15 93.38,76.28 87.66,75.93Z" />
+        <path android:fillColor="#00000000" android:pathData="M82.69,66.8C84.33,66.02 86.3,66.51 86.3,66.51" android:strokeColor="#fdf45c" android:strokeWidth="4.0" android:strokeLineCap="round" />
+    </group>
+</vector>

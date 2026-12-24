@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="57.0dp" android:width="70.0dp" android:viewportWidth="70.0" android:viewportHeight="57.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="?sovereignRadioHeadbandColor" android:pathData="M53,34.673C53,30.159 49.418,26.5 45,26.5H42V42.846H45C49.418,42.846 53,39.187 53,34.673Z" />
+    <path android:fillColor="?sovereignRadioHeadbandColor" android:pathData="M17,34.673C17,30.159 20.582,26.5 25,26.5H28V42.846H25C20.582,42.846 17,39.187 17,34.673Z" />
+    <path android:fillColor="?sovereignRadioHeadbandColor" android:pathData="M20,26.667C20,19.332 26.494,13 35,13C43.506,13 50,19.332 50,26.667V32H45.29V35H50H53V32V26.667C53,17.462 44.941,10 35,10C25.059,10 17,17.462 17,26.667V32V35H20H23.836V32H20V26.667Z" android:fillType="evenOdd" />
+    <path android:fillColor="?sovereignRadioIconBaseColor" android:pathData="M22.814,28.543C22.814,26.286 24.644,24.457 26.901,24.457C29.158,24.457 30.987,26.286 30.987,28.543V40.803C30.987,43.06 29.158,44.889 26.901,44.889C24.644,44.889 22.814,43.06 22.814,40.803V28.543Z" />
+    <path android:fillColor="?sovereignRadioIconHighlightColor" android:pathData="M26.216,27.82C26.216,27.03 26.902,26.389 27.749,26.389C28.595,26.389 29.281,27.03 29.281,27.82V32.111C29.281,32.901 28.595,33.541 27.749,33.541C26.902,33.541 26.216,32.901 26.216,32.111V27.82Z" />
+    <path android:fillColor="?sovereignRadioIconBaseColor" android:pathData="M39.16,28.543C39.16,26.286 40.99,24.457 43.247,24.457C45.504,24.457 47.334,26.286 47.334,28.543V40.803C47.334,43.06 45.504,44.889 43.247,44.889C40.99,44.889 39.16,43.06 39.16,40.803V28.543Z" />
+    <path android:fillColor="?sovereignRadioIconHighlightColor" android:pathData="M42.562,27.82C42.562,27.03 43.249,26.389 44.095,26.389C44.941,26.389 45.627,27.03 45.627,27.82V32.111C45.627,32.901 44.941,33.541 44.095,33.541C43.249,33.541 42.562,32.901 42.562,32.111V27.82Z" />
+</vector>

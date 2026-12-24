@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sovereign.core.design.juicy.loading.medium.MediumLoadingIndicatorView android:id="@id/loadingIndicator" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.sovereign.core.monthlychallenge.ui.MonthlyChallengeBadgeCollectionView android:id="@id/monthlyChallengeBadgesView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/sovereignSpacing16" app:layout_constraintBottom_toTopOf="@id/systemNavigationBarTop" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/systemStatusBarBottom" />
+    <include layout="@layout/system_bar_guidelines" />
+</androidx.constraintlayout.widget.ConstraintLayout>

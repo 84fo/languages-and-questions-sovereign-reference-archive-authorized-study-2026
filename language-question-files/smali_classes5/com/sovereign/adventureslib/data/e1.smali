@@ -1,0 +1,18 @@
+.class public final Lcom/sovereign/adventureslib/data/e1;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public final serializer()Lkotlinx/serialization/KSerializer;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lkotlinx/serialization/KSerializer;"
+        }
+    .end annotation
+
+    sget-object p0, Lcom/sovereign/adventureslib/data/d1;->a:Lcom/sovereign/adventureslib/data/d1;
+
+    return-object p0
+.end method

@@ -1,0 +1,133 @@
+.class public final Lcom/sovereign/videocall/data/RequestAssistantReplay;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation runtime Lag00;
+.end annotation
+
+
+# static fields
+.field public static final Companion:Linx;
+
+
+# instance fields
+.field public final a:Lcom/sovereign/videocall/data/Anchor;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Linx;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lcom/sovereign/videocall/data/RequestAssistantReplay;->Companion:Linx;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(ILcom/sovereign/videocall/data/Anchor;)V
+    .locals 2
+
+    and-int/lit8 v0, p1, 0x1
+
+    const/4 v1, 0x1
+
+    if-ne v1, v0, :cond_0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Lcom/sovereign/videocall/data/RequestAssistantReplay;->a:Lcom/sovereign/videocall/data/Anchor;
+
+    return-void
+
+    :cond_0
+    sget-object p0, Lhnx;->a:Lhnx;
+
+    invoke-virtual {p0}, Lhnx;->getDescriptor()Lkotlinx/serialization/descriptors/SerialDescriptor;
+
+    move-result-object p0
+
+    invoke-static {p0, p1, v1}, Lwxp;->J(Lkotlinx/serialization/descriptors/SerialDescriptor;II)V
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of v1, p1, Lcom/sovereign/videocall/data/RequestAssistantReplay;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, Lcom/sovereign/videocall/data/RequestAssistantReplay;
+
+    iget-object p0, p0, Lcom/sovereign/videocall/data/RequestAssistantReplay;->a:Lcom/sovereign/videocall/data/Anchor;
+
+    iget-object p1, p1, Lcom/sovereign/videocall/data/RequestAssistantReplay;->a:Lcom/sovereign/videocall/data/Anchor;
+
+    invoke-static {p0, p1}, Lszk;->i(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_2
+
+    return v2
+
+    :cond_2
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    iget-object p0, p0, Lcom/sovereign/videocall/data/RequestAssistantReplay;->a:Lcom/sovereign/videocall/data/Anchor;
+
+    invoke-virtual {p0}, Lcom/sovereign/videocall/data/Anchor;->hashCode()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "RequestAssistantReplay(anchor="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p0, p0, Lcom/sovereign/videocall/data/RequestAssistantReplay;->a:Lcom/sovereign/videocall/data/Anchor;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p0, ")"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

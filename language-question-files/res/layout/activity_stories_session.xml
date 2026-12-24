@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sovereign.core.ui.SovereignFrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="top" android:orientation="horizontal" android:id="@id/fakeLegendaryStoryHeader" android:padding="@dimen/sovereignSpacing16" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/juicyLengthNegative1">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/storiesLessonQuitButton" android:visibility="visible" android:layout_width="32.0dp" android:layout_height="32.0dp" app:srcCompat="@drawable/close_actionbar" />
+        <com.sovereign.data.session.progressbar.LessonProgressBarAndroidView android:layout_gravity="center_vertical" android:id="@id/storiesLessonProgressBar" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="16.0dp" android:layout_weight="1.0" android:layout_marginStart="@dimen/sovereignSpacing16" android:layout_marginEnd="@dimen/sovereignSpacing16" />
+        <com.sovereign.core.ui.EnergySessionContentView android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/pacingIndicator" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.sovereign.session.LimitedHeartsView android:layout_gravity="center_vertical" android:id="@id/storiesLimitedHeartsView" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sovereignSpacing4" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/storiesSessionFragmentContainer" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.sovereign.core.ui.SovereignFrameLayout>

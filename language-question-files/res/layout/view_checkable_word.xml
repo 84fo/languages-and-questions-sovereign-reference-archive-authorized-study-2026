@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sovereign.session.challenges.hintabletext.SpeakableChallengePrompt android:id="@id/word" android:layout_width="wrap_content" app:layout_constrainedWidth="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/box_unchecked" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Paragraph" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/box_unchecked" android:layout_width="20.0dp" android:layout_height="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/checkbox_unchecked" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/box_checked" android:layout_width="20.0dp" android:layout_height="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/checkbox_checked" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/sparkle" android:layout_width="wrap_content" android:layout_height="0.0dp" android:alpha="0.0" app:layout_constraintBottom_toBottomOf="@id/word" app:layout_constraintEnd_toEndOf="@id/word" app:layout_constraintStart_toStartOf="@id/word" app:layout_constraintTop_toTopOf="@id/word" app:srcCompat="@drawable/sparkles_blue" />
+</merge>

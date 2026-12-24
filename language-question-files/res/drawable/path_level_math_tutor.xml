@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="30.0dp" android:width="33.0dp" android:viewportWidth="33.0" android:viewportHeight="30.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="?mathTutorIconBackgroundColor" android:pathData="M27,0C30.314,0 33,2.686 33,6V17C33,20.314 30.314,23 27,23H15.9L9.346,28.959C8.061,30.127 6,29.215 6,27.479V23C2.686,23 0,20.314 0,17V6C0,2.686 2.686,0 6,0H27Z" />
+    <path android:fillColor="?mathTutorIconStripesColor" android:pathData="M4,13.5C4,12.672 4.672,12 5.5,12H21.5C22.328,12 23,12.672 23,13.5C23,14.328 22.328,15 21.5,15H5.5C4.672,15 4,14.328 4,13.5Z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+    <path android:fillColor="?mathTutorIconStripesColor" android:pathData="M4,7.5C4,6.672 4.672,6 5.5,6H27.5C28.328,6 29,6.672 29,7.5C29,8.328 28.328,9 27.5,9H5.5C4.672,9 4,8.328 4,7.5Z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+</vector>

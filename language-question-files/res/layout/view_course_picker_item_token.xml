@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sovereign.core.design.juicy.ui.CardView android:gravity="start" android:orientation="horizontal" android:id="@id/languageItemCard" android:layout_width="match_parent" android:layout_height="64.0dp" android:layout_marginBottom="@dimen/sovereignSpacing12" app:selectable="true" style="@style/ClickableCard"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/languageFlagImage" android:layout_width="wrap_content" android:layout_height="32.0dp" android:adjustViewBounds="true" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.sovereign.core.design.juicy.ui.JuicyTextView android:textColor="@color/juicyEel" android:gravity="start|center" android:layout_gravity="center_vertical" android:id="@id/languageName" android:layout_width="0.0dp" android:layout_height="match_parent" android:maxLines="1" android:layout_weight="1.0" android:textDirection="locale" android:textAlignment="gravity" android:layout_marginStart="@dimen/sovereignSpacing16" android:layout_marginEnd="@dimen/sovereignSpacing16" style="@style/H2" />
+    </LinearLayout>
+</com.sovereign.core.design.juicy.ui.CardView>

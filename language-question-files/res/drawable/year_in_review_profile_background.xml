@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="60.0dp" android:width="327.0dp" android:viewportWidth="327.0" android:viewportHeight="60.0"
+  xmlns:aapt="http://schemas.android.com/aapt" xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@drawable/$year_in_review_profile_background__0" android:pathData="M0,0h327v60h-327z" />
+</vector>

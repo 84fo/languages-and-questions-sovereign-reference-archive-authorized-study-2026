@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="57.0dp" android:width="70.0dp" android:viewportWidth="70.0" android:viewportHeight="57.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="?videoCallIconBaseColor" android:pathData="M18.505,25C18.503,21.962 20.963,19.5 24.001,19.5H38.001C41.039,19.5 43.503,21.962 43.505,25L43.513,36C43.515,39.038 41.055,41.5 38.017,41.5H24.017C20.98,41.5 18.515,39.038 18.513,36L18.505,25Z" />
+    <path android:fillColor="?videoCallIconBaseColor" android:pathData="M37.918,31.926C36.421,31.07 36.411,28.914 37.901,28.046L48.405,21.921C49.894,21.053 51.766,22.122 51.773,23.847L51.825,36.006C51.833,37.73 49.971,38.816 48.474,37.96L37.918,31.926Z" />
+    <path android:fillColor="?videoCallIconFaceColor" android:pathData="M37.918,27.926C36.421,27.07 36.411,24.914 37.901,24.046L48.405,17.921C49.894,17.053 51.766,18.122 51.773,19.847L51.825,32.006C51.833,33.73 49.971,34.816 48.474,33.96L37.918,27.926Z" />
+    <path android:fillColor="?videoCallIconShadowColor" android:pathData="M37.5,27.62V24.341C37.619,24.232 37.752,24.132 37.901,24.046L45.5,19.615V32.26L37.918,27.925C37.763,27.837 37.623,27.734 37.5,27.62Z" />
+    <path android:fillColor="?videoCallIconFaceColor" android:pathData="M18.504,20C18.502,16.962 20.962,14.5 24,14.5H37C40.038,14.5 42.502,16.962 42.504,20L42.513,32C42.515,35.038 40.055,37.5 37.017,37.5H24.017C20.979,37.5 18.515,35.038 18.513,32L18.504,20Z" />
+</vector>

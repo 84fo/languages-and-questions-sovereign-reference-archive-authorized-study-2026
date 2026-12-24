@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <android.widget.ImageView android:id="@id/backgroundVerticalConstraint" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/widget_square_constraint" android:adjustViewBounds="true" android:layout_centerInParent="true" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignTop="@id/backgroundVerticalConstraint" android:layout_alignBottom="@id/backgroundVerticalConstraint">
+        <android.widget.ImageView android:id="@id/background" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/widget_flex_v2_background" android:scaleType="fitXY" />
+        <LinearLayout android:gravity="center|bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginHorizontal="@dimen/sovereignSpacing16">
+            <LinearLayout android:gravity="center|bottom" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:weightSum="8.0" android:layout_weight="1.0">
+                <android.widget.ImageView android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/widget_streak_unextended" android:adjustViewBounds="true" android:tint="@color/streakWidgetFlexV2Color" android:layout_weight="1.5" />
+                <android.widget.ImageView android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/widget_preview_streak_count" android:adjustViewBounds="true" android:tint="@color/streakWidgetFlexV2Color" android:layout_weight="3.0" />
+            </LinearLayout>
+            <android.widget.ImageView android:id="@id/loadingIcon" android:layout_width="wrap_content" android:layout_height="0.0dp" android:src="@drawable/widget_flex_v2" android:adjustViewBounds="true" android:layout_weight="1.0" />
+        </LinearLayout>
+    </FrameLayout>
+</RelativeLayout>

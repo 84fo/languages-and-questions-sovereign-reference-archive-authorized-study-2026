@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gradient android:angle="0.0" android:type="linear" android:startX="149.5" android:startY="190.95" android:endX="12.91" android:endY="80.27"
+  xmlns:aapt="http://schemas.android.com/aapt" xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="?unitTrophyLightBeamGradientStartColor" android:offset="0.0" />
+    <item android:color="?unitTrophyLightBeamGradientEndColor" android:offset="1.0" />
+</gradient>

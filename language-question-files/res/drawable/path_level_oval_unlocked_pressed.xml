@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="?levelOvalFaceBackground" android:top="@dimen/sovereignSpacing8" />
+    <item android:height="57.0dp" android:width="70.0dp" android:top="@dimen/sovereignSpacing8">
+        <shape android:shape="oval">
+            <stroke android:width="2.0dp" android:color="?faceOutlineColor" />
+        </shape>
+    </item>
+</layer-list>

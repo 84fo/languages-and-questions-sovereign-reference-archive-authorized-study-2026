@@ -1,0 +1,146 @@
+.class abstract enum Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+.super Ljava/lang/Enum;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4409
+    name = "Last7QuickPreset"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final synthetic $VALUES:[Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+
+.field public static final enum ALL_EXTENDED:Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+
+.field public static final enum BOOKENDS_EXT_MIDDLE_FROZEN:Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+
+.field public static final enum SIX_EXT_YESTERDAY_FROZEN:Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+
+.field public static final synthetic a:Lsbd;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 8
+
+    new-instance v0, Lcom/sovereign/feature/debug/streak/b;
+
+    const-string v1, "ALL_EXTENDED"
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v1, v2, v3}, Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;-><init>(Ljava/lang/String;ILuya;)V
+
+    sput-object v0, Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;->ALL_EXTENDED:Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+
+    new-instance v1, Lcom/sovereign/feature/debug/streak/d;
+
+    const-string v4, "SIX_EXT_YESTERDAY_FROZEN"
+
+    const/4 v5, 0x1
+
+    invoke-direct {v1, v4, v5, v3}, Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;-><init>(Ljava/lang/String;ILuya;)V
+
+    sput-object v1, Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;->SIX_EXT_YESTERDAY_FROZEN:Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+
+    new-instance v4, Lcom/sovereign/feature/debug/streak/c;
+
+    const-string v6, "BOOKENDS_EXT_MIDDLE_FROZEN"
+
+    const/4 v7, 0x2
+
+    invoke-direct {v4, v6, v7, v3}, Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;-><init>(Ljava/lang/String;ILuya;)V
+
+    sput-object v4, Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;->BOOKENDS_EXT_MIDDLE_FROZEN:Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+
+    const/4 v3, 0x3
+
+    new-array v3, v3, [Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+
+    aput-object v0, v3, v2
+
+    aput-object v1, v3, v5
+
+    aput-object v4, v3, v7
+
+    sput-object v3, Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;->$VALUES:[Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+
+    new-instance v0, Lsbd;
+
+    invoke-direct {v0, v3}, Lsbd;-><init>([Ljava/lang/Enum;)V
+
+    sput-object v0, Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;->a:Lsbd;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;ILuya;)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+.method public static getEntries()Lrbd;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lrbd;"
+        }
+    .end annotation
+
+    sget-object v0, Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;->a:Lsbd;
+
+    return-object v0
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+    .locals 1
+
+    const-class v0, Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+
+    return-object p0
+.end method
+
+.method public static values()[Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+    .locals 1
+
+    sget-object v0, Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;->$VALUES:[Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Lcom/sovereign/feature/debug/streak/OverrideStreakDataDebugViewModel$Last7QuickPreset;
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public abstract stateForDate(Ljava/time/LocalDate;Ljava/time/LocalDate;)Lcom/sovereign/data/debug/streak/overrides/DebugStreakDayState;
+.end method

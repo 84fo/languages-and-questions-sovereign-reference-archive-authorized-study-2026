@@ -1,0 +1,21 @@
+.class public final synthetic Lcom/sovereign/data/familyplan/c;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 1
+
+    sget-object p0, Lcom/sovereign/data/familyplan/SuggestedFamilyPlanMemberLocalDataSource$SuggestionHistoryData;->Companion:Lvg60;
+
+    new-instance p0, Lm6t;
+
+    sget-object v0, Ldyn;->a:Ldyn;
+
+    invoke-direct {p0, v0}, Lm6t;-><init>(Lkotlinx/serialization/KSerializer;)V
+
+    return-object p0
+.end method

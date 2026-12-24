@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/leaguesSessionEndPromotion" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sovereign.core.common.compose.SovereignComposeView2 android:id="@id/composeView" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toTopOf="@id/buttonsContainer" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/systemStatusBarBottom" />
+    <FrameLayout android:id="@id/buttonsContainer" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sovereignSpacing8" app:layout_constraintBottom_toTopOf="@id/systemNavigationBarTop" />
+    <include layout="@layout/system_bar_guidelines" />
+</androidx.constraintlayout.widget.ConstraintLayout>

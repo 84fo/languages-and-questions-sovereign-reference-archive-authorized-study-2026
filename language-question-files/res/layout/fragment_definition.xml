@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:id="@id/lessonScroll" android:paddingTop="2.0dp" android:clipChildren="true" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/lessonContent" android:clipChildren="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.sovereign.core.ui.ChallengeHeaderView android:id="@id/header" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sovereignSpacing16" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <com.sovereign.core.character.SpeakingCharacterView android:id="@id/character" android:padding="0.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sovereignSpacing16" android:minHeight="@dimen/sovereignSpacing40" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/header">
+                <com.sovereign.session.challenges.hintabletext.SpeakableChallengePrompt android:id="@id/definitionPrompt" android:paddingTop="@dimen/sovereignSpacing4" android:paddingBottom="@dimen/sovereignSpacing4" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/sovereignSpacing40" />
+            </com.sovereign.core.character.SpeakingCharacterView>
+            <View android:id="@id/characterBottomLine" android:background="@color/juicySwan" android:layout_width="0.0dp" android:layout_height="2.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/character" />
+            <com.sovereign.session.challenges.FormOptionsScrollView android:id="@id/optionsContainer" android:focusable="false" android:layout_width="0.0dp" android:layout_height="wrap_content" android:fillViewport="true" android:layout_marginVertical="@dimen/sovereignSpacing24" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/characterBottomLine" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+    <View android:id="@id/scrollLine" android:background="@color/juicySwan" android:visibility="gone" android:layout_width="match_parent" android:layout_height="2.0dp" android:layout_marginStart="@dimen/juicyLengthNegative1" android:layout_marginEnd="@dimen/juicyLengthNegative1" />
+</FrameLayout>

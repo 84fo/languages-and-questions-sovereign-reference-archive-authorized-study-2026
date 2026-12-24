@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sovereign.core.design.juicy.ui.JuicyTextView android:ellipsize="end" android:gravity="start" android:layout_gravity="start" android:padding="@dimen/sovereignSpacing16" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="300.0dp" android:maxLines="4" app:autoSizeTextType="none" app:trimViewSize="true" style="@style/BodySpacious"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

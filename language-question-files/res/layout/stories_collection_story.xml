@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sovereignSpacing16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sovereign.core.design.juicy.ui.CardView android:id="@id/card" android:padding="0.0dp" android:clipChildren="false" android:layout_width="113.0dp" android:layout_height="120.0dp" android:paddingStart="0.0dp" android:paddingEnd="0.0dp" app:borderWidth="0.0dp" app:cornerRadius="17.0dp" style="@style/ClickableCard">
+        <com.sovereign.core.svg.SovereignSvgImageView android:id="@id/image" android:paddingBottom="@dimen/sovereignSpacing12" android:layout_width="135.0dp" android:layout_height="135.0dp" android:scaleType="centerCrop" />
+    </com.sovereign.core.design.juicy.ui.CardView>
+    <com.sovereign.core.design.juicy.ui.JuicyTextView android:textStyle="bold" android:textColor="@color/juicyEel" android:gravity="center_horizontal" android:id="@id/title" android:layout_marginTop="@dimen/sovereignSpacing16" android:lineSpacingMultiplier="1.0" android:layout_marginStart="@dimen/sovereignSpacing8" android:layout_marginEnd="@dimen/sovereignSpacing8" style="@style/Caption2" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gradient android:angle="0.0" android:type="linear" android:startX="44.75" android:startY="52.76" android:endX="44.75" android:endY="93.62"
+  xmlns:aapt="http://schemas.android.com/aapt" xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/achievementLockedGradientStart" android:offset="0.0" />
+    <item android:color="@color/achievementLockedGradientEnd" android:offset="1.0" />
+</gradient>

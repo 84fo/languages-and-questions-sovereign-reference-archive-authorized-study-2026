@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/juicySnow" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sovereign.onboarding.WelcomeSovereignSideView android:id="@id/welcomeSovereign" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollRoot" android:layout_width="0.0dp" android:layout_height="0.0dp" android:fillViewport="true" android:overScrollMode="never" android:layout_marginHorizontal="@dimen/sovereignSpacing16" app:layout_constraintBottom_toTopOf="@id/buttonsContainer" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/welcomeSovereign">
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/contentLayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.sovereign.onboarding.WelcomeForkOptionView android:id="@id/currentCourseButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sovereignSpacing8" android:layout_marginHorizontal="16.0dp" />
+            <com.sovereign.onboarding.WelcomeForkOptionView android:id="@id/newCourseButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sovereignSpacing8" android:layout_marginHorizontal="16.0dp" />
+            <com.sovereign.onboarding.WelcomeForkOptionView android:id="@id/nubjectCourseButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sovereignSpacing8" android:layout_marginHorizontal="16.0dp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <com.sovereign.onboarding.OnboardingButtonsView android:id="@id/buttonsContainer" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

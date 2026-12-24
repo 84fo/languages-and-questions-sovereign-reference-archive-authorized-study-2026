@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sovereign.core.ui.ChallengeHeaderView android:id="@id/header" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <com.sovereign.core.character.SpeakingCharacterView android:id="@id/character" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sovereignSpacing16" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/header">
+        <com.sovereign.session.challenges.hintabletext.SpeakableChallengePrompt android:id="@id/translatePrompt" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.sovereign.core.character.SpeakingCharacterView>
+    <com.sovereign.core.ui.StarterInputUnderlinedView android:id="@id/textInput" android:background="@drawable/text_area_background_rounded" android:clipChildren="true" android:clipToPadding="true" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginBottom="@dimen/sovereignSpacing16" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHeight_max="140.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/character" app:layout_constraintVertical_bias="0.0" app:layout_goneMarginBottom="0.0dp" />
+    <com.sovereign.session.challenges.HideForKeyboardAnimationConstraintHelper android:id="@id/headerHideForKeyboardHelper" android:layout_width="wrap_content" android:layout_height="wrap_content" app:view_type="FragmentHeader" />
+</androidx.constraintlayout.widget.ConstraintLayout>

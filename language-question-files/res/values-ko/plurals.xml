@@ -1,0 +1,2925 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_gift_for_you_enjoy_spannum_free_dayspan_of_max_family_plan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"회원님을 위한 선물이에요! 맥스 패밀리 요금제 &lt;span>{{num:num:1d}}일 무료 체험&lt;/span>을 즐겁게 이용하세요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="a_new_perfect_streak_is_strongnum_days_awaystrong">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"새로운 완벽한 연속 학습까지 &lt;strong>{{num:num:1d}}일 남았어요!&lt;/strong>\"}}}}</item>
+    </plurals>
+    <plurals name="a_new_strongperfect_streakstrong_is_num_days_away">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"새로운 &lt;strong>완벽한 연속 학습&lt;/strong>까지 {{num:num:1d}}일 남았어요!\"}}}}</item>
+    </plurals>
+    <plurals name="accept_up_to_num_inviteaccept_up_to_num_invitesnum">
+        <item quantity="other">초대를 최대 {{num:num:1d}}건까지 수락하세요</item>
+    </plurals>
+    <plurals name="add_a_friend_quest_reward_xp_boost_description_days">
+        <item quantity="other">15분 동안 XP가 두 배! 사용 기한이 &lt;strong>{{num:num:1d}}일&lt;/strong> 남았습니다.</item>
+    </plurals>
+    <plurals name="add_a_friend_quest_reward_xp_boost_description_hours">
+        <item quantity="other">15분 동안 XP가 두 배! 사용 기한이 &lt;strong>{{num:num:1d}}시간&lt;/strong> 남았습니다.</item>
+    </plurals>
+    <plurals name="add_a_friend_quest_reward_xp_boost_description_minutes">
+        <item quantity="other">15분 동안 XP가 두 배! 사용 기한이 &lt;strong>{{num:num:1d}}분&lt;/strong> 남았습니다.</item>
+    </plurals>
+    <plurals name="add_a_friend_quest_reward_xp_boost_description_seconds">
+        <item quantity="other">15분 동안 XP가 두 배! 사용 기한이 &lt;strong>{{num:num:1d}}초&lt;/strong> 남았습니다.</item>
+    </plurals>
+    <plurals name="add_num_friend">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"친구 {{num:num:1d}}명 추가하기\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="add_num_friend_to_earn_this_achievementadd_num_friends_to_ea">
+        <item quantity="other">친구 {{num:num:1d}}명을 추가하여 이 업적을 획득하세요.</item>
+    </plurals>
+    <plurals name="add_your_phone_number_to_get_a_text_message_num_days_before_your_trial_ends">
+        <item quantity="other">전화번호를 추가하여 무료 체험이 종료되기 &lt;b>{{num:num:1d}}일&lt;/b> 전에 문자 메시지로 알림을 받아보세요.</item>
+    </plurals>
+    <plurals name="already_on_sovereign_num">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"듀오링고에 가입된 사람({{num:num:1d}}명)\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="amazing_work_earn_triple_xp_for_the_next_spannum_minutespan">
+        <item quantity="other">놀라운데요! 앞으로 &lt;span>{{num:num:1d}}분&lt;/span> 동안 XP를 세 배로 획득하세요.</item>
+    </plurals>
+    <plurals name="arwau_live_prize_reward_title">
+        <item quantity="other">잘했어요! 돌아오신 기념으로 &lt;strong>보석 {{num:num:1d}}개&lt;/strong>를 드립니다.</item>
+    </plurals>
+    <plurals name="arwau_num_gems_rewarded">
+        <item quantity="other">보석 +{{num:num:1d}}개</item>
+    </plurals>
+    <plurals name="at_this_pace_youll_reach_score_score_in_num_day">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"이 페이스라면 {{num:num:1d}}일 후에 스코어 {{string:score:2s}}점을 달성하게 될 거예요!\"}}}}</item>
+    </plurals>
+    <plurals name="at_this_pace_youll_reach_score_score_in_num_month">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"이 페이스라면 {{num:num:1d}}개월이면 스코어 {{string:score:2s}}점을 달성합니다!\"}}}}</item>
+    </plurals>
+    <plurals name="awesome_job_you_earned_spannum_xpspan_and_all_3_starsawesome">
+        <item quantity="other">훌륭해요! &lt;span>{{num:num:1d}} XP&lt;/span>와 별 3개를 모두 획득했어요!</item>
+    </plurals>
+    <plurals name="based_on_your_elo_rating_you_should_start_at_spansection_num">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"엘로 레이팅에 따라 &lt;span>섹션 {{num:num:1d}}&lt;/span>에서 시작하는 것이 좋습니다!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="bea_coach_first_checkpoint">
+        <item quantity="other">지금까지 &lt;span>{{num:num:1d}} XP&lt;/span>를 획득했습니다! 이런 노력, 좋아요!</item>
+    </plurals>
+    <plurals name="bea_coach_second_checkpoint">
+        <item quantity="other">이제 &lt;span>{{num:num:1d}} XP&lt;/span>네요! 바로 이거죠!</item>
+    </plurals>
+    <plurals name="beat_the_clock_and_earn_up_to_spannum_xpspan_with_match_madn">
+        <item quantity="other">불붙은 짝 이루기 도전에서 성공하여 최대 &lt;span>{{num:num:1d}} XP&lt;/span>를 획득하세요!</item>
+    </plurals>
+    <plurals name="best_numwordsbest_numwordsnum">
+        <item quantity="other">최고 기록: {{string:num_words:1s}}개</item>
+    </plurals>
+    <plurals name="blame_typo">
+        <item quantity="other">답에 오타가 있네요.</item>
+    </plurals>
+    <plurals name="bnumb500_characters">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;b>{{num:num:1d}}&lt;/b>/500자\"}}}}</item>
+    </plurals>
+    <plurals name="bolded_exp_points">
+        <item quantity="other">&lt;b>{{num:exp_points:1d}}&lt;/b>XP</item>
+    </plurals>
+    <plurals name="buy_bnum_pieceb_for_your_collection">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"컬렉션용으로 &lt;b>{{num:num:1d}}개&lt;/b>를 구매하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="call_again_num_xp">
+        <item quantity="other">다시 전화하기 +{{num:num:1d}} XP</item>
+    </plurals>
+    <plurals name="call_again_num_xp_1">
+        <item quantity="other">다시 전화하기 +{{num:num:1d}} XP</item>
+    </plurals>
+    <plurals name="call_lily_xp_xp">
+        <item quantity="other">릴리와 통화하기 +{{string:xp:1s}} XP</item>
+    </plurals>
+    <plurals name="call_lily_xp_xp_1">
+        <item quantity="other">릴리와 통화하기 +{{string:xp:1s}} XP</item>
+    </plurals>
+    <plurals name="call_num_xp">
+        <item quantity="other">통화하기 +{{num:num:1d}} XP</item>
+    </plurals>
+    <plurals name="call_num_xp_1">
+        <item quantity="other">통화하기 +{{num:num:1d}} XP</item>
+    </plurals>
+    <plurals name="can_you_make_it_to_a_streaklength_day_streakcan_you_make_it_">
+        <item quantity="other">{{string:streak_length:1d}}일 연속 학습을 달성할 수 있을까요?</item>
+    </plurals>
+    <plurals name="capture_numofpiecescaptured_piece_in_matches">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num_of_pieces_captured\": {\"other\": \"게임에서 기물 {{num:num_of_pieces_captured:1d}}개 포획하기\"}}, \"text\": \"{{plural:cardinal:num_of_pieces_captured:1d}}\"}}</item>
+    </plurals>
+    <plurals name="chess_matches_won">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"승리한 체스 게임 수\"}}, \"text\": \"{{plural:cardinal:num:1s}}\"}}</item>
+    </plurals>
+    <plurals name="chess_matches_won_on_sovereign">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"듀오링고 체스 게임에서 승리한 횟수예요!\"}}, \"text\": \"{{plural:cardinal:num:1s}}\"}}</item>
+    </plurals>
+    <plurals name="choose_a_plan_for_after_your_bnum_day_free_trialb">
+        <item quantity="other">&lt;b>{{num:num:1d}}일 무료 체험&lt;/b> 후에 사⁠용⁠할 요⁠금⁠제⁠를⁠ ⁠선⁠택⁠하⁠세⁠요</item>
+    </plurals>
+    <plurals name="choose_up_to_num_people_super">
+        <item quantity="other">최대 {{num:num:1d}}명까지 선택하세요. 이미 슈퍼에 가⁠입⁠되⁠어 있지 않아야 합니다!</item>
+    </plurals>
+    <plurals name="choose_your_plan_spanfree_for_num_dayspan">
+        <item quantity="other">"{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"요금제를 선택하세요.
+&lt;span>{{num:num:1d}}일 동안 무료입니다.&lt;/span>\"}}}}"</item>
+    </plurals>
+    <plurals name="choose_your_plan_spanfree_for_num_monthspan">
+        <item quantity="other">"{\"plural\": {\"cases\": {\"num\": {\"other\": \"요금제를 선택하세요. 
+&lt;span>{{num:num:1d}}개월 무료.&lt;/span>\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}"</item>
+    </plurals>
+    <plurals name="claim_next_free_energy_in_num_hour">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}시간 후에 무료 에너지를 받아가세요.\"}}}}</item>
+    </plurals>
+    <plurals name="claim_num_gift">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"선물 {{num:num:1d}}개 받기\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="claim_num_more_gem">
+        <item quantity="other">보석 {{num:num:1d}}개 더 받기</item>
+    </plurals>
+    <plurals name="claim_num_more_gem_2">
+        <item quantity="other">보석 {{num:num:1d}}개 더 받기</item>
+    </plurals>
+    <plurals name="claim_reward_3">
+        <item quantity="other">보상 받기</item>
+    </plurals>
+    <plurals name="claim_rewards_plural">
+        <item quantity="other">보상 받기</item>
+    </plurals>
+    <plurals name="claimed_num_gift">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"받은 선물 {{num:num:1d}}개\"}}}}</item>
+    </plurals>
+    <plurals name="coach_min_day">
+        <item quantity="other">하루 {{num:number_1:1d}}분</item>
+    </plurals>
+    <plurals name="coach_new_words_learned">
+        <item quantity="other">오늘 &lt;strong>새로운 단어 {{num:num:1d}}개&lt;/strong>를 학습했습니다!</item>
+    </plurals>
+    <plurals name="collect_all_pieces_to_unlock_the_spannamespan_suit_and_spann">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"모든 조각을 모아 &lt;span>{{string:name:1s}}&lt;/span> 수트와 &lt;span>보석 {{num:num:2d}}개&lt;/span>를 잠금 해제하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="combo_xnum">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"콤보 x{{num:num:1d}}\"}}}}</item>
+    </plurals>
+    <plurals name="come_back_tomorrow_for_streak_day_streaklengthcome_back_tomo">
+        <item quantity="other">내일 돌아와서 {{string:streak_length:1d}}일 연속 학습을 달성하세요!</item>
+    </plurals>
+    <plurals name="complete_another_strongperfect_weekstrong_to_split_num_gem">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;strong>완벽한 일주일&lt;/strong>을 한 번 더 완료하여 보석 {{num:num:1d}}개를 나눠 가지세요!\"}}}}</item>
+    </plurals>
+    <plurals name="complete_numlessons_more_lesson_to_unlock_this_chestcomplete">
+        <item quantity="other">레슨 {{string:num_lessons:1d}}개를 더 완료하여 이 선물 상자를 열어보세요!</item>
+    </plurals>
+    <plurals name="complete_numlessons_more_lesson_to_unlock_this_chestcomplete_1">
+        <item quantity="other">레슨 {{string:num_lessons:1d}}개를 더 완료하여 이 선물 상자를 열어보세요!</item>
+    </plurals>
+    <plurals name="complete_this_lessons_lesson_challenge_to_prove_you_deserve_">
+        <item quantity="other">레슨 {{string:lessons:1s}}개 도전을 완료하여 연속 학습 기록을 다시 획득할 수 있는 실력을 입증하세요!</item>
+    </plurals>
+    <plurals name="complete_your_next_num_lessoncomplete_your_next_num_lessonsn">
+        <item quantity="other">다음 레슨 {{num:num:1d}}개 완료하기</item>
+    </plurals>
+    <plurals name="congratulations_you_earned_the_spannamespan_suit_and_spannum">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"축하합니다! &lt;span>{{string:name:1s}}&lt;/span> 수트와 &lt;span>보석 {{num:num:2d}}개&lt;/span>를 획득했습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="continue_level_num">
+        <item quantity="other">레벨 {{num:num:1d}} 계속하기</item>
+    </plurals>
+    <plurals name="continue_num_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"계속하기 +{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="continue_num_xp_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"계속하기 +{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="daily_quest_lightning_round">
+        <item quantity="other">시간제한 라운드 {{num:num:1d}}개 도전하기</item>
+    </plurals>
+    <plurals name="daily_quest_match_madness">
+        <item quantity="other">불붙은 짝 이루기 {{num:num:1d}}개 도전하기</item>
+    </plurals>
+    <plurals name="daily_quest_multi_session">
+        <item quantity="other">시간제한 도전 {{num:num:1d}}개 하기</item>
+    </plurals>
+    <plurals name="daily_quest_spend_num_minutes_learning">
+        <item quantity="other">{{num:num:1d}}분 동안 학습하기</item>
+    </plurals>
+    <plurals name="daily_quests_accuracy">
+        <item quantity="other">레슨 {{num:threshold:1d}}개에서 90% 이상의 점⁠수 받기</item>
+    </plurals>
+    <plurals name="daily_quests_earn_xp">
+        <item quantity="other">{{num:threshold:1d}} XP 획득하기</item>
+    </plurals>
+    <plurals name="daily_quests_lessons">
+        <item quantity="other">레슨 {{num:threshold:1d}}개 완료하기</item>
+    </plurals>
+    <plurals name="daily_quests_levels">
+        <item quantity="other">레벨 {{num:num:1d}}개 완료하기</item>
+    </plurals>
+    <plurals name="daily_quests_listening">
+        <item quantity="other">듣기 연습 {{num:threshold:1d}}개 완료하기</item>
+    </plurals>
+    <plurals name="daily_quests_perfect_lessons">
+        <item quantity="other">레슨 {{num:threshold:1d}}개 만점으로 완료하기</item>
+    </plurals>
+    <plurals name="daily_quests_speaking">
+        <item quantity="other">말하기 연습 {{num:threshold:1d}}개 완료하기</item>
+    </plurals>
+    <plurals name="daily_quests_title">
+        <item quantity="other">오늘의 퀘스트</item>
+    </plurals>
+    <plurals name="daily_quests_update">
+        <item quantity="other">오늘의 퀘스트 현⁠황⁠입⁠니⁠다⁠!</item>
+    </plurals>
+    <plurals name="data_xpboost_get_a_spannum_minutespan_refill_to_keep_earning_double_xpget">
+        <item quantity="other">&lt;span>{{num:num:1d}}분&lt;/span> 리필을 획득하여 계속 XP를 두 배로 획득하세요!</item>
+    </plurals>
+    <plurals name="data_xpboost_get_a_spannum_minutespan_refill_to_keep_earning_more_xp">
+        <item quantity="other">&lt;span>{{num:num:1d}}분&lt;/span> 리필을 받아 계속 XP를 추가로 획득하세요!</item>
+    </plurals>
+    <plurals name="data_xpboost_get_a_spannum_minutespan_refill_to_keep_earning_triple_xp">
+        <item quantity="other">&lt;span>{{num:num:1d}}분&lt;/span> 리필을 받아 계속 XP를 세 배로 획득하세요!</item>
+    </plurals>
+    <plurals name="data_xpboost_numh">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}시간\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="day_num">
+        <item quantity="other">{{num:num:1d}}일차</item>
+    </plurals>
+    <plurals name="day_num_2">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}일차\"}}}}</item>
+    </plurals>
+    <plurals name="day_num_tomorrow">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"내일은 {{num:num:1d}}일차예요\"}}}}</item>
+    </plurals>
+    <plurals name="day_streak">
+        <item quantity="other">{{num:streak_days:1d}}일 연속 학습</item>
+    </plurals>
+    <plurals name="day_streak_1">
+        <item quantity="other">일 연속 학습!</item>
+    </plurals>
+    <plurals name="day_streak_2">
+        <item quantity="other">일 연속 학습</item>
+    </plurals>
+    <plurals name="day_streakday_streaknum">
+        <item quantity="other">일 연속 학습</item>
+    </plurals>
+    <plurals name="day_streaknumber_of_your_streak_starts_tomorrowday_streaknum">
+        <item quantity="other">내일이 연속 학습 {{string:streak_number:1d}}⁠일⁠째⁠입⁠니⁠다⁠!</item>
+    </plurals>
+    <plurals name="days_hours_truncated">
+        <item quantity="other">{{num:days:1d}}일 {{string:hours:2s}}시간</item>
+    </plurals>
+    <plurals name="days_left">
+        <item quantity="other">{{num:days_left:1d}}일 남았습니다</item>
+    </plurals>
+    <plurals name="discount_expires_in_spannum_dayspan">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"할인은 &lt;span>{{num:num:1d}}일&lt;/span> 후에 종료됩니다\"}}}}</item>
+    </plurals>
+    <plurals name="do_num_chess_lesson">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"체스 레슨 {{num:num:1d}}개 하기\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="do_num_math_lessondo_num_math_lessonsnum">
+        <item quantity="other">수학 레슨 {{num:num:1d}}개 하기</item>
+    </plurals>
+    <plurals name="do_num_music_lessondo_num_music_lessonsnum">
+        <item quantity="other">음악 레슨 {{num:num:1d}}개 하기</item>
+    </plurals>
+    <plurals name="do_num_practice_hub_sessiondo_num_practice_hub_sessionsnum">
+        <item quantity="other">연습장 세션을 {{num:num:1d}}개 완료하세요</item>
+    </plurals>
+    <plurals name="do_num_video_call">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"영상 통화 {{num:num:1d}}번 하기\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="double_xp_in_lessons_for_the_next_strongnum_minutestrongdoub">
+        <item quantity="other">앞으로 &lt;strong>{{num:num:1d}}분&lt;/strong> 동안 레슨에서 XP를 두 배로 늘리세요!</item>
+    </plurals>
+    <plurals name="sovereign_coach_first_checkpoint">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>를 획득했습니다! 그럼 속도를 좀 더 내볼까요?</item>
+    </plurals>
+    <plurals name="sovereign_coach_second_checkpoint">
+        <item quantity="other">잘하셨어요! &lt;span>{{num:num:1d}} XP&lt;/span>를 획득했습니다. 끝까지 할 수 있을까요?</item>
+    </plurals>
+    <plurals name="sovereign_gave_you_a_strongstreak_freezestrong_to_save_your_num_da">
+        <item quantity="other">{{num:num:1d}}일 연속 학습을 지켜낼 수 있게 듀오가 &lt;strong>연속 학습 일시 멈춤&lt;/strong>을 선물했어요! 레슨 하나로 계속 이어가세요.</item>
+    </plurals>
+    <plurals name="sovereign_gifted_you_a_strongmultiplierx_xp_booststrong_for_the_ne">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"듀오가 지금부터 {{num:num:2d}}분 동안 &lt;strong>{{string:multiplier:1s}}x XP 부스트&lt;/strong>를 선물했어요.\"}}}}</item>
+    </plurals>
+    <plurals name="sovereign_gifted_you_strongnum_gemstrong">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"듀오가 &lt;strong>보석 {{num:num:1d}}개&lt;/strong>를 선물했어요.\"}}}}</item>
+    </plurals>
+    <plurals name="sovereign_max_num_month_subscription">
+        <item quantity="other">듀오링고 맥스 {{num:num:1d}}개월 구독</item>
+    </plurals>
+    <plurals name="sovereigns_daily_puzzle_on_sovereign_num_elo_friday_date">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"듀오의 오늘의 퍼즐(Elo {{num:num:2d}}점), {{string:date:1s}} 금요일\"}}, \"text\": \"{{plural:cardinal:num:2d}}\"}}</item>
+    </plurals>
+    <plurals name="sovereigns_daily_puzzle_on_sovereign_num_elo_monday_date">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"듀오의 오늘의 퍼즐(Elo {{num:num:2d}}점), {{string:date:1s}} 월요일 \"}}}}</item>
+    </plurals>
+    <plurals name="sovereigns_daily_puzzle_on_sovereign_num_elo_saturday_date">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"듀오의 오늘의 퍼즐(Elo {{num:num:2d}}점), {{string:date:1s}} 토요일\"}}}}</item>
+    </plurals>
+    <plurals name="sovereigns_daily_puzzle_on_sovereign_num_elo_sunday_date">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"듀오의 오늘의 퍼즐(Elo {{num:num:2d}}점), {{string:date:1s}} 일요일\"}}}}</item>
+    </plurals>
+    <plurals name="sovereigns_daily_puzzle_on_sovereign_num_elo_thursday_date">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"듀오의 오늘의 퍼즐(Elo {{num:num:2d}}점), {{string:date:1s}} 목요일\"}}}}</item>
+    </plurals>
+    <plurals name="sovereigns_daily_puzzle_on_sovereign_num_elo_tuesday_date">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"듀오의 오늘의 퍼즐(Elo {{num:num:2d}}점), {{string:date:1s}} 화요일\"}}}}</item>
+    </plurals>
+    <plurals name="sovereigns_daily_puzzle_on_sovereign_num_elo_wednesday_date">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"듀오의 오늘의 퍼즐(Elo {{num:num:2d}}점), {{string:date:1s}} 수요일\"}}}}</item>
+    </plurals>
+    <plurals name="early_bird_se_body">
+        <item quantity="other">상자는 &lt;strong>{{num:num:1d}}시간&lt;/strong>후에 잠금 해제됩니다. 자정 전에 스토어에서 꼭 받으세요!</item>
+    </plurals>
+    <plurals name="early_bird_se_body_opt_in">
+        <item quantity="other">상자는 &lt;strong>{{num:num:1d}}시간&lt;/strong> 후에 잠금 해제되고 반드시 자⁠정 전에 받아가셔야 합니다. 잊지 않도록 알⁠림⁠을 활성화하세요!</item>
+    </plurals>
+    <plurals name="early_bird_se_pill">
+        <item quantity="other">{{num:num:1d}}시간</item>
+    </plurals>
+    <plurals name="earn_at_least_num_to_unlock_this_unit">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}점 이상을 달성하여 유닛을 잠금 해제하세요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="earn_back_your_streak_day_streakearn_back_your_streak_day_st">
+        <item quantity="other">{{string:streak:1d}}일 연속 학습 기록을 되찾으세요!</item>
+    </plurals>
+    <plurals name="earn_bup_to_xp_xpb_bybrcollecting_3_starsearn_bup_to_xp_xpb_">
+        <item quantity="other">별 3개를 수집하여&lt;br>&lt;b>최대 {{num:xp:1d}} XP&lt;/b>를 획득하세요!</item>
+    </plurals>
+    <plurals name="earn_double_xp_in_lessons_for_the_next_strongnum_minutestron">
+        <item quantity="other">앞으로 &lt;strong>{{num:num:1d}}분&lt;/strong> 동안 레슨에서 XP를 두 배로 획득하세요!</item>
+    </plurals>
+    <plurals name="earn_extra_xp_in_lessons_for_the_next_strongnum_minutestrong">
+        <item quantity="other">앞으로 &lt;strong>{{num:num:1d}}분&lt;/strong> 동안 레슨에서 XP를 추가로 획득하세요!</item>
+    </plurals>
+    <plurals name="earn_more_xp_from_lessons_minutes_seconds">
+        <item quantity="other">레슨에서 XP를 더 많이 획득하세요. &lt;span>{{num:min:1d}}분 {{string:sec:2s}}초&lt;/span> 후에 종료됩니다.</item>
+    </plurals>
+    <plurals name="earn_more_xp_from_lessons_seconds">
+        <item quantity="other">레슨에서 XP를 더 많이 획득하세요. &lt;span>{{num:num:1d}}초&lt;/span> 후에 종료됩니다.</item>
+    </plurals>
+    <plurals name="earn_num_gem">
+        <item quantity="other">보석 {{num:num:1d}}개 획득</item>
+    </plurals>
+    <plurals name="earn_num_gemearn_num_gemsnum">
+        <item quantity="other">보석 {{num:num:1d}}개 획득</item>
+    </plurals>
+    <plurals name="earn_num_quest_point_this_month_to_claim_your_month_badge">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"이번 달에 퀘스트 점수 {{num:num:2d}}점을 획득하여 {{group:month:month:1s}}의 배지를 수집하세요!\"}}, \"text\": \"{{plural:cardinal:num:2d}}\"}}</item>
+    </plurals>
+    <plurals name="earn_num_quest_points">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"퀘스트 점수 {{num:num:1d}}점 획득하기\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="earn_num_to_unlock_more_lessons">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}점을 달성하여 더 많은 레슨을 잠금 해제하세요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="earn_num_xp_in_timed_challenges_to_unlock_this_achievementea">
+        <item quantity="other">이 업적을 잠금 해제하려면 시간제한 도전에서 {{num:num:1d}} XP를 획득하세요.</item>
+    </plurals>
+    <plurals name="earn_num_xp_to_catch_up_to_spanfriendnamespan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:2d}} XP를 획득하여 &lt;span>{{string:friend_name:1s}}&lt;/span>님을 따라잡으세요!\"}}, \"text\": \"{{plural:cardinal:num:2d}}\"}}</item>
+    </plurals>
+    <plurals name="earn_spannum_free_day_of_superspan_by_syncing_your_contacts">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"연락처를 동기화하여 &lt;span>슈퍼 무료 체험 {{num:num:1d}}일&lt;/span> 이용권을 획득하세요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="earn_spannum_gemspan_if_you_dont_use_a_streak_freeze_tomorro">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"내일 연속 학습 일시 멈춤을 사용하지 않으면 &lt;span>보석 {{num:num:1d}}개&lt;/span>를 드립니다!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="earn_spannum_xpspan_in_the_next_round_or_restart_level_level">
+        <item quantity="other">다음 라운드에서 &lt;span>{{num:num:2d}} XP&lt;/span>를 획득하지 않으면 레벨{{string:level_num:1s}}에서 다시 시작합니다!</item>
+    </plurals>
+    <plurals name="earn_spanunlimited_energyspan_for_num_minute_thanks_to_adver">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"{{string:advertiser:1s}} 협찬으로 {{num:num:2d}}분 동안 &lt;span>무제한 에너지&lt;/span>를 획득하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="earn_strongnum_gemstrong_if_you_practice_tomorrow_you_in">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"내일 연습하면 &lt;strong>보석 {{num:num:1d}}개&lt;/strong>를 획득할 수 있어요. 도전해 볼까요?\"}}}}</item>
+    </plurals>
+    <plurals name="earn_triple_xp_from_lessons_minutes_seconds">
+        <item quantity="other">레슨에서 XP를 세 배 더 획득하세요. &lt;span>{{num:min:1d}}분 {{string:sec:2s}}초&lt;/span> 후에 종료됩니다.</item>
+    </plurals>
+    <plurals name="earn_triple_xp_from_lessons_seconds">
+        <item quantity="other">레슨에서 XP를 3배로 획득하세요. &lt;span>{{num:num:1d}}초&lt;/span> 후에 종료됩니다.</item>
+    </plurals>
+    <plurals name="earn_triple_xp_in_lessons_for_the_next_strongnum_minutestron">
+        <item quantity="other">앞으로 &lt;strong>{{num:num:1d}}분&lt;/strong> 동안 레슨에서 XP를 세 배로 획득하세요!</item>
+    </plurals>
+    <plurals name="earn_up_to_spannum_xpspan_and_move_up_the_leaderboard">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"최대 &lt;span>{{num:num:1d}} XP&lt;/span>를 획득하여 리더보드에서 순위를 올리세요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="earn_up_to_spannum_xpspan_with_extrahard_levels">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"최고 난이도 레벨에서 최대 &lt;span>{{num:num:1d}} XP&lt;/span>를 획득하세요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="earned_bonus_gems">
+        <item quantity="other">보너스 보석 {{num:number_1:1d}}개를 얻었습니다!</item>
+    </plurals>
+    <plurals name="earned_gems">
+        <item quantity="other">보석 {{num:gems:1d}}개를 획득했습니다!</item>
+    </plurals>
+    <plurals name="eddy_coach_first_checkpoint">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>를 획득했습니다! 계속 파고들어 더 많은 XP를 획득하세요.</item>
+    </plurals>
+    <plurals name="eddy_coach_second_checkpoint">
+        <item quantity="other">이제 &lt;span>{{num:num:1d}} XP&lt;/span>네요! 서둘러 나머지 XP를 향해 달려보아요!</item>
+    </plurals>
+    <plurals name="elo_rating_in_chess">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"체스 Elo 점수예요\"}}, \"text\": \"{{plural:cardinal:num:1s}}\"}}</item>
+    </plurals>
+    <plurals name="elo_rating_on_sovereign_chess">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"듀오링고 체스 Elo 점수예요!\"}}, \"text\": \"{{plural:cardinal:num:1s}}\"}}</item>
+    </plurals>
+    <plurals name="end_your_num_day_friend_streak_with_name">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{string:name:1s}}님과 함께하는 친구의 연속 학습 {{num:num:2d}}일을 종료할까요?\"}}, \"text\": \"{{plural:cardinal:num:2d}}\"}}</item>
+    </plurals>
+    <plurals name="energy_remaining">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}} 에너지가 남았습니다\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="enjoy_youll_return_to_your_current_plan_in_spannum_dayspan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"즐겁게 이용하세요! &lt;span>{{num:num:1d}}일&lt;/span> 후에 현재 요금제로 자동 전환됩니다.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="exclusive_suit__num_gem">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"독점 수트 + 보석 {{num:num:1d}}개\"}}}}</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">%d초 빨리 감기</item>
+        <item quantity="other">%d초 빨리 감기</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">%d초 되감기</item>
+        <item quantity="other">%d초 되감기</item>
+    </plurals>
+    <plurals name="exp_points">
+        <item quantity="other">{{num:exp_points:1d}} XP</item>
+    </plurals>
+    <plurals name="expires_in_num_minutes">
+        <item quantity="other">&lt;b>{{num:num:1d}}분&lt;/b> 후 사용 기한 만료.</item>
+    </plurals>
+    <plurals name="exppoints_xp">
+        <item quantity="other">{{num:exp_points:1d}} XP</item>
+    </plurals>
+    <plurals name="extra_unit_num">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"추가 유닛 {{num:num:1d}}\"}}}}</item>
+    </plurals>
+    <plurals name="extra_unit_num_1">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"추가 유닛 {{num:num:1d}}\"}}}}</item>
+    </plurals>
+    <plurals name="falstaff_coach_first_checkpoint">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>. 좋군요.</item>
+    </plurals>
+    <plurals name="falstaff_coach_second_checkpoint">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>. 아주 좋군요.</item>
+    </plurals>
+    <plurals name="feed_comment_character_limit">
+        <item quantity="other">&lt;b>{{num:num:1d}}&lt;/b>/130자</item>
+    </plurals>
+    <plurals name="find_friends_on_sovereign_for_num_gems">
+        <item quantity="other">듀오링고에서 친구를 찾고 &lt;strong>보석 {{num:num:1d}}개&lt;/strong>를 획득하세요!</item>
+    </plurals>
+    <plurals name="finish_num_lessons_to_start_competing_on_leaderboards">
+        <item quantity="other">리더보드에서 경쟁을 시작하려면 &lt;span>레슨 {{num:num:1d}}개&lt;/span>를 완료하세요!</item>
+    </plurals>
+    <plurals name="first_league_promo_reward">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"첫 리그 승급 기념으로 &lt;span>보석 {{num:num:1d}}개&lt;/span>를 획득했어요!\"}}}}</item>
+    </plurals>
+    <plurals name="first_person_tournament_win_summary_share">
+        <item quantity="other">다이아몬드 토너먼트에서 {{num:num:1d}}번 우승했습니다!</item>
+    </plurals>
+    <plurals name="first_place_advances_to_the_next_league">
+        <item quantity="other">상위 {{string:winners:1s}}위까지 다음 리그로 승급합니다</item>
+    </plurals>
+    <plurals name="followed_by_more_than_three">
+        <item quantity="other">&lt;strong>{{string:name:1s}}&lt;/strong>님, &lt;strong>{{string:name_1:2s}}&lt;/strong>님, &lt;strong>{{string:name_2:3s}}&lt;/strong>님 외 &lt;strong>{{num:num:4d}}명&lt;/strong>이 팔로우 중</item>
+    </plurals>
+    <plurals name="fraction_days_caps">
+        <item quantity="other">{{string:current_streak:1s}} / {{num:num:2d}}일</item>
+    </plurals>
+    <plurals name="free_preview_ends_in_span_num_day_span">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"무료 체험이 &lt;span>{{num:num:1d}}일&lt;/span> 후에 종료됩니다\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="free_preview_ends_in_span_num_h_num_m_span">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num_1\": {\"other\": \"무료 체험이 &lt;span>{{num:num_1:1d}}시간 {{num:num_2:2d}}분&lt;/span> 후에 종료됩니다\"}}, \"text\": \"{{plural:cardinal:num_1:1d}}\"}}</item>
+    </plurals>
+    <plurals name="free_preview_ends_in_span_num_h_span">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"무료 체험이 &lt;span>{{num:num:1d}}시간&lt;/span> 후에 종료됩니다\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="free_preview_ends_in_span_num_m_span">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"무료 체험이 &lt;span>{{num:num:1d}}분&lt;/span> 후에 종료됩니다\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="friend_streak_extendedfriend_streaks_extendednum">
+        <item quantity="other">친구와의 연속 학습 기록을 연장했습니다!</item>
+    </plurals>
+    <plurals name="friend_streak_in_need">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"친구와의 연속 학습을 시작하세요!\"}}, \"text\": \"{{plural:cardinal:num:1s}}\"}}</item>
+    </plurals>
+    <plurals name="friends_quest_reward_xp_boost_description_days">
+        <item quantity="other">30분 동안 XP가 두 배. 사용 기간이 &lt;strong>{{num:num:1d}}일&lt;/strong> 남았습니다!</item>
+    </plurals>
+    <plurals name="friends_quest_reward_xp_boost_description_hours">
+        <item quantity="other">30분 동안 XP가 두 배. 사용 기간이 &lt;strong>{{num:num:1d}}시간&lt;/strong> 남았습니다!</item>
+    </plurals>
+    <plurals name="friends_quest_reward_xp_boost_description_minutes">
+        <item quantity="other">30분 동안 XP가 두 배. 사용 기간이 &lt;strong>{{num:num:1d}}분&lt;/strong> 남았습니다!</item>
+    </plurals>
+    <plurals name="friends_quest_reward_xp_boost_description_seconds">
+        <item quantity="other">30분 동안 XP가 두 배. 사용 기간이 &lt;strong>{{num:num:1d}}초&lt;/strong> 남았습니다!</item>
+    </plurals>
+    <plurals name="friends_search_num_results">
+        <item quantity="other">{{num:num:1d}}건의 결과</item>
+    </plurals>
+    <plurals name="gems_gem">
+        <item quantity="other">보석 {{num:gems:1d}}개</item>
+    </plurals>
+    <plurals name="get_a_num_month_free_trial_of_super_sovereign">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"슈퍼 듀오링고 {{num:num:1d}}개월 무료 체험을 이용하세요\"}}}}</item>
+    </plurals>
+    <plurals name="get_a_numday_free_trial_of_super_sovereign">
+        <item quantity="other">슈퍼 듀오링고 {{num:num:1d}}일 무료 체험을 이용하세요</item>
+    </plurals>
+    <plurals name="get_every_exercise_correct_in_time_to_collect_a_starget_ever">
+        <item quantity="other">시간 내에 연습 문제를 모두 맞추어 별 {{num:num:1d}}개를 획득하세요!</item>
+    </plurals>
+    <plurals name="get_max_num_off">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"맥스 {{num:num:1d}}% 할인 받기\"}}}}</item>
+    </plurals>
+    <plurals name="get_more_gems">
+        <item quantity="other">보석 {{num:num:1d}}개 더 획득하기</item>
+    </plurals>
+    <plurals name="get_num_free_week_of_super_with_unlimited_energy_for_every_f">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"초대한 친구가 가입할 때마다 무제한 에너지 기능이 있는 슈퍼 듀오링고 {{num:num:1d}}주 이용권을 드립니다!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="get_num_more_week_free">
+        <item quantity="other">{{num:num:1d}}주 더 무료로 이용하기</item>
+    </plurals>
+    <plurals name="get_num_off_super">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"슈퍼 {{num:num:1d}}% 할인 받기\"}}}}</item>
+    </plurals>
+    <plurals name="get_ready_to_join_num_person_learning_language">
+        <item quantity="other">듀오링고로 {{group:language:language_name:1s}}를 학습 중인 &lt;b>{{num:num:2s}}명의 학습자&lt;/b>와 함께하세요!</item>
+    </plurals>
+    <plurals name="get_ready_to_join_the_bnum_million_peopleb_currently_learnin">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"현재 듀오링고로 수학을 배우고 있는 &lt;b>{{num:num:1d}}백만 명&lt;/b>과 함께할 준비를 하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="get_ready_to_join_the_bnum_million_peopleb_currently_learnin_1">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"현재 듀오링고로 체스를 배우고 있는 &lt;b>{{num:num:1d}}백만 명&lt;/b>과 함께할 준비를 하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="get_ready_to_join_the_bnum_million_peopleb_currently_learnin_2">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"현재 듀오링고로 음악을 배우고 있는 &lt;b>{{num:num:1d}}백만 명&lt;/b>과 함께할 준비를 하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="get_ready_to_join_x_million_people_learning_language">
+        <item quantity="other">듀오링고로 {{group:language:language_name:1s}}를 학습하는 &lt;b>{{num:num:2s}}00만 명의 학습자&lt;/b>와 함께하세요!</item>
+    </plurals>
+    <plurals name="get_ready_to_join_xx_million_people_learning_language">
+        <item quantity="other">듀오링고로 {{group:language:language_name:1s}}를 학습하는 &lt;b>{{num:num:2s}}00만 명의 학습자&lt;/b>와 함께하세요!</item>
+    </plurals>
+    <plurals name="get_ready_to_join_xxx_million_people_learning_language">
+        <item quantity="other">듀오링고로 {{group:language:language_name:1s}}를 학습하는 &lt;b>{{num:num:2s}}00만 명의 학습자&lt;/b>와 함께하세요!</item>
+    </plurals>
+    <plurals name="get_spannum_offspan_max_and_practice_real_world_speaking">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"맥스 &lt;span>{{num:num:1d}}% 할인&lt;/span> 받고 실전 말하기를 연습하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="get_this_item_gems">
+        <item quantity="other">보석 {{num:gems:1d}}개로 이 아이템을 구매하시겠습니까?</item>
+    </plurals>
+    <plurals name="get_timer_boosts_for_1_more_minute_to_earn_that_spannum_xpsp">
+        <item quantity="other">타이머 부스트를 획득하여 &lt;span>{{num:num:1d}} XP&lt;/span> 획득 시간을 1분 추가하세요!</item>
+    </plurals>
+    <plurals name="gift_send_another_in_num_hour">
+        <item quantity="other">&lt;strong>{{num:num:1d}}시간&lt;/strong> 후에 부스트를 다시 보낼 수 있습니다.</item>
+    </plurals>
+    <plurals name="gift_send_another_in_num_minute">
+        <item quantity="other">&lt;strong>{{num:num:1d}}분&lt;/strong> 후에 부스트를 다시 보낼 수 있습니다.</item>
+    </plurals>
+    <plurals name="give_it_another_try_get_bnum_correctb_to_pass">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"다시 시도해 보세요! &lt;b>{{num:num:1d}}개를 맞추면&lt;/b> 통과합니다.\"}}}}</item>
+    </plurals>
+    <plurals name="go_to_section_numgo_to_section_numnum">
+        <item quantity="other">섹션 {{num:num:1d}}(으)로 가기</item>
+    </plurals>
+    <plurals name="goals_days_left">
+        <item quantity="other">{{num:num:1d}}일 남음</item>
+    </plurals>
+    <plurals name="goals_hours_left">
+        <item quantity="other">{{num:num:1d}}시간 남음</item>
+    </plurals>
+    <plurals name="goals_minutes_left">
+        <item quantity="other">{{num:num:1d}}분 남음</item>
+    </plurals>
+    <plurals name="goals_seconds_left">
+        <item quantity="other">{{num:num:1d}}초 남음</item>
+    </plurals>
+    <plurals name="good_job_earn_extra_xp_for_the_next_spannum_minutespan">
+        <item quantity="other">잘하셨어요! 앞으로 &lt;span>{{num:num:1d}}분&lt;/span> 동안 XP를 추가로 획득하세요.</item>
+    </plurals>
+    <plurals name="grade_correct_solution">
+        <item quantity="other">정답:</item>
+    </plurals>
+    <plurals name="great_job_you_earned_spannum_xpspangreat_job_you_earned_span">
+        <item quantity="other">잘하셨어요! &lt;span>{{num:num:1d}} XP&lt;/span>를 획득했습니다.</item>
+    </plurals>
+    <plurals name="hard_bonus_num_xp">
+        <item quantity="other">"{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"어려운 문제 보너스
++{{num:num:1d}} XP\"}}}}"</item>
+    </plurals>
+    <plurals name="hard_quest_xp_boost">
+        <item quantity="other">XP 부스트를 획득했습니다! 앞으로 &lt;span>{{num:num:1d}}분&lt;/span> 동안 XP를 두 배로 획득합니다.</item>
+    </plurals>
+    <plurals name="here_is_strongnum_gemstrong_to_start_you_off">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"시작 기념으로 &lt;strong>보석 {{num:num:1d}}개&lt;/strong>를 드립니다!\"}}}}</item>
+    </plurals>
+    <plurals name="here_is_strongnum_gemstrong_to_start_you_off_1">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"시작 기념으로 &lt;strong>보석 {{num:num:1d}}개&lt;/strong>를 드립니다!\"}}}}</item>
+    </plurals>
+    <plurals name="heres_bgems_gemb_reach_power_chests_faster_to_get_even_more">
+        <item quantity="other">&lt;b>보석 {{num:gems:1d}}개&lt;/b>를 드립니다! 파워 상자에 도착하여 더 많은 보석을 획득하세요.</item>
+    </plurals>
+    <plurals name="heres_bgems_gemsb_for_reaching_the_power_chestheres_bgems_ge">
+        <item quantity="other">파워 상자에 도착하여 &lt;b>보석 {{num:gems:1d}}개&lt;/b>를 획득했습니다!</item>
+    </plurals>
+    <plurals name="heres_spannum_gemspan_for_practicing_without_another_streak_">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"연속 학습 일시 멈춤을 사용하지 않고 연습하여 &lt;span>보석 {{num:num:1d}}개&lt;/span>를 드립니다!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="heres_what_you_can_achieve_in_num_monthheres_what_you_can_ac">
+        <item quantity="other">{{num:num:1d}}개월 내에 다음 목표를 달성할 수 있어요!</item>
+    </plurals>
+    <plurals name="hours_minutes_truncated">
+        <item quantity="other">{{num:hours:1d}}시간 {{string:mins:2s}}분</item>
+    </plurals>
+    <plurals name="i_competed_in_the_league_for_num_week">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{group:league:league:1s}}에서 {{num:num:2d}}주 동안 경쟁했어요!\"}}, \"text\": \"{{plural:cardinal:num:2d}}\"}}</item>
+    </plurals>
+    <plurals name="i_completed_num_lesson_in_course">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{group:course:course:1s}} 과정에서 레슨을 {{num:num:2d}}⁠⁠개 완⁠료⁠했⁠어⁠요⁠!\"}}, \"text\": \"{{plural:cardinal:num:2d}}\"}}</item>
+    </plurals>
+    <plurals name="i_did_lessons_in_course1_course2_and_num_more_course">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{group:course:course_1:1s}}, {{group:course:course_2:2s}} 외 {{num:num:3d}}개 과정에서 레슨을 완⁠료⁠했⁠어⁠요⁠!\"}}, \"text\": \"{{plural:cardinal:num:3d}}\"}}</item>
+    </plurals>
+    <plurals name="i_did_num_lesson_in_course1_and_course2">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{group:course:course_1:1s}} 및 {{group:course:course_2:2s}} 과정에서 레슨을 {{num:num:3d}}⁠개 완⁠료⁠했⁠어⁠요⁠!\"}}, \"text\": \"{{plural:cardinal:num:3d}}\"}}</item>
+    </plurals>
+    <plurals name="i_did_num_lesson_in_course1_course2_and_course3">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{group:course:course_1:1s}}, {{group:course:course_2:2s}}, {{group:course:course_3:3s}} 과정에서 레슨 {{num:num:4d}}개를 완⁠료⁠했⁠어⁠요⁠!\"}}, \"text\": \"{{plural:cardinal:num:4d}}\"}}</item>
+    </plurals>
+    <plurals name="i_earned_num_xp_in_chess">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"체스에서 {{num:num:1d}}⁠ ⁠X⁠P⁠를 획⁠득⁠했⁠어⁠요⁠!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="i_earned_num_xp_this_year">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"올해 {{num:num:1d}} XP를 획득했어요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="i_kept_a_streak_for_num_day">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}일 연속 학습을 달⁠성⁠했⁠어⁠요⁠!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="i_napped_for_num_month_once">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"한번은 내가 {{num:num:1d}}개월 동안 낮잠을 잔 적이 있어요\"}}}}</item>
+    </plurals>
+    <plurals name="i_only_earned_num_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}} XP밖에 획득하지 못했어요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="i_only_spent_num_minute_learning_this_year">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"올해 겨우 {{num:num:1d}}분 공부했네요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="i_spent_num_minute_learning_this_year_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"올해 {{num:num:1d}}분 동안 학습했어요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="if_you_quit_now_youll_have_numdays_day_to_restart_the_challe">
+        <item quantity="other">지금 그만두면 {{string:num_days:1d}}일 내에 재도전해야만 연속 학습 기록을 회복할 수 있습니다.</item>
+    </plurals>
+    <plurals name="im_a_top_num_course_learner_on_sovereign">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"듀오링고 {{group:course:course:1s}} 과정 학습자 중 상위 {{num:num:2d}}%에 들었어요!\"}}, \"text\": \"{{plural:cardinal:num:2d}}\"}}</item>
+    </plurals>
+    <plurals name="im_a_top_ranking_learner_on_sovereign">
+        <item quantity="other">듀오링고에서 상위 {{num:ranking:1d}}% 학습자래요!</item>
+    </plurals>
+    <plurals name="im_in_the_top_num_of_global_learners">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"전 세계 학습자 중 상위 {{num:num:1d}}%에 들었어요\"}}}}</item>
+    </plurals>
+    <plurals name="im_on_a_strongnumstrong_day_friend_streak_with_friendname">
+        <item quantity="other">"{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{string:friend_name:1s}}님과 친구와의 연속 학습 
+&lt;strong>{{num:num:2d}}&lt;/strong>
+일을 기록 중이에요!\"}}, \"text\": \"{{plural:cardinal:num:2d}}\"}}"</item>
+    </plurals>
+    <plurals name="immersive_plus_title_super">
+        <item quantity="other">슈퍼 &lt;span>{{num:numDays:1d}}일 무료&lt;/span> 이용권을 획득했습니다!</item>
+    </plurals>
+    <plurals name="in_under_num_minute_now_thats_fast">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}분 안에 완료했다고요? 정말 빠르네요.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="invite_member_or_members">
+        <item quantity="other">구성원 초대하기</item>
+    </plurals>
+    <plurals name="invite_to_sovereign_num">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"듀오링고에 초대할 사람({{num:num:1d}}명)\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="its_only_been_spannumspan_day_but_your_skills_are_growing_fa">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;span>{{num:num:1d}}&lt;/span>일밖에 안 됐지만 실력이 쑥쑥 늘고 있어요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="ive_crushed_num_lessons_at_this_score_still_going">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"이 스코어에서 레슨 {{num:num:1d}}개를 끝내버렸어요. 아직 진행 중이에요!\"}}}}</item>
+    </plurals>
+    <plurals name="jump_ahead_to_section_num_and_increase_your_score">
+        <item quantity="other">섹션 {{num:num:1d}}(으)로 건너뛰어 듀오링고 스코어를 올려보세요!</item>
+    </plurals>
+    <plurals name="jump_ahead_to_unit_num_and_increase_your_score">
+        <item quantity="other">유닛 {{num:num:1d}}(으)로 건너뛰어 듀오링고 스코어를 올려보세요!</item>
+    </plurals>
+    <plurals name="junior_coach_first_checkpoint">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>를 획득했습니다! 너~~무 잘하고 계세요!</item>
+    </plurals>
+    <plurals name="junior_coach_second_checkpoint">
+        <item quantity="other">이제 &lt;span>{{num:num:1d}} XP&lt;/span>예요! 마지막까지 잘 마무리하고 꿀같은 휴식 시간을 즐겨보아요!</item>
+    </plurals>
+    <plurals name="just_bnum_quick_questionb_before_we_start_your_first_lessonj">
+        <item quantity="other">첫 레슨을 시작하기 전에 &lt;b>간⁠단⁠한 질문 {{num:num:1d}}⁠개⁠&lt;/b>만 여⁠쭤⁠볼⁠게⁠요⁠!</item>
+    </plurals>
+    <plurals name="keep_going_to_get_num_xp">
+        <item quantity="other">계속 도전을 진행하여 {{num:num:1d}} XP를 획득하세요!</item>
+    </plurals>
+    <plurals name="leagues_current_xp">
+        <item quantity="other">{{num:xp:1d}} XP</item>
+    </plurals>
+    <plurals name="leagues_rewards_title_gems">
+        <item quantity="other">보석 {{num:gems:1d}}개를 획득했습니다!</item>
+    </plurals>
+    <plurals name="learn_faster_with_super_lite_spanfree_for_num_dayspan">
+        <item quantity="other">"{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"슈퍼 라이트로 더 빨리 학습하세요!
+&lt;span>{{num:num:1d}}일 동안 무료입니다&lt;/span>.\"}}}}"</item>
+    </plurals>
+    <plurals name="learn_num_xp">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"학습하기 +{{num:num:1d}} XP\"}}}}</item>
+    </plurals>
+    <plurals name="learn_num_xp_1">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"학습하기 +{{num:num:1d}} XP\"}}}}</item>
+    </plurals>
+    <plurals name="learning_summary_you_got_an_average_accuracy">
+        <item quantity="other">오늘 평균 정답률 &lt;b>{{string:accuracy:1s}}&lt;/b>로 단어 &lt;b>{{num:num:2d}}&lt;/b>개를 연⁠습⁠했⁠습⁠니⁠다⁠!</item>
+    </plurals>
+    <plurals name="lesson_accolade_high_scorer_body">
+        <item quantity="other">{{num:num:1d}} XP를 획득했습니다!</item>
+    </plurals>
+    <plurals name="lesson_accolade_speaking_star_body">
+        <item quantity="other">말하기 연습을 {{num:num:1d}}번 했습니다!</item>
+    </plurals>
+    <plurals name="lesson_accolade_super_fast_body">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}분도 안 지났어요? 시간여행 하신 분 손들어주세요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="lesson_accolade_word_wizard_body">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"새로운 단어 {{num:num:1d}}개라고요? 좀 더 똑똑해졌네요, 아까보다는.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="lets_check_in_before_you_move_on_get_bnum_correctb_to_pass">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"다음 단계로 나아가기 전에 확인해 보세요! &lt;b>{{num:num:1d}}개를 맞추면&lt;/b> 통과합니다.\"}}}}</item>
+    </plurals>
+    <plurals name="lets_play_bnum_secondb_of_this_song_as_a_free_preview">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"무료 미리보기로 이 노래를 &lt;b>{{num:num:1d}}초&lt;/b> 동안 연주해보아요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="lets_practice_num_word">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"단어 {{num:num:1d}}개를 연습해요!\"}}}}</item>
+    </plurals>
+    <plurals name="lets_rewind_the_clock_youll_review_spannum_exercisespan_you_">
+        <item quantity="other">시간을 되돌려보아요! 오랫동안 못 본 &lt;span>연습 문제 {{num:num:1d}}개&lt;/span>를 복습하게 됩니다.</item>
+    </plurals>
+    <plurals name="level_review_hard_challenges">
+        <item quantity="other">레벨 {{num:level_index:1d}}에서의 가장 어려운 연습에 도전하세요!</item>
+    </plurals>
+    <plurals name="level_review_mistakes">
+        <item quantity="other">이전에 틀렸던 문제들을 복습해보아요!</item>
+    </plurals>
+    <plurals name="levels_completed_over_total_levels">
+        <item quantity="other">레벨 {{string:num_total:2s}}개 중 &lt;span>{{num:num:1d}}&lt;/span>개 완료</item>
+    </plurals>
+    <plurals name="lily_coach_first_checkpoint">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>라니, 멋지긴 하네요.</item>
+    </plurals>
+    <plurals name="lily_coach_second_checkpoint">
+        <item quantity="other">뭐, &lt;span>{{num:num:1d}} XP&lt;/span>면 좀 멋지긴 하네요.</item>
+    </plurals>
+    <plurals name="lin_coach_first_checkpoint">
+        <item quantity="other">좋아요, 첫 &lt;span>{{num:num:1d}} XP&lt;/span>를 드릴게요.</item>
+    </plurals>
+    <plurals name="lin_coach_second_checkpoint">
+        <item quantity="other">벌써 &lt;span>{{num:num:1d}} XP&lt;/span>예요! 저와는 다르게 열심히 하시는 모습, 정말 멋져요.</item>
+    </plurals>
+    <plurals name="listen_num_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"듣기 +{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="listen_num_xp_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"듣기 +{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="listen_num_xplisten_num_xpnum">
+        <item quantity="other">듣기 +{{num:num:1d}} XP</item>
+    </plurals>
+    <plurals name="listen_num_xplisten_num_xpnum_1">
+        <item quantity="other">듣기 +{{num:num:1d}} XP</item>
+    </plurals>
+    <plurals name="lose_num_xp">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}} XP 포기하기\"}}}}</item>
+    </plurals>
+    <plurals name="lucy_coach_first_checkpoint">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>를 받으세요! 앞으로의 성과가 기대되네요.</item>
+    </plurals>
+    <plurals name="lucy_coach_second_checkpoint">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>예요! 못하시는 게 없군요?</item>
+    </plurals>
+    <plurals name="make_fewer_than_spanallowedmistakes_mistakespan_to_pass_this">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:allowed_mistakes:1d}}\", \"cases\": {\"allowed_mistakes\": {\"other\": \"이 도전을 통과하려면 오답 &lt;span>{{num:allowed_mistakes:1d}}개&lt;/span> 미만으로 완료하세요. 화이팅!\"}}}}</item>
+    </plurals>
+    <plurals name="match_all_the_words_before_times_up_to_collect_the_star">
+        <item quantity="other">시간제한 내에 모든 단어의 짝을 맞추어 별을 {{num:num:1d}}개 다 모아보세요!</item>
+    </plurals>
+    <plurals name="math_you_are_missing_num_correct_optionyou_are_missing_num_c">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"선택하지 않은 정답이 {{num:num:1d}}개 있습니다.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="math_you_are_missing_num_point">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"점 {{num:num:1d}}개가 빠졌습니다\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="max_since_num">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}부터 맥스 이용\"}}}}</item>
+    </plurals>
+    <plurals name="milestone_april_gem_reward_title">
+        <item quantity="other">4월의 도전을 꾸준히 이어간 보상으로 &lt;span>보석 {{num:num:1d}}개&lt;/span>를 드립니다!</item>
+    </plurals>
+    <plurals name="milestone_august_gem_reward_title">
+        <item quantity="other">8월의 도전을 꾸준히 이어간 보⁠상⁠으⁠로 &lt;span>보석 {{num:num:1d}}개&lt;/span>를 드립니다!</item>
+    </plurals>
+    <plurals name="milestone_december_gem_reward_title">
+        <item quantity="other">12월의 도전을 꾸준히 이어간 보⁠상⁠으⁠로 &lt;span>보석 {{num:num:1d}}개&lt;/span>를 드립니다!</item>
+    </plurals>
+    <plurals name="milestone_february_gem_reward_title">
+        <item quantity="other">2월의 도전을 꾸준히 이어간 보상으로 &lt;span>보석 {{num:num:1d}}개&lt;/span>를 드립니다!</item>
+    </plurals>
+    <plurals name="milestone_january_gem_reward_title">
+        <item quantity="other">1월의 도전을 꾸준히 이어간 보상으로 &lt;span>보석 {{num:num:1d}}개&lt;/span>를 드립니다!</item>
+    </plurals>
+    <plurals name="milestone_july_gem_reward_title">
+        <item quantity="other">7월의 도전을 꾸준히 이어간 보상으로 &lt;span>보석 {{num:num:1d}}개&lt;/span>를 드립니다!</item>
+    </plurals>
+    <plurals name="milestone_june_gem_reward_title">
+        <item quantity="other">6월의 도전을 꾸준히 이어간 보상으로 &lt;span>보석 {{num:num:1d}}개&lt;/span>를 드립니다!</item>
+    </plurals>
+    <plurals name="milestone_march_gem_reward_title">
+        <item quantity="other">3월의 도전을 꾸준히 이어간 보상으로 &lt;span>보석 {{num:num:1d}}개&lt;/span>를 드립니다!</item>
+    </plurals>
+    <plurals name="milestone_may_gem_reward_title">
+        <item quantity="other">5월의 도전을 꾸준히 이어간 보상으로 &lt;span>보석 {{num:num:1d}}개&lt;/span>를 드립니다!</item>
+    </plurals>
+    <plurals name="milestone_november_gem_reward_title">
+        <item quantity="other">11월의 도전을 꾸준히 이어간 보⁠상⁠으⁠로 &lt;span>보석 {{num:num:1d}}개&lt;/span>를 드립니다!</item>
+    </plurals>
+    <plurals name="milestone_october_gem_reward_title">
+        <item quantity="other">10월의 도전을 꾸준히 이어간 보⁠상⁠으⁠로 &lt;span>보석 {{num:num:1d}}개&lt;/span>를 드립니다!</item>
+    </plurals>
+    <plurals name="milestone_september_gem_reward_title">
+        <item quantity="other">9월의 도전을 꾸준히 이어간 보⁠상⁠으⁠로 &lt;span>보석 {{num:num:1d}}개&lt;/span>를 드립니다!</item>
+    </plurals>
+    <plurals name="minutes_seconds_truncated">
+        <item quantity="other">{{num:minutes:1d}}분 {{string:seconds:2s}}초</item>
+    </plurals>
+    <plurals name="mistakes_inbox_get_started">
+        <item quantity="other">그럼 시작해볼까요? 이 레슨을 통해 틀린 문제 &lt;span>{{num:mistakesCount:1d}}개&lt;/span>를 바로잡아 보세요.</item>
+    </plurals>
+    <plurals name="month_no_caps">
+        <item quantity="other">{{num:number_1:1d}}개월</item>
+    </plurals>
+    <plurals name="monthly_challenge_objective">
+        <item quantity="other">퀘스트 {{num:num:1d}}개 완료하기</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">새 알림 %d개</item>
+        <item quantity="other">새 알림 %d개</item>
+    </plurals>
+    <plurals name="my_longest_streak_of_the_year_lasted_num_day">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"올해 최대 연속 학습 기록이 {{num:num:1d}}일이었네요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="my_longest_streak_only_lasted_num_day">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"가장 긴 연속 학습이 겨우 {{num:num:1d}}일이었네요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="n12_month_plan_offer_ends_in_spannum_dayspan">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"12개월 요금제 할인은 &lt;span>{{num:num:1d}}일&lt;/span> 후에 종료됩니다\"}}}}</item>
+    </plurals>
+    <plurals name="n12month_plan_offer_ends_in_spannum_dayspan">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"12개월 요금제 할인은 &lt;span>{{num:num:1d}}일&lt;/span> 후에 종료됩니다\"}}}}</item>
+    </plurals>
+    <plurals name="n2400__num_extra">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"2400 + {{num:num:1d}} 추가\"}}}}</item>
+    </plurals>
+    <plurals name="n4800__num_extra">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"4800 + {{num:num:1d}} 추가\"}}}}</item>
+    </plurals>
+    <plurals name="n_gems">
+        <item quantity="other">보석 {{num:gems:1d}}개</item>
+    </plurals>
+    <plurals name="name_a_new_strongperfect_streakstrong_is_num_days_away">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"{{string:name:1s}}님, 새로운 &lt;strong>완벽한 연속 학습&lt;/strong>까지 {{num:num:2d}}일 남았어요!\"}}}}</item>
+    </plurals>
+    <plurals name="name_added_num_friendname_added_num_friendsnum">
+        <item quantity="other">{{string:name:1s}}님이 친구를 {{num:num:2d}}명 추가했습니다!</item>
+    </plurals>
+    <plurals name="name_congratulated_other_learners_num_timename_congratulated">
+        <item quantity="other">{{string:name:1s}}님이 다른 학습자에게 {{num:num:2d}}번 축하 메시지를 보냈습니다!</item>
+    </plurals>
+    <plurals name="name_corrected_num_mistakename_corrected_num_mistakesnum">
+        <item quantity="other">{{string:name:1s}}님이 오답 {{num:num:2d}}개를 수정했습니다.</item>
+    </plurals>
+    <plurals name="name_earned_num_xpname_earned_num_xpnum">
+        <item quantity="other">{{string:name:1s}}님이 {{num:num:2d}} XP를 획득했습니다!</item>
+    </plurals>
+    <plurals name="name_has_not_yet_added_num_friendname_has_not_yet_added_num__1">
+        <item quantity="other">{{string:name:1s}}님이 아직 친구 {{num:num:2d}}명을 추가하지 못했습니다.</item>
+    </plurals>
+    <plurals name="name_has_not_yet_completed_num_daily_questname_has_not_yet_c">
+        <item quantity="other">{{string:name:1s}}님이 아직 오늘의 퀘스트 {{num:num:2d}}개를 완료하지 못했습니다.</item>
+    </plurals>
+    <plurals name="name_has_not_yet_completed_num_legendary_lessonname_has_not_">
+        <item quantity="other">{{string:name:1s}}님이 레전드 레슨 {{num:num:2d}}개를 아직 달성하지 못했습니다.</item>
+    </plurals>
+    <plurals name="name_has_not_yet_completed_num_lesson_after_1000pmname_has_n">
+        <item quantity="other">{{string:name:1s}}님이 밤 10시 이후 레슨 {{num:num:2d}}개를 아직 달성하지 못했습니다.</item>
+    </plurals>
+    <plurals name="name_has_not_yet_completed_num_lesson_before_900amname_has_n">
+        <item quantity="other">{{string:name:1s}}님이 오전 9시 이전 레슨 {{num:num:2d}}개를 아직 달성하지 못했습니다.</item>
+    </plurals>
+    <plurals name="name_has_not_yet_completed_num_perfect_lessonsname_has_not_y">
+        <item quantity="other">{{string:name:1s}}님이 만점 레슨 {{num:num:2d}}개를 아직 달성하지 못했습니다.</item>
+    </plurals>
+    <plurals name="name_has_not_yet_completed_num_perfect_weekname_has_not_yet_">
+        <item quantity="other">{{string:name:1s}}님이 완벽한 연속 학습 {{num:num:2d}}주를 아직 달성하지 못했습니다.</item>
+    </plurals>
+    <plurals name="name_has_not_yet_congratulated_learners_num_timename_has_not">
+        <item quantity="other">{{string:name:1s}}님이 다른 학습자에게 아직 축하 메시지를 {{num:num:2d}}번 보내지 않았습니다.</item>
+    </plurals>
+    <plurals name="name_has_not_yet_corrected_num_mistakename_has_not_yet_corre">
+        <item quantity="other">{{string:name:1s}}님이 오답 {{num:num:2d}}개를 아직 수정하지 못했습니다.</item>
+    </plurals>
+    <plurals name="name_has_not_yet_earned_num_xp_from_timed_challengesname_has">
+        <item quantity="other">{{string:name:1s}}님이 시간제한 도전에서 아직 {{num:num:2d}} XP를 달성하지 못했습니다.</item>
+    </plurals>
+    <plurals name="name_has_not_yet_earned_num_xpname_has_not_yet_earned_num_xp">
+        <item quantity="other">{{string:name:1s}}님이 아직 {{num:num:2d}} XP를 달성하지 못했습니다.</item>
+    </plurals>
+    <plurals name="name_has_not_yet_found_num_new_wordsname_has_not_yet_found_n">
+        <item quantity="other">{{string:name:1s}}님이 새로운 단어 수 {{num:num:2d}}개를 아직 달성하지 못했습니다.</item>
+    </plurals>
+    <plurals name="name_reached_num_daily_questname_reached_num_daily_questsnum">
+        <item quantity="other">{{string:name:1s}}님이 오늘의 퀘스트 {{num:num:2d}}개를 완료했습니다.</item>
+    </plurals>
+    <plurals name="name_reached_num_legendary_lessonname_reached_num_legendary_">
+        <item quantity="other">{{string:name:1s}}님이 레전드 레슨 {{num:num:2d}}개를 달성했습니다!</item>
+    </plurals>
+    <plurals name="name_reached_num_lesson_after_1000pmname_reached_num_lessons">
+        <item quantity="other">{{string:name:1s}}님이 밤 10시 이후 레슨 {{num:num:2d}}개를 완료했습니다.</item>
+    </plurals>
+    <plurals name="name_reached_num_lesson_before_900amname_reached_num_lessons">
+        <item quantity="other">{{string:name:1s}}님이 오전 9시 이전 레슨 {{num:num:2d}}개를 달성했습니다!</item>
+    </plurals>
+    <plurals name="name_reached_num_new_wordname_reached_num_new_wordsnum">
+        <item quantity="other">{{string:name:1s}}님이 새로운 단어 수 {{num:num:2d}}개를 달성했습니다!</item>
+    </plurals>
+    <plurals name="name_reached_num_perfect_lessonname_reached_num_perfect_less">
+        <item quantity="other">{{string:name:1s}}님이 만점 레슨 {{num:num:2d}}개를 달성했습니다!</item>
+    </plurals>
+    <plurals name="name_reached_num_perfect_weekname_reached_num_perfect_weeksn">
+        <item quantity="other">{{string:name:1s}}님이 완벽한 연속 학습 {{num:num:2d}}주를 달성했습니다!</item>
+    </plurals>
+    <plurals name="name_reached_num_xp_in_timed_challengesname_reached_num_xp_i">
+        <item quantity="other">{{string:name:1s}}님이 시간제한 도전에서 {{num:num:2d}} XP를 달성했습니다!</item>
+    </plurals>
+    <plurals name="names_best_league_finish_was_num_in_amethyst_leaguenames_bes">
+        <item quantity="other">{{string:name:1s}}님의 최고 리그 순위는 자수정 리그 {{num:num:2d}}위였습니다!</item>
+    </plurals>
+    <plurals name="names_best_league_finish_was_num_in_bronze_leaguenames_best_">
+        <item quantity="other">{{string:name:1s}}님의 최고 리그 순위는 브론즈 리그 {{num:num:2d}}위였습니다!</item>
+    </plurals>
+    <plurals name="names_best_league_finish_was_num_in_diamond_leaguenames_best">
+        <item quantity="other">{{string:name:1s}}님의 최고 리그 순위는 다이아몬드 리그 {{num:num:2d}}위였습니다!</item>
+    </plurals>
+    <plurals name="names_best_league_finish_was_num_in_diamond_tournamentnames_">
+        <item quantity="other">{{string:name:1s}}님의 최고 리그 순위는 다이아몬드 토너먼트 {{num:num:2d}}위였습니다!</item>
+    </plurals>
+    <plurals name="names_best_league_finish_was_num_in_emerald_leaguenames_best">
+        <item quantity="other">{{string:name:1s}}님의 최고 리그 순위는 에메랄드 리그 {{num:num:2d}}위였습니다!</item>
+    </plurals>
+    <plurals name="names_best_league_finish_was_num_in_gold_leaguenames_best_le">
+        <item quantity="other">{{string:name:1s}}님의 최고 리그 순위는 골드 리그 {{num:num:2d}}위였습니다!</item>
+    </plurals>
+    <plurals name="names_best_league_finish_was_num_in_obsidian_leaguenames_bes">
+        <item quantity="other">{{string:name:1s}}님의 최고 리그 순위는 흑요석 리그 {{num:num:2d}}위였습니다!</item>
+    </plurals>
+    <plurals name="names_best_league_finish_was_num_in_pearl_leaguenames_best_l">
+        <item quantity="other">{{string:name:1s}}님의 최고 리그 순위는 펄 리그 {{num:num:2d}}위였습니다!</item>
+    </plurals>
+    <plurals name="names_best_league_finish_was_num_in_ruby_leaguenames_best_le">
+        <item quantity="other">{{string:name:1s}}님의 최고 리그 순위는 루비 리그 {{num:num:2d}}위였습니다!</item>
+    </plurals>
+    <plurals name="names_best_league_finish_was_num_in_sapphire_leaguenames_bes">
+        <item quantity="other">{{string:name:1s}}님의 최고 리그 순위는 사파이어 리그 {{num:num:2d}}위였습니다!</item>
+    </plurals>
+    <plurals name="names_best_league_finish_was_num_in_silver_leaguenames_best_">
+        <item quantity="other">{{string:name:1s}}님의 최고 리그 순위는 실버 리그 {{num:num:2d}}위였습니다!</item>
+    </plurals>
+    <plurals name="names_longest_streak_is_numnames_longest_streak_is_numnum">
+        <item quantity="other">{{string:name:1s}}님의 연속 학습 최고 기록은 {{num:num:2d}}일입니다!</item>
+    </plurals>
+    <plurals name="names_record_for_most_xp_earned_in_a_single_day_is_numnames_">
+        <item quantity="other">{{string:name:1s}}님의 일일 최다 XP 기록은 {{num:num:2d}} XP입니다!</item>
+    </plurals>
+    <plurals name="names_record_for_perfect_lessons_in_a_single_day_is_numnames">
+        <item quantity="other">{{string:name:1s}}님의 하루 만점 레슨 횟수 최고 기록은 {{num:num:2d}}개입니다!</item>
+    </plurals>
+    <plurals name="next_in_num_day">
+        <item quantity="other">다음 퀘스트 시작: {{num:num:1d}}일 후</item>
+    </plurals>
+    <plurals name="next_in_num_hour">
+        <item quantity="other">다음 퀘스트 시작: {{num:num:1d}}시간 후</item>
+    </plurals>
+    <plurals name="next_in_num_minute">
+        <item quantity="other">다음 퀘스트 시작: {{num:num:1d}}분 후</item>
+    </plurals>
+    <plurals name="next_in_num_minute_2">
+        <item quantity="other">다음 퀘스트 시작: {{num:num:1d}}분 후</item>
+    </plurals>
+    <plurals name="next_in_num_second">
+        <item quantity="other">다음 퀘스트 시작: {{num:num:1d}}초 후</item>
+    </plurals>
+    <plurals name="next_in_num_second_2">
+        <item quantity="other">다음 퀘스트 시작: {{num:num:1d}}초 후</item>
+    </plurals>
+    <plurals name="next_in_numh">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"다음 충전: {{num:num:1d}}시간 후\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="next_in_numh_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"다음 충전: {{num:num:1d}}시간 후\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="next_quest_num_days">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"다음 퀘스트 시작: {{num:num:1d}}일 후\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="next_quest_num_hours">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"다음 퀘스트 시작: {{num:num:1d}}시간 후\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="next_quest_num_mins">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"다음 퀘스트 시작: {{num:num:1d}}분 후\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="next_quest_num_sec">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"다음 퀘스트 시작: {{num:num:1d}}초 후\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="nice_teamwork_earn_double_xp_for_the_next_spannum_minutespan">
+        <item quantity="other">훌륭한 팀워크네요! 앞으로 &lt;span>{{num:num:1d}}분&lt;/span> 동안 XP를 두 배로 획득하세요.</item>
+    </plurals>
+    <plurals name="nice_teamwork_earn_triple_xp_for_the_next_spannum_minutespan">
+        <item quantity="other">훌륭한 팀워크네요! 앞으로 &lt;span>{{num:num:1d}}분&lt;/span> 동안 XP를 세 배로 획득하세요.</item>
+    </plurals>
+    <plurals name="nice_you_extended_your_streak_with_strongnum_minutestrong_le">
+        <item quantity="other">나이스! 오늘 자정까지 &lt;strong>{{num:num:1d}}분&lt;/strong>을 남기고 연속 학습 기록을 연장했어요.</item>
+    </plurals>
+    <plurals name="nice_youve_earned_num_xp">
+        <item quantity="other">잘하셨어요! &lt;span>{{num:num:1d}} XP&lt;/span>를 획득했습니다. 그럼 속도를 좀 더 내볼까요?</item>
+    </plurals>
+    <plurals name="night_owl_se_body">
+        <item quantity="other">상자는 &lt;strong>{{num:num:1d}}시간&lt;/strong> 후에 잠금 해제됩니다. 내일 정오 이전에 스토어에서 꼭 받으세요!</item>
+    </plurals>
+    <plurals name="night_owl_se_body_opt_in">
+        <item quantity="other">상자는 &lt;strong>{{num:num:1d}}시간&lt;/strong> 후에 잠금 해제됩니다. 내일 정오 이전에 스토어에서 꼭 받아가세요. 잊지 않도록 알림을 활성화하세요!</item>
+    </plurals>
+    <plurals name="nonstop_learning_spantry_free_for_num_dayspan">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"끊김없는 학습. &lt;span>{{num:num:1d}}일 동안 무료로 체험하세요!&lt;/span>\"}}}}</item>
+    </plurals>
+    <plurals name="nudge_num_90_accuracy_lesson_remaining">
+        <item quantity="other">레슨 {{num:num:1d}}개를 정확도 90%로 완료하면 됩니다.</item>
+    </plurals>
+    <plurals name="nudge_num_lesson_remaining">
+        <item quantity="other">레슨 {{num:num:1d}}개만 더 완료하면 됩니다.</item>
+    </plurals>
+    <plurals name="nudge_num_perfect_lesson_remaining">
+        <item quantity="other">레슨 {{num:num:1d}}개만 만점으로 완료하면 됩니다.</item>
+    </plurals>
+    <plurals name="nudge_num_xp_remaining">
+        <item quantity="other">{{num:num:1d}} XP만 더 획득하면 됩니다.</item>
+    </plurals>
+    <plurals name="nudge_send_another_in_num_hour">
+        <item quantity="other">&lt;strong>{{num:num:1d}}시간&lt;/strong> 후에 콕 찌르기를 다시 보내세요</item>
+    </plurals>
+    <plurals name="nudge_send_another_in_num_minute">
+        <item quantity="other">&lt;strong>{{num:num:1d}}분&lt;/strong> 후에 콕 찌르기를 다시 보내세요</item>
+    </plurals>
+    <plurals name="num_bonus_xpnum_bonus_xpnum">
+        <item quantity="other">+{{num:num:1d}} XP 보너스</item>
+    </plurals>
+    <plurals name="num_comment">
+        <item quantity="other">댓글 {{num:num:1d}}개</item>
+    </plurals>
+    <plurals name="num_contact">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"연락처 {{num:num:1d}}명\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_contacts">
+        <item quantity="other">연락처 {{num:num:1d}}개</item>
+    </plurals>
+    <plurals name="num_day">
+        <item quantity="other">{{num:num:1d}}일</item>
+    </plurals>
+    <plurals name="num_day_1">
+        <item quantity="other">{{num:num:1d}}일</item>
+    </plurals>
+    <plurals name="num_day_2">
+        <item quantity="other">{{num:num:1d}}일</item>
+    </plurals>
+    <plurals name="num_day_3">
+        <item quantity="other">{{num:num:1d}}일</item>
+    </plurals>
+    <plurals name="num_day_4">
+        <item quantity="other">{{num:num:1d}}일</item>
+    </plurals>
+    <plurals name="num_day_before">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}일 전\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_day_free_trial">
+        <item quantity="other">{{num:num:1d}}일 무료 체험</item>
+    </plurals>
+    <plurals name="num_day_go_firstname">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:2d}}일. {{string:first_name:1s}}님 고고\"}}}}</item>
+    </plurals>
+    <plurals name="num_daynum_daysnum_1">
+        <item quantity="other">{{num:num:1d}}일</item>
+    </plurals>
+    <plurals name="num_days_remaining_on_trial">
+        <item quantity="other">무료 체험이 &lt;b>{{num:num:1d}}일&lt;/b> 남았습니다</item>
+    </plurals>
+    <plurals name="num_elo">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"Elo {{num:num:1d}}점\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_energy">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"에너지 +{{num:num:1d}}\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_energy_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"에너지 +{{num:num:1d}}\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_energy_2">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"에너지 +{{num:num:1d}}\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_extra">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}% 추가\"}}}}</item>
+    </plurals>
+    <plurals name="num_extra_freezes">
+        <item quantity="other">추가 일시 멈춤 {{num:num:1d}}개</item>
+    </plurals>
+    <plurals name="num_follower_you_know">
+        <item quantity="other">공통 팔로워가 {{num:num:1d}}명 있습니다</item>
+    </plurals>
+    <plurals name="num_free_energy">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"무료 에너지 {{num:num:1d}}개\"}}}}</item>
+    </plurals>
+    <plurals name="num_gem">
+        <item quantity="other">보석 +{{num:num:1d}}개</item>
+    </plurals>
+    <plurals name="num_gem_2">
+        <item quantity="other">보석 +{{num:num:1d}}개</item>
+    </plurals>
+    <plurals name="num_gem_received">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"보석 {{num:num:1d}}개를 획득했습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="num_gems_rewarded">
+        <item quantity="other">보석 +{{num:num:1d}}개</item>
+    </plurals>
+    <plurals name="num_hr">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}시간\"}}}}</item>
+    </plurals>
+    <plurals name="num_hr_2">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}시간\"}}}}</item>
+    </plurals>
+    <plurals name="num_invite_remainingnum_invites_remainingnum">
+        <item quantity="other">남은 초대 {{num:num:1d}}건</item>
+    </plurals>
+    <plurals name="num_lesson">
+        <item quantity="other">레슨 {{num:num:1d}}개</item>
+    </plurals>
+    <plurals name="num_lessons">
+        <item quantity="other">레슨 {{num:num:1d}}개</item>
+    </plurals>
+    <plurals name="num_max_account">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"맥스 계정 {{num:num:1d}}개\"}}}}</item>
+    </plurals>
+    <plurals name="num_min">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}분\"}}}}</item>
+    </plurals>
+    <plurals name="num_min_2">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}분\"}}}}</item>
+    </plurals>
+    <plurals name="num_minute_call_wow">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}분 동안 통화했네요. 와우.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_minute_talking">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}분간의 대화였네요\"}}}}</item>
+    </plurals>
+    <plurals name="num_minute_talking_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}분 동안 말했다고요?\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_minute_well_spent">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}분 동안 의미 있는 시간을 보냈네요\"}}}}</item>
+    </plurals>
+    <plurals name="num_mistake_fixed">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"오답 {{num:num:1d}}개를 수정했어요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_mistake_on_this_move">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"이번 수에서 실수가 {{num:num:1d}}개입니다\"}}}}</item>
+    </plurals>
+    <plurals name="num_mistakenum_mistakesnum">
+        <item quantity="other">틀린 문제 {{num:num:1d}}개</item>
+    </plurals>
+    <plurals name="num_mistakenum_mistakesnum_1">
+        <item quantity="other">틀린 문제 {{num:num:1d}}+개</item>
+    </plurals>
+    <plurals name="num_month_free_trial">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}개월 무료 체험\"}}}}</item>
+    </plurals>
+    <plurals name="num_more_corrected_mistake_will_upgrade_mistakes_mechanicnum">
+        <item quantity="other">오답을 {{num:num:1d}}개 더 수정하여 오답 정비공 업적을 업그레이드하세요!</item>
+    </plurals>
+    <plurals name="num_more_legendary_lesson_will_upgrade_legendnum_more_legend">
+        <item quantity="other">레전드 레슨을 {{num:num:1d}}개 더 완료하여 레전드 업적을 업그레이드하세요!</item>
+    </plurals>
+    <plurals name="num_more_lesson_after_1000pm_will_upgrade_sleepwalkernum_mor">
+        <item quantity="other">밤 10시 이후에 레슨 {{num:num:1d}}개를 더 완료하여 올빼미 학습자 업적을 업그레이드하세요!</item>
+    </plurals>
+    <plurals name="num_more_lesson_before_900am_will_upgrade_early_risernum_mor">
+        <item quantity="other">오전 9시 이전에 레슨 {{num:num:1d}}개를 더 완료하여 종달새 학습자 업적을 업그레이드하세요!</item>
+    </plurals>
+    <plurals name="num_more_lesson_to_go">
+        <item quantity="other">레슨 {{num:num:1d}}개만 더 완료하면 돼요!</item>
+    </plurals>
+    <plurals name="num_more_new_word_will_upgrade_word_collectornum_more_new_wo">
+        <item quantity="other">새로운 단어를 {{num:num:1d}}개 더 수집하여 단어 수집가 업적을 업그레이드하세요!</item>
+    </plurals>
+    <plurals name="num_more_perfect_lesson_will_upgrade_flawless_finishernum_mo">
+        <item quantity="other">만점 레슨을 {{num:num:1d}}개 더 달성하여 무결점 학습자 업적을 업그레이드하세요!</item>
+    </plurals>
+    <plurals name="num_more_perfect_week_will_upgrade_the_perfect_week_achievem">
+        <item quantity="other">완벽한 연속 학습 주를 {{num:num:1d}}번만 더 완료하면 완벽한 일주일 업적을 달성할 수 있습니다!</item>
+    </plurals>
+    <plurals name="num_more_quest_will_upgrade_quest_explorernum_more_quests_wi">
+        <item quantity="other">퀘스트를 {{num:num:1d}}개 더 완료하여 퀘스트 탐험가 업적을 업그레이드하세요!</item>
+    </plurals>
+    <plurals name="num_more_xp_in_timed_challenge_will_upgrade_speed_racernum_m">
+        <item quantity="other">시간제한 도전에서 {{num:num:1d}} XP를 더 획득하여 스피드 레이서 업적을 업그레이드하세요!</item>
+    </plurals>
+    <plurals name="num_more_xp_will_upgrade_xp_olympiannum_more_xp_will_upgrade">
+        <item quantity="other">{{num:num:1d}} XP를 더 획득하여 XP 메⁠달⁠리⁠스⁠트 업적을 업⁠그⁠레⁠이⁠드⁠하⁠세⁠요⁠!</item>
+    </plurals>
+    <plurals name="num_new_word_in_one_lesson_youre_unstoppable">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"레슨 하나에서 새로운 단어 {{num:num:1d}}개라고요? 정말 진격의 행진이네요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_of_3">
+        <item quantity="other">{{num:num:1d}}/3</item>
+    </plurals>
+    <plurals name="num_of_9">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}/9\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_of_your_friend_streaks_ended_good_runnum_of_your_friend_">
+        <item quantity="other">친구와의 연속 학습 {{num:num:1d}}개가 종료되었습니다. 좋은 시도였어요!</item>
+    </plurals>
+    <plurals name="num_off">
+        <item quantity="other">{{num:num:1d}}% 할인!</item>
+    </plurals>
+    <plurals name="num_other_learner_is_on_another_strongperfect_weekstrong_too">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"다른 학습자 {{num:num:1d}}명이 &lt;strong>완벽한 일주일&lt;/strong> 달성을 위해 또 한번 노력하고 있어요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_other_learner_just_earned_a_strongperfect_streakstrong_t">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"다른 학습자 {{num:num:1d}}명도 방금 &lt;strong>완벽한 연속 학습&lt;/strong>을 달성했어요!\"}}}}</item>
+    </plurals>
+    <plurals name="num_percent">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}%\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_percent_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}%\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_perfect_lessons">
+        <item quantity="other">만점 레슨 {{num:num:1d}}개</item>
+    </plurals>
+    <plurals name="num_perfect_solve">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"만점으로 해결한 퍼즐 {{num:num:1d}}개\"}}}}</item>
+    </plurals>
+    <plurals name="num_piece">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"기물 {{num:num:1d}}개\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_piece_1">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"조각 {{num:num:1d}}개\"}}}}</item>
+    </plurals>
+    <plurals name="num_piece_2">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"조각 {{num:num:1d}}개\"}}}}</item>
+    </plurals>
+    <plurals name="num_places">
+        <item quantity="other">{{num:num:1d}}위</item>
+    </plurals>
+    <plurals name="num_point">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}포인트\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_quest_point">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"퀘스트 점수 +{{num:num:1d}}\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_questnin_a_rownum_questsnin_a_rownum">
+        <item quantity="other">"{{num:num:1d}}개 퀘스트
+연속 완료"</item>
+    </plurals>
+    <plurals name="num_resultnum_resultsnum">
+        <item quantity="other">결과 {{num:num:1d}}개</item>
+    </plurals>
+    <plurals name="num_right_answers_in_a_row_keep_it_up">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}번 연속 정답이라고요? 계속 화이팅하세요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_right_answers_in_a_row_lets_go">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}번 연속 정답입니다. 계속 가보아요!\"}}}}</item>
+    </plurals>
+    <plurals name="num_second">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}초\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_song_plays_left">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}회 남음\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_speaking_challenge">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"말하기 도전 {{num:num:1d}}개!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_spot_or_spots_left">
+        <item quantity="other">{{num:num:1d}}명 더 추가 가능</item>
+    </plurals>
+    <plurals name="num_step_left">
+        <item quantity="other">{{num:num:1d}}단계 남음</item>
+    </plurals>
+    <plurals name="num_time_left">
+        <item quantity="other">남은 시간 {{string:time:1s}}</item>
+    </plurals>
+    <plurals name="num_total_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"총 {{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_unitnum_unitsnum">
+        <item quantity="other">{{num:num:1d}}개 유닛</item>
+    </plurals>
+    <plurals name="num_weeknum_weeksnum">
+        <item quantity="other">{{num:num:1d}}주</item>
+    </plurals>
+    <plurals name="num_whole_minute_in_human_time">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"인간 시간으로 자그마치 {{num:num:1d}}분이었어요\"}}}}</item>
+    </plurals>
+    <plurals name="num_win">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}} 승리 횟수\"}}}}</item>
+    </plurals>
+    <plurals name="num_word">
+        <item quantity="other">{{num:num:1d}}단어</item>
+    </plurals>
+    <plurals name="num_word__week">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"단어 {{num:num:1d}}개/주\"}}}}</item>
+    </plurals>
+    <plurals name="num_xp">
+        <item quantity="other">{{num:num:1d}} XP</item>
+    </plurals>
+    <plurals name="num_xp_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"+{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_xp_2">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_xp_3">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"+{{num:num:1d}} XP\"}}}}</item>
+    </plurals>
+    <plurals name="num_xp_4">
+        <item quantity="other">{{num:num:1d}} XP</item>
+    </plurals>
+    <plurals name="num_xp_in_chess_im_not_stopping">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"체스에서 {{num:num:1d}} XP를 획득했어요. 멈추지 않아요!\"}}}}</item>
+    </plurals>
+    <plurals name="num_xp_in_math_im_not_stopping">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"수학에서 {{num:num:1d}} XP 획득. 멈추지 않아요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="num_xp_in_music_im_not_stopping">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"음악에서 {{num:num:1d}} XP를 획득했어요. 멈추지 않아요!\"}}}}</item>
+    </plurals>
+    <plurals name="num_years">
+        <item quantity="other">{{num:num:1d}}년+</item>
+    </plurals>
+    <plurals name="numdays_day">
+        <item quantity="other">{{num:num_days:1d}}일</item>
+    </plurals>
+    <plurals name="numdays_day_1">
+        <item quantity="other">{{num:num_days:1d}}일</item>
+    </plurals>
+    <plurals name="numdaysd">
+        <item quantity="other">{{num:num_days:1d}}일</item>
+    </plurals>
+    <plurals name="numdaysd_1">
+        <item quantity="other">{{num:num_days:1d}}일</item>
+    </plurals>
+    <plurals name="numh">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}시간\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="numhours_hour">
+        <item quantity="other">{{num:num_hours:1d}}시간</item>
+    </plurals>
+    <plurals name="numhoursh">
+        <item quantity="other">{{num:num_hours:1d}}시간</item>
+    </plurals>
+    <plurals name="numhoursh_1">
+        <item quantity="other">{{num:num_hours:1d}}시간</item>
+    </plurals>
+    <plurals name="numminutes_minute">
+        <item quantity="other">{{num:num_minutes:1d}}분</item>
+    </plurals>
+    <plurals name="numminutesm">
+        <item quantity="other">{{num:num_minutes:1d}}분</item>
+    </plurals>
+    <plurals name="numminutesm_1">
+        <item quantity="other">{{num:num_minutes:1d}}분</item>
+    </plurals>
+    <plurals name="numnotifsoff_notification_turned_offnumnotifsoff_notificatio">
+        <item quantity="other">알림 {{string:num_notifs_off:1d}}개 꺼짐</item>
+    </plurals>
+    <plurals name="numtries_chance_left">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num_tries\": {\"other\": \"기회가 {{num:num_tries:1d}}번 남았습니다!\"}}, \"text\": \"{{plural:cardinal:num_tries:1d}}\"}}</item>
+    </plurals>
+    <plurals name="offer_ends_in_num_days">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"이 할인은 &lt;span>{{num:num:1d}}일&lt;/span> 후에 종료됩니다.\"}}}}</item>
+    </plurals>
+    <plurals name="offer_ends_in_spannum_dayspan">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"이 할인은 &lt;span>{{num:num:1d}}일&lt;/span> 후에 종료됩니다.\"}}}}</item>
+    </plurals>
+    <plurals name="offer_ends_in_spannum_dayspan_1">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"이 할인은 &lt;span>{{num:num:1d}}일&lt;/span> 후에 종료됩니다.\"}}}}</item>
+    </plurals>
+    <plurals name="offer_ends_in_spannum_dayspan_2">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"이 할인은 &lt;span>{{num:num:1d}}일&lt;/span> 후에 종료됩니다.\"}}}}</item>
+    </plurals>
+    <plurals name="offer_ends_in_spannum_dayspan_3">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"이 할인은 &lt;span>{{num:num:1d}}일&lt;/span> 후에 종료됩니다.\"}}}}</item>
+    </plurals>
+    <plurals name="oh_youre_serious_about_this_can_you_reach_day_num">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"공부에 진심이시군요! {{num:num:1d}}일까지 달성할 수 있을까요?\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="okay_get_ready_for_unit_num_lesson_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"좋아요! 유닛 {{num:num:1d}} 레슨 1부터 시작합니다.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="okay_heres_your_first_spannum_minutespan_match_with_another_">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"좋아요! 다른 플레이어와의 첫 &lt;span>{{num:num:1d}}분&lt;/span> 대결이에요.\"}}}}</item>
+    </plurals>
+    <plurals name="okay_practice_strongnum_minutestrong_every_day_to_reach_that">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"좋아요! 목표를 달성하기 위해 매일 &lt;strong>{{num:num:1d}}분&lt;/strong> 동안 연습하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="only_num_card_away">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"카드 {{num:num:1d}}개만 더 하면 돼요\"}}}}</item>
+    </plurals>
+    <plurals name="only_num_left_get_1_more_minute_to_finish_or_lose_your_spann">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}개밖에 안 남았어요! &lt;span>{{num:numxp:2d}} XP&lt;/span>를 잃지 않도록 1분을 추가하여 레슨을 완료하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="only_num_left_use_a_timer_boost_to_add_an_extra_minuteonly_n">
+        <item quantity="other">{{num:num:1d}}개밖에 안 남았습니다! 타이머 부스트를 사용하여 1분을 추가하세요.</item>
+    </plurals>
+    <plurals name="only_num_match_left_use_a_timer_boost_to_add_an_extra_minute">
+        <item quantity="other">{{num:num:1d}}짝밖에 안 남았습니다! 타이머 부스트를 사용하여 1분을 추가하세요.</item>
+    </plurals>
+    <plurals name="only_span1_day_leftspan_to_earn_back_your_num_day_streakonly">
+        <item quantity="other">{{num:num:1d}}일 연속 학습 기록을 되찾을 시간이 단 &lt;span>1일 남았습니다&lt;/span>!</item>
+    </plurals>
+    <plurals name="only_span2_days_leftspan_to_earn_back_your_num_day_streakonl">
+        <item quantity="other">{{num:num:1d}}일 연속 학습 기록을 되찾을 시간이 단 &lt;span>2일 남았습니다&lt;/span>!</item>
+    </plurals>
+    <plurals name="only_span2_days_leftspan_to_repair_your_num_day_streak">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}일 연속 학습 복구 기간이 단 &lt;span>2일 남았어요&lt;/span>!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="only_span3_days_leftspan_to_earn_back_your_num_day_streak">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}일 연속 학습 기록을 복구하기까지 단 &lt;span>3일 남았습니다&lt;/span>!\"}}}}</item>
+    </plurals>
+    <plurals name="only_span3_days_leftspan_to_repair_your_num_day_streak">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}일 연속 학습을 복구할 시간이 단 &lt;span>3일 남았어요&lt;/span>!\"}}}}</item>
+    </plurals>
+    <plurals name="only_span4_days_leftspan_to_earn_back_your_num_day_streak">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}일 연속 학습 기록 복구 기한이 단 &lt;span>4일 남았습니다&lt;/span>!\"}}}}</item>
+    </plurals>
+    <plurals name="only_span4_days_leftspan_to_repair_your_num_day_streak">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}일 연속 학습을 복구할 시간이 단 &lt;span>4일 남았어요&lt;/span>!\"}}}}</item>
+    </plurals>
+    <plurals name="only_span5_days_leftspan_to_earn_back_your_num_day_streak">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}일 연속 학습 기록을 복구 기한이 단 &lt;span>5일 남았습니다&lt;/span>!\"}}}}</item>
+    </plurals>
+    <plurals name="only_strongnum_more_lessonstrong_to_finish_this_unit">
+        <item quantity="other">&lt;strong>레슨 {{num:num:1d}}개만 더&lt;/strong> 하면 이 유닛을 완료할 수 있어요!</item>
+    </plurals>
+    <plurals name="only_strongnumstrong_of_learners_extended_their_streak_befor">
+        <item quantity="other">회원님보다 연속 학습 기록을 먼저 연장한 학습자가 &lt;strong>{{num:num:1d}}%&lt;/strong>에 불과합니다. 훌륭해요!</item>
+    </plurals>
+    <plurals name="oscar_coach_first_checkpoint">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>를 드릴게요! 브라보!</item>
+    </plurals>
+    <plurals name="oscar_coach_second_checkpoint">
+        <item quantity="other">벌써 &lt;span>{{num:num:1d}} XP&lt;/span>예요! 이건 진정한 걸작이에요!</item>
+    </plurals>
+    <plurals name="over_bnum_millionb_people_are_learning_chess_on_sovereign">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"듀오링고에서 체스를 공부하는 사람들이 &lt;b>{{num:num:1d}}00만&lt;/b> 명이 넘어요!\"}}}}</item>
+    </plurals>
+    <plurals name="perfect_num_xp">
+        <item quantity="other">"{\"plural\": {\"cases\": {\"num\": {\"other\": \"완벽해요
++{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}"</item>
+    </plurals>
+    <plurals name="pick_a_plan_for_after_your_spannum_day_free_trialspan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;span>{{num:num:1d}}일 무료 체험&lt;/span> 후에 이용할 요금제를 선택하세요\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="play_a_person_num_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"다른 이용자와 대결하기 +{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="play_for_free_num_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"무료로 연주하기 +{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="play_num_perfect_song">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"노래 {{num:num:1d}}곡을 완벽하게 연주하세요\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="play_num_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"연주하기 +{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="play_oscar_num_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"오스카와 대결하기 +{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="plus_renew_notification">
+        <item quantity="other">무료 체험 종료 &lt;b>{{num:num:1d}}일&lt;/b> 전에 알림을 보내드립니다!</item>
+    </plurals>
+    <plurals name="plus_trial_notification">
+        <item quantity="other">무료 체험 종료 &lt;b>{{num:num:1d}}일&lt;/b> 전에 알림을 보⁠내⁠드⁠립⁠니⁠다⁠. 마음 편히 즐⁠기⁠세⁠요⁠!</item>
+    </plurals>
+    <plurals name="points_gain">
+        <item quantity="other">+{{num:num:1d}}명</item>
+    </plurals>
+    <plurals name="practice_2_more_days_in_a_row_to_split_a_strongnum_gemstrong">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"2일 더 연속으로 연습하여 보상으로 &lt;strong>보석 {{num:num:1d}}개&lt;/strong>를 나눠 가지세요!\"}}}}</item>
+    </plurals>
+    <plurals name="practice_4_more_days_in_a_row_to_split_a_strongnum_gemstrong">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"연속으로 4일 더 연습하여 보상으로 &lt;strong>보석 {{num:num:1d}}개&lt;/strong>를 나눠 가지세요!\"}}}}</item>
+    </plurals>
+    <plurals name="practice_6_more_days_in_a_row_to_split_a_strongnum_gemstrong">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"연속으로 6일 더 연습하여 보상으로 &lt;strong>보석 {{num:num:1d}}개를&lt;/strong> 나눠 가지세요!\"}}}}</item>
+    </plurals>
+    <plurals name="practice_num_more_day_to_evolve_your_flame">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}일 더 연습하면 불꽃이 진화해요!\"}}}}</item>
+    </plurals>
+    <plurals name="practice_strongnum_minutestrong_every_day_to_reach_that_goal">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"목표를 달성하기 위해 매일 &lt;strong>{{num:num:1d}}분&lt;/strong> 동안 연습하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="practice_strongnum_more_daysstrong_for_a_perfect_week_reward">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;strong>{{num:num:1d}}일 더&lt;/strong> 연습하여 완벽한 연속 학습 주 보상을 획득하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="price_for_num_month_of_super_sovereign">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{string:price:2s}}에 슈퍼 듀오링고 {{num:num:1d}}개월 이용하기\"}}}}</item>
+    </plurals>
+    <plurals name="price_for_num_month_of_super_sovereign_1">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{string:price:2s}}에 슈퍼 듀오링고 {{num:num:1d}}개월 이용하기\"}}}}</item>
+    </plurals>
+    <plurals name="profile_day_streak">
+        <item quantity="other">연속 학습 일수</item>
+    </plurals>
+    <plurals name="profile_total_xp">
+        <item quantity="other">총 XP</item>
+    </plurals>
+    <plurals name="profile_week_number">
+        <item quantity="other">{{num:num_weeks:1d}}주 차</item>
+    </plurals>
+    <plurals name="protect_your_num_day_streak_with_daily_reminders">
+        <item quantity="other">매일 학습 알림으로 &lt;span>{{num:num:1d}}일 연속 학습 기록&lt;/span>을 보호하세요!</item>
+    </plurals>
+    <plurals name="put_your_ears_on_alert_youll_listen_spannum_timespan_in_this">
+        <item quantity="other">귀를 활짝 열어주세요! 이 연습 세션에서는 &lt;span>{{num:num:1d}}개&lt;/span>의 문장을 듣게 됩니다.</item>
+    </plurals>
+    <plurals name="ramp_up_intro_purchase_timer_boost_subtitle">
+        <item quantity="other">타이머 부스트를 사용하여 시간이 다 되었을 때 {{num:minutes:1d}}분을 추가하세요!</item>
+    </plurals>
+    <plurals name="ramp_up_lightning_coach_message_first">
+        <item quantity="other">{{num:num_xp:1d}} XP 획득에 성공! 좀 더 어렵게 가볼게요!</item>
+    </plurals>
+    <plurals name="ramp_up_lightning_coach_message_second">
+        <item quantity="other">{{num:num_xp:1d}} XP 획득에 성공! 이제부터는 쉽지 않을 거예요!</item>
+    </plurals>
+    <plurals name="ramp_up_lightning_promo_title">
+        <item quantity="other">시간제한 라운드를 통해 최대 &lt;span>{{num:num:1d}} XP&lt;/span>를 획득하세요!</item>
+    </plurals>
+    <plurals name="ramp_up_lightning_subtitle_format">
+        <item quantity="other">라운드당 최대 {{num:xp_amount:1d}} XP를 획득하세요.</item>
+    </plurals>
+    <plurals name="ramp_up_promo_title">
+        <item quantity="other">XP 늘리기 도전을 통해 최대 &lt;span>{{num:num:1d}} XP&lt;/span>를 획득하세요!</item>
+    </plurals>
+    <plurals name="ramp_up_session_end_award_title">
+        <item quantity="other">{{num:xp:1d}} XP를 획득했습니다!</item>
+    </plurals>
+    <plurals name="ramp_up_session_end_promotion_max_level">
+        <item quantity="other">계속 {{string:xp:1d}} XP를 획득하세요!</item>
+    </plurals>
+    <plurals name="ramp_up_timer_boost_package_title_x_pack">
+        <item quantity="other">{{num:num_items:1d}}개</item>
+    </plurals>
+    <plurals name="reach_num_corrected_mistake_to_unlock_this_achievementreach_">
+        <item quantity="other">이 업적을 잠금 해제하려면 오답 수정 개수 {{num:num:1d}}개를 달성하세요.</item>
+    </plurals>
+    <plurals name="reach_num_daily_quest_to_unlock_this_achievementreach_num_da">
+        <item quantity="other">이 업적을 잠금 해제하려면 오늘의 퀘스트 {{num:num:1d}}개를 달성하세요.</item>
+    </plurals>
+    <plurals name="reach_num_legendary_lesson_to_unlock_this_achievementreach_n">
+        <item quantity="other">이 업적을 잠금 해제하려면 레전드 레슨 {{num:num:1d}}개를 달성하세요.</item>
+    </plurals>
+    <plurals name="reach_num_lessons_after_1000pm_to_unlock_this_achievementrea">
+        <item quantity="other">이 업적을 잠금 해제하려면 밤 10시 이후 레슨 {{num:num:1d}}개를 완료하세요.</item>
+    </plurals>
+    <plurals name="reach_num_lessons_before_900am_to_unlock_this_achievementrea">
+        <item quantity="other">이 업적을 잠금 해제하려면 오전 9시 이전에 레슨을 {{num:num:1d}}개 완료하세요.</item>
+    </plurals>
+    <plurals name="reach_num_new_word_to_unlock_this_achievementreach_num_new_w">
+        <item quantity="other">이 업적을 잠금 해제하려면 새로운 단어 {{num:num:1d}}개를 학습하세요.</item>
+    </plurals>
+    <plurals name="reach_num_perfect_lesson_to_unlock_this_achievementreach_num">
+        <item quantity="other">이 업적을 잠금 해제하려면 만점 레슨 {{num:num:1d}}개를 달성하세요.</item>
+    </plurals>
+    <plurals name="reach_num_perfect_week_to_unlock_this_achievementreach_num_p">
+        <item quantity="other">이 업적을 잠금 해제하려면 완벽한 일주일 {{num:num:1d}}개를 달성하세요.</item>
+    </plurals>
+    <plurals name="reach_num_xp_to_unlock_this_achievementreach_num_xp_to_unloc">
+        <item quantity="other">이 업적을 잠금 해제하려면 {{num:num:1d}} XP를 달성하세요.</item>
+    </plurals>
+    <plurals name="reach_your_next_milestone_in_spannum_dayspan">
+        <item quantity="other">&lt;span>{{num:num:1d}}일&lt;/span> 후 다음 마일스톤을 달성하세요.</item>
+    </plurals>
+    <plurals name="reached_streak_day_num_and_evolved_their_flame">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}일 연속 학습을 달성하여 불꽃이 진화했습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="reaching_a_num_day_streak_will_put_you_in_the_top_spanpercen">
+        <item quantity="other">{{num:num:1d}}일 연속 학습을 달성하면 모든 연속 학습 기록 중 상위 &lt;span>{{string:percentage:2s}}%&lt;/span>에 들게 됩니다.</item>
+    </plurals>
+    <plurals name="read_num_xpread_num_xpnum">
+        <item quantity="other">읽기 +{{num:num:1d}} XP</item>
+    </plurals>
+    <plurals name="read_num_xpread_num_xpnum_1">
+        <item quantity="other">읽기 +{{num:num:1d}} XP</item>
+    </plurals>
+    <plurals name="recent">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"최근\"}}, \"text\": \"{{plural:cardinal:num:1s}}\"}}</item>
+    </plurals>
+    <plurals name="record_num">
+        <item quantity="other">기록: {{num:num:1d}}개</item>
+    </plurals>
+    <plurals name="refill_in_days">
+        <item quantity="other">&lt;strong>{{num:num:1d}}일&lt;/strong> 후 리필</item>
+    </plurals>
+    <plurals name="refill_your_strongstreak_freezesstrong_to_protect_your_num_d_1">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;strong>연속 학습 일시 멈춤&lt;/strong>을 리필하여 {{num:num:1d}}일 연속 학습 기록을 보호하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="repair_your_num_day_streakrepair_your_num_day_streaknum">
+        <item quantity="other">{{num:num:1d}}일 연속 학습 기록을 복구하세요!</item>
+    </plurals>
+    <plurals name="reset_to_num_dayreset_to_num_daysnum">
+        <item quantity="other">{{num:num:1d}}일로 초기화하기</item>
+    </plurals>
+    <plurals name="retry_xpamount_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"xp_amount\": {\"other\": \"재시도하기 +{{num:xp_amount:1d}} XP\"}}, \"text\": \"{{plural:cardinal:xp_amount:1d}}\"}}</item>
+    </plurals>
+    <plurals name="return_to_level_num">
+        <item quantity="other">레벨 {{num:num:1d}}(으)로 돌아가기</item>
+    </plurals>
+    <plurals name="revealed_in_num_day">
+        <item quantity="other">{{num:num:1d}}일 후 공개됩니다</item>
+    </plurals>
+    <plurals name="review_match_num_xp">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"매치 복습하기 +{{num:num:1d}} XP\"}}}}</item>
+    </plurals>
+    <plurals name="review_num_mistakereview_num_mistakesnum">
+        <item quantity="other">오답 {{num:num:1d}}개 검토하기</item>
+    </plurals>
+    <plurals name="review_num_xpreview_num_xpnum">
+        <item quantity="other">복습 +{{num:num:1d}} XP</item>
+    </plurals>
+    <plurals name="review_num_xpreview_num_xpnum_1">
+        <item quantity="other">복습 +{{num:num:1d}} XP</item>
+    </plurals>
+    <plurals name="save_each_month_with_a_num_month_plan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}개월 요금제로 매월 구독료를 절약하세요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="save_num">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}% 할인\"}}}}</item>
+    </plurals>
+    <plurals name="save_num_1">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}% 할인\"}}}}</item>
+    </plurals>
+    <plurals name="save_on_monthly_costs_with_a_discounted_12month_plan_spannum">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"할인된 12개월 요금제로 매월 구독료를 절약하세요! &lt;span>{{num:num:1d}}일&lt;/span> 남았어요\"}}}}</item>
+    </plurals>
+    <plurals name="save_on_monthly_costs_with_a_discounted_12month_plan_spannum_1">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"할인된 12개월 요금제로 매월 구독료를 절약하세요! &lt;span>{{num:num:1d}}일&lt;/span> 남음\"}}}}</item>
+    </plurals>
+    <plurals name="savings_apply_until_you_cancel_offer_ends_in_h_m">
+        <item quantity="other">취소할 때까지 할인 가격이 적용됩니다. 이⁠ ⁠혜⁠택⁠은 &lt;span>{{num:hours:1d}}시간 {{string:minutes:2s}}분&lt;/span> 후에 종료됩니다.</item>
+    </plurals>
+    <plurals name="score_80_in_num_lesson">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"레슨 {{num:num:1d}}개에서 80% 이상의 점수 받기\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="score_80_or_higher_in_num_lessons_daily_quest">
+        <item quantity="other">레슨 {{num:num:1d}}개에서 80% 이상의 점수 받기</item>
+    </plurals>
+    <plurals name="score_90_in_num_lesson">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"레슨 {{num:num:1d}}개에서 90% 점수 받기\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="score_num_1">
+        <item quantity="other">스코어 {{num:num:1d}}</item>
+    </plurals>
+    <plurals name="score_num_in_language_im_not_stopping">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{group:language:language:1s}} 스코어 {{num:num:2d}}점. 멈추지 않아요!\"}}, \"text\": \"{{plural:cardinal:num:2d}}\"}}</item>
+    </plurals>
+    <plurals name="seconds_truncated">
+        <item quantity="other">{{num:seconds:1d}}초</item>
+    </plurals>
+    <plurals name="section_num_unitname">
+        <item quantity="other">섹션 {{num:num:1d}}, {{string:unit_name:2s}}</item>
+    </plurals>
+    <plurals name="section_num_unitnamesection_num_unitnamenum">
+        <item quantity="other">섹션 {{num:num:1d}}, {{string:unit_name:2s}}</item>
+    </plurals>
+    <plurals name="section_numsection_numnum">
+        <item quantity="other">섹션 {{num:num:1d}}</item>
+    </plurals>
+    <plurals name="section_numsection_numnum_1">
+        <item quantity="other">섹션 {{num:num:1d}}</item>
+    </plurals>
+    <plurals name="select_num_character_that_contains_componentmeaning">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"“{{string:component_meaning:1s}}”을 포함하는 한자를 {{num:num:2d}}개 선택하세요\"}}}}</item>
+    </plurals>
+    <plurals name="send_gifts_again_in_numh">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}시간 후에 선물 다시 보내기\"}}}}</item>
+    </plurals>
+    <plurals name="send_gifts_again_in_numm">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}분 후에 다시 선물을 보내기\"}}}}</item>
+    </plurals>
+    <plurals name="send_gifts_again_in_nums">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}초 후에 다시 선물 보내기\"}}}}</item>
+    </plurals>
+    <plurals name="send_num_congratulatory_message_to_unlock_this_achievementse">
+        <item quantity="other">이 업적을 잠금 해제하려면 축하 메시지를 {{num:num:1d}}개 전송하세요.</item>
+    </plurals>
+    <plurals name="send_num_gift">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"선물 {{num:num:1d}}개 보내기\"}}}}</item>
+    </plurals>
+    <plurals name="sent_num_gem_for_free">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"보석 {{num:num:1d}}개를 무료로 보냈습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="sent_num_gem_to_2_friends_for_free">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"친구 2명에게 보석 {{num:num:1d}}개를 무료로 보냈습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="sent_num_gem_to_3_friends_for_free">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"친구 3명에게 보석 {{num:num:1d}}개를 무료로 보냈습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="sent_num_gem_to_4_friends_for_free">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"친구 4명에게 보석 {{num:num:1d}}개를 무료로 보냈습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="sent_num_gem_to_5_friends_for_free">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"친구 5명에게 {{num:num:1d}}개의 보석을 무료로 보냈습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="session_end_leagues_move_up_prompt_title">
+        <item quantity="other">{{num:num:1d}} XP만 더 획득하면 승급할 수 있⁠습⁠니⁠다⁠!</item>
+    </plurals>
+    <plurals name="session_end_leagues_promoted_top_n_title">
+        <item quantity="other">{{string:league:1s}}에서 상위 {{num:num:2d}}위로 올⁠라⁠갔⁠습⁠니⁠다⁠!</item>
+    </plurals>
+    <plurals name="session_end_milestone_body">
+        <item quantity="other">듀오링고로 {{num:num:1d}}일 연속 학습하셨어요. 축하합니다!</item>
+    </plurals>
+    <plurals name="session_end_streak_body_18">
+        <item quantity="other">놀랍군요! {{num:days:1d}}일 연속 학습까지 하루 남았습니다.</item>
+    </plurals>
+    <plurals name="session_end_streak_body_19">
+        <item quantity="other">{{num:days:1d}}일 연속 학습에 가까워졌습니다. 계속하세요!</item>
+    </plurals>
+    <plurals name="session_end_streak_body_20">
+        <item quantity="other">연속 학습 일수가 늘어나고 있습니다. 이제 {{num:days:1d}}일 연속 학습을 달성합니다!</item>
+    </plurals>
+    <plurals name="session_end_streak_body_21">
+        <item quantity="other">계속하세요! 일주일까지 {{num:days:1d}}일 남았습니다!</item>
+    </plurals>
+    <plurals name="session_end_streak_body_23">
+        <item quantity="other">훌륭합니다! {{num:days:1d}}일 연속 학습까지 하루 남았습니다!</item>
+    </plurals>
+    <plurals name="session_end_streak_body_26">
+        <item quantity="other">휼륭합니다! {{num:days:1d}}일 연속 학습을 달성할 수 있을까요?</item>
+    </plurals>
+    <plurals name="session_end_streak_body_27">
+        <item quantity="other">{{num:days:1d}}일 연속 학습까지 2일 남았습니다.</item>
+    </plurals>
+    <plurals name="session_end_streak_body_28">
+        <item quantity="other">멋져요! {{num:days:1d}}일 연속 학습까지 하루 남았습니다!</item>
+    </plurals>
+    <plurals name="session_end_streak_body_29">
+        <item quantity="other">많은 걸 배우고 있습니다. {{num:days:1d}}일 연속 학습을 달성할 수 있을까요?</item>
+    </plurals>
+    <plurals name="session_end_streak_body_46">
+        <item quantity="other">{{num:days:1d}}일 연속 학습까지 1일만 남았어요.</item>
+    </plurals>
+    <plurals name="session_end_streak_body_47">
+        <item quantity="other">{{num:days:1d}}일 연속 학습까지 2일만 남았어요.</item>
+    </plurals>
+    <plurals name="share_num_gems">
+        <item quantity="other">공유하고 보석 {{num:num:1d}}개 받기</item>
+    </plurals>
+    <plurals name="share_super_with_up_to_num_person_to_learn_together">
+        <item quantity="other">최대 {{num:num:1d}}명과 슈퍼 요금제를 공유하여 다⁠ ⁠함⁠께 학습하세요!</item>
+    </plurals>
+    <plurals name="share_your_free_trial_with_num_person">
+        <item quantity="other">무료 체험을 {{num:num:1d}}명과 공유하세요!</item>
+    </plurals>
+    <plurals name="show_off_your_upgraded_num_year_streak_strongvip_statusstron_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"업그레이드된 {{num:num:1d}}년 연속 학습 &lt;strong>VIP 신분&lt;/strong>을 프로필에서 자랑하세요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="since_you_know_how_to_play_you_should_start_at_spansection_n">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"플레이하는 방법은 알고 있으니 &lt;span>섹션 {{num:num:1d}}&lt;/span>에서 시작하는 것이 좋습니다!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="skill_popout_legendary_button_label">
+        <item quantity="other">레전드 +{{num:num:1d}} XP</item>
+    </plurals>
+    <plurals name="skill_popout_legendary_button_label_1">
+        <item quantity="other">레전드 +{{num:num:1d}} XP</item>
+    </plurals>
+    <plurals name="skip_ads_with_a_bnum_day_free_trialb_of_super">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"슈퍼 &lt;b>{{num:num:1d}}일 무료 체험&lt;/b>으로 광고를 건너뛰세요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="skip_ads_with_a_spannum_month_free_trialspan_of_super">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"슈퍼 &lt;span>{{num:num:1d}}개월 무료 체험&lt;/span>으로 광고를 건너뛰세요!\"}}}}</item>
+    </plurals>
+    <plurals name="so_close_use_an_extra_minute_to_finish_earning_num_xpso_clos">
+        <item quantity="other">거의 다 왔어요! 1분을 추가하여 {{num:num:1d}} XP 도전을 완료하세요!</item>
+    </plurals>
+    <plurals name="solve_in_num_move">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}수만에 푸세요\"}}}}</item>
+    </plurals>
+    <plurals name="spannum_friendspan_invited_you_to_start_a_friend_streakspann">
+        <item quantity="other">&lt;span>친구 {{num:num:1d}}명&lt;/span>이 친구와의 연속 학습에 초대했습니다!</item>
+    </plurals>
+    <plurals name="speak_loud_and_clear_youll_speak_spannum_timespan_in_this_pr">
+        <item quantity="other">큰 소리로 명확하게 말해주세요! 이 연습에서는 &lt;span>{{num:num:1d}}개의 문장&lt;/span>을 읽게 됩니다.</item>
+    </plurals>
+    <plurals name="standard_timer_days">
+        <item quantity="other">{{num:num_days:1d}}일</item>
+    </plurals>
+    <plurals name="standard_timer_hours">
+        <item quantity="other">{{num:num_hours:1d}}시간</item>
+    </plurals>
+    <plurals name="standard_timer_minutes">
+        <item quantity="other">{{num:num_minutes:1d}}분</item>
+    </plurals>
+    <plurals name="standard_timer_months">
+        <item quantity="other">{{num:num_months:1d}}개월</item>
+    </plurals>
+    <plurals name="standard_timer_seconds">
+        <item quantity="other">{{num:num_seconds:1d}}초</item>
+    </plurals>
+    <plurals name="standard_timer_weeks">
+        <item quantity="other">{{num:num_weeks:1d}}주</item>
+    </plurals>
+    <plurals name="standard_timer_years">
+        <item quantity="other">{{num:num_years:1d}}년</item>
+    </plurals>
+    <plurals name="start_a_num_week_free_trial_to_keep_enjoying_super">
+        <item quantity="other">{{num:num:1d}}주 무료 체험을 시작하여 슈퍼 기능을 계속 이용하세요.</item>
+    </plurals>
+    <plurals name="start_match_num_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"게임 시작하기 +{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="start_my_free_num_days">
+        <item quantity="other">무료 체험 {{num:num:1d}}일 시작하기</item>
+    </plurals>
+    <plurals name="start_my_free_num_week">
+        <item quantity="other">{{num:num:1d}}주 무료 체험 시작하기</item>
+    </plurals>
+    <plurals name="start_num_week_free_trial">
+        <item quantity="other">{{num:num:1d}}주 무료 체험 시작하기</item>
+    </plurals>
+    <plurals name="start_with_xp">
+        <item quantity="other">시작 +{{num:xp_amount:1d}} XP</item>
+    </plurals>
+    <plurals name="start_with_xp_1">
+        <item quantity="other">시작 +{{num:xp_amount:1d}} XP</item>
+    </plurals>
+    <plurals name="start_xpamount_xp">
+        <item quantity="other">시작 +{{num:xp_amount:1d}} XP</item>
+    </plurals>
+    <plurals name="starts_in_num_day">
+        <item quantity="other">{{num:num:1d}}일 후에 시작</item>
+    </plurals>
+    <plurals name="starts_in_num_hour">
+        <item quantity="other">{{num:num:1d}}시간 후에 시작</item>
+    </plurals>
+    <plurals name="starts_in_num_minute">
+        <item quantity="other">{{num:num:1d}}분 후에 시작</item>
+    </plurals>
+    <plurals name="starts_in_num_second">
+        <item quantity="other">{{num:num:1d}}초 후에 시작</item>
+    </plurals>
+    <plurals name="statistics_gems">
+        <item quantity="other">보석</item>
+    </plurals>
+    <plurals name="streak_count_calendar">
+        <item quantity="other">{{num:num:1d}}일</item>
+    </plurals>
+    <plurals name="streak_freeze_availabe_body_copy">
+        <item quantity="other">&lt;strong>연속 학습 일시 멈춤을 2개 중 {{num:num:1d}}개&lt;/strong>만 장착하고 있습니다!</item>
+    </plurals>
+    <plurals name="streak_freeze_num_equipped_3">
+        <item quantity="other">3개 중 {{num:num:1d}}개 장착</item>
+    </plurals>
+    <plurals name="streak_freeze_num_equipped_4">
+        <item quantity="other">4개 중 {{num:num:1d}}개 장착</item>
+    </plurals>
+    <plurals name="streak_freeze_num_equipped_5">
+        <item quantity="other">5개 중 {{num:num:1d}}개 장착</item>
+    </plurals>
+    <plurals name="streak_freeze_num_equipped_dash_2">
+        <item quantity="other">2개 중 {{num:num_equipped:1d}}개 장착</item>
+    </plurals>
+    <plurals name="streak_goal_body">
+        <item quantity="other">과정을 완료할 확률이 &lt;strong>{{num:num:1d}}배&lt;/strong>나 더 높아질 거예요!</item>
+    </plurals>
+    <plurals name="streak_increased_share_card_text">
+        <item quantity="other">"연속 학습
+&lt;strong>{{num:num:1d}}&lt;/strong>
+일을 달성했어요!"</item>
+    </plurals>
+    <plurals name="streak_repair_copy_1">
+        <item quantity="other">{{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>1일&lt;/strong>밖에 안 남았어요!</item>
+    </plurals>
+    <plurals name="streak_repair_copy_2">
+        <item quantity="other">{{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>1일&lt;/strong>도 안 남았어요!</item>
+    </plurals>
+    <plurals name="streak_repair_copy_3">
+        <item quantity="other">{{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>18시간&lt;/strong>도 안 남았어요!</item>
+    </plurals>
+    <plurals name="streak_repair_copy_4">
+        <item quantity="other">{{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>12시간&lt;/strong>도 안 남았어요!</item>
+    </plurals>
+    <plurals name="streak_repair_copy_5">
+        <item quantity="other">{{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>6시간&lt;/strong>도 안 남았어요!</item>
+    </plurals>
+    <plurals name="streak_repair_copy_6">
+        <item quantity="other">{{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>3시간&lt;/strong>도 안 남았어요!</item>
+    </plurals>
+    <plurals name="streak_repair_copy_7">
+        <item quantity="other">{{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>2시간&lt;/strong>도 안 남았어요!</item>
+    </plurals>
+    <plurals name="streak_repair_copy_8">
+        <item quantity="other">{{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>1시간&lt;/strong>도 안 남았어요!</item>
+    </plurals>
+    <plurals name="streak_repair_gems_description">
+        <item quantity="other">누구나 하루쯤은 놓칠 수 있죠. {{string:streak_length:1d}}일 연속 학습을 복구할 기회를 드릴게요, 오늘 단 하루만요!</item>
+    </plurals>
+    <plurals name="streak_repair_title">
+        <item quantity="other">{{num:number_of_days:1d}}일 연속 학습 기록을 잃었습니다!</item>
+    </plurals>
+    <plurals name="streak_session_end_body_repair_1">
+        <item quantity="other">이전의 {{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>1일&lt;/strong>밖에 안 남았어요. 스토어를 방문하여 기록을 복구하세요!</item>
+    </plurals>
+    <plurals name="streak_session_end_body_repair_2">
+        <item quantity="other">이전의 {{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>1일&lt;/strong>도 안 남았어요. 스토어를 방문하여 기록을 복구하세요!</item>
+    </plurals>
+    <plurals name="streak_session_end_body_repair_3">
+        <item quantity="other">이전의 {{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>18시간&lt;/strong>도 안 남았어요. 스토어를 방문하여 기록을 복구하세요!</item>
+    </plurals>
+    <plurals name="streak_session_end_body_repair_4">
+        <item quantity="other">이전의 {{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>12시간&lt;/strong>도 안 남았어요. 스토어를 방문하여 기록을 복구하세요!</item>
+    </plurals>
+    <plurals name="streak_session_end_body_repair_5">
+        <item quantity="other">이전의 {{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>6시간&lt;/strong>도 안 남았어요. 스토어를 방문하여 기록을 복구하세요!</item>
+    </plurals>
+    <plurals name="streak_session_end_body_repair_6">
+        <item quantity="other">이전의 {{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>3시간&lt;/strong>도 안 남았어요. 스토어를 방문하여 기록을 복구하세요!</item>
+    </plurals>
+    <plurals name="streak_session_end_body_repair_7">
+        <item quantity="other">이전의 {{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>2시간&lt;/strong>도 안 남았어요. 스토어를 방문하여 기록을 복구하세요!</item>
+    </plurals>
+    <plurals name="streak_session_end_body_repair_8">
+        <item quantity="other">이전의 {{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 기한이 &lt;strong>1시간&lt;/strong>도 안 남았어요. 스토어를 방문하여 기록을 복구하세요!</item>
+    </plurals>
+    <plurals name="streak_society_reward_locked_description">
+        <item quantity="other">{{num:num:1d}}일 연속 학습을 달성하여 이 보상을 잠금 해제하세요.</item>
+    </plurals>
+    <plurals name="strings_almost_done_do_num_more_lesson_to_finish_your_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"거의 다 왔어요! 레슨 {{num:num:1d}}개를 완료하여 조각상을 완성하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_almost_done_earn_num_more_xp_to_finish_your_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"거의 다 왔어요! {{num:num:1d}} XP를 더 획득하여 조각상을 완성하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_almost_done_get_num_more_perfect_lesson_to_finish_your_statu">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"거의 다 왔어요! 만점으로 레슨 {{num:num:1d}}개를 더 완료하여 조각상을 완성하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_are_you_sure_youll_have_spannumfreeplays_free_playspan_left_">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num_free_plays\": {\"other\": \"정말 그만두시겠어요? 다시 시도할 수 있는 &lt;span>무료 연주가 {{num:num_free_plays:1d}}회&lt;/span> 남았어요.\"}}, \"text\": \"{{plural:cardinal:num_free_plays:1d}}\"}}</item>
+    </plurals>
+    <plurals name="strings_choose_your_next_partner_friends_quest_starts_in_spannum_day">
+        <item quantity="other">다음 짝궁을 선택하세요! 친구와의 퀘스트가 &lt;span>{{num:num:1d}}일&lt;/span> 안에 시작합니다.</item>
+    </plurals>
+    <plurals name="strings_choose_your_next_partner_weekend_quest_starts_in_spannum_day">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"다음 짝궁을 선택하세요! 주말 퀘스트가 &lt;span>{{num:num:1d}}일&lt;/span> 후에 시작합니다.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_choose_your_next_partner_weekend_quest_starts_in_spannum_hou">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"다음 짝궁을 선택하세요! 주말 퀘스트가 &lt;span>{{num:num:1d}}시간&lt;/span> 후에 시작합니다.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_choose_your_next_partner_weekend_quest_starts_in_spannum_min">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"다음 짝궁을 선택하세요! 주말 퀘스트가 &lt;span>{{num:num:1d}}분&lt;/span> 후에 시작합니다.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_combo_xnum_1">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"콤보 x{{num:num:1d}}\"}}}}</item>
+    </plurals>
+    <plurals name="strings_complete_threshold_lesson">
+        <item quantity="other">레슨 {{num:threshold:1d}}개 완료하기</item>
+    </plurals>
+    <plurals name="strings_complete_threshold_perfect_lesson">
+        <item quantity="other">레슨 {{num:threshold:1d}}개 만점으로 완료하기</item>
+    </plurals>
+    <plurals name="strings_complete_unit_num_to_practice_with_your_own_piano">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"피아노에서 노래를 연습하려면 유닛 {{num:num:1d}}을(를) 완료하세요\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="strings_day_num_3">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}일차\"}}}}</item>
+    </plurals>
+    <plurals name="strings_do_num_lesson_in_2_days_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"2일 안에 레슨 {{num:num:1d}}개를 완료하여 조각상을 완성하세요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="strings_do_num_lesson_in_3_days_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"3일 안에 레슨 {{num:num:1d}}개를 완료하여 조각상을 완성하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_do_num_lesson_today_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"오늘 레슨 {{num:num:1d}}개를 완료하여 조각상을 완성하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_do_num_more_lesson_to_finish_this_weekend_quest">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"레슨 {{num:num:1d}}개를 더 진행하여 이번 주말 퀘스트를 완료하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_earn_num_more_xp_to_finish_this_weekend_quest">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"주말 퀘스트를 완료하려면 {{num:num:1d}} XP를 더 획득하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_earn_num_xp_in_2_days_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"2일 안에 {{num:num:1d}} XP를 획득하여 조각상을 완성하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_earn_num_xp_in_3_days_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"3일 안에 {{num:num:1d}} XP를 획득하여 조각상을 완성하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_earn_num_xp_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}} XP를 획득하여 조각상을 완성해 보아요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="strings_earn_num_xp_today_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"오늘 {{num:num:1d}} XP를 획득하여 조각상을 완성해 보세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_earn_number1_xp">
+        <item quantity="other">{{num:number_1:1s}} XP를 획득하세요.</item>
+    </plurals>
+    <plurals name="strings_ends_in_num_day">
+        <item quantity="other">{{num:num:1d}}일 후 종료됩니다</item>
+    </plurals>
+    <plurals name="strings_ends_in_num_hour">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}시간 후 종료됩니다.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_ends_in_num_minute">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}분 후 종료됩니다.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_extend_your_streak_by_num_more_day_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}일 더 연속 학습 기록을 이어가 조각상을 완성해 보세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_get_num_more_perfect_lesson_to_finish_this_weekend_quest">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"만점으로 레슨을 {{num:num:1d}}번 더 완료하면 이번 주말 퀘스트를 완료할 수 있어요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_get_num_perfect_lesson_in_2_days_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"2일 안에 만점 레슨 {{num:num:1d}}개를 완료하여 조각상을 완성하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_get_num_perfect_lesson_in_3_days_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"3일 안에 만점 레슨 {{num:num:1d}}개를 완료하여 조각상을 완성하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_get_num_perfect_lesson_today_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"오늘 만점 레슨 {{num:num:1d}}개를 완료하여 조각상을 완성하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_last_day_do_num_more_lesson_to_finish_this_weekend_quest">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"마지막 날이에요! 주말 퀘스트를 완료하려면 레슨 {{num:num:1d}}개를 더 진행하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_last_day_earn_num_more_xp_to_finish_this_weekend_quest">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"마지막 날입니다! 이번 주말 퀘스트를 완료하려면 {{num:num:1d}} XP를 더 획득하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_last_day_get_num_more_perfect_lesson_to_finish_this_weekend_">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"마지막 날입니다! 이번 주말 퀘스트를 완료하려면 만점 레슨 {{num:num:1d}}개가 더 필요해요.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_lets_review_your_bprevious_mistakeb">
+        <item quantity="other">"{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;b>이전 오답 {{num:num:1d}}개&lt;/b>를
+복습해보아요\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}"</item>
+    </plurals>
+    <plurals name="strings_n2_days_left_do_num_more_lesson_to_finish_this_weekend_quest">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"2일 남았어요! 이번 주말 퀘스트를 완료하려면 레슨 {{num:num:1d}}개를 더 완료하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_n2_days_left_earn_num_more_xp_to_finish_this_weekend_quest">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"2일 남았어요! 주말 퀘스트를 완료하기 위해 {{num:num:1d}}XP를 더 획득하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_n2_days_left_get_num_more_perfect_lesson_to_finish_this_week">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"2일 남았습니다! 이번 주말 퀘스트를 완료하려면 만점으로 레슨을 {{num:num:1d}}번 더 완료하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_new_weekend_quest_can_you_practice_num_day_in_a_row">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"새로운 주말 퀘스트! {{num:num:1d}}일 연속으로 연습할 수 있나요?\"}}}}</item>
+    </plurals>
+    <plurals name="strings_new_weekend_quest_do_num_lesson_in_2_days_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"새로운 주말 퀘스트! 2일 안에 레슨 {{num:num:1d}}개를 완료하여 조각상을 완성하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_new_weekend_quest_do_num_lesson_in_3_days_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"새로운 주말 퀘스트! 조각상을 완성하려면 3일 안에 레슨 {{num:num:1d}}개를 완료하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_new_weekend_quest_do_num_lesson_today_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"새로운 주말 퀘스트! 오늘 레슨 {{num:num:1d}}개를 완료하여 조각상을 완성하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_new_weekend_quest_earn_num_xp_in_2_days_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"새로운 주말 퀘스트! 2일 안에 {{num:num:1d}} XP를 획득하여 조각상을 완성하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_new_weekend_quest_earn_num_xp_in_3_days_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"새로운 주말 퀘스트! 3일 안에 {{num:num:1d}} XP를 획득하여 조각상을 완성하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_new_weekend_quest_earn_num_xp_today_to_carve_a_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"새로운 주말 퀘스트! 오늘 {{num:num:1d}} XP를 획득하여 조각상을 완성해 보아요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_new_weekend_quest_get_num_perfect_lesson_in_2_days_to_carve_">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"새로운 주말 퀘스트! 조각상을 완성하려면 2일 안에 만점 레슨 {{num:num:1d}}개를 완료하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_new_weekend_quest_get_num_perfect_lesson_in_3_days_to_carve_">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"새로운 주말 퀘스트! 3일 안에 만점 레슨 {{num:num:1d}}개를 완료하여 조각상을 완성하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_new_weekend_quest_get_num_perfect_lesson_today_to_carve_a_st">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"새로운 주말 퀘스트! 오늘 만점 레슨 {{num:num:1d}}개를 완료하여 조각상을 조각하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_nice_start_do_num_more_lesson_to_finish_your_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"출발이 좋네요! 레슨 {{num:num:1d}}개를 더 완료하여 조각상을 완성하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_nice_start_earn_num_more_xp_to_finish_your_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"출발이 좋네요! {{num:num:1d}} XP를 획득하여 조각상을 완성하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_nice_start_get_num_more_perfect_lesson_to_finish_your_statue">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"출발이 좋네요! 만점으로 레슨 {{num:num:1d}}개를 더 완료하여 조각상을 완성하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="strings_no_songs_with_num_star">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"별 {{num:num:1d}}개인 노래가 없습니다\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="strings_num">
+        <item quantity="other">+{{num:num:1d}}명</item>
+    </plurals>
+    <plurals name="strings_num_day_5">
+        <item quantity="other">{{num:num:1d}}일</item>
+    </plurals>
+    <plurals name="strings_num_day_left">
+        <item quantity="other">{{num:num:1d}}일 남음</item>
+    </plurals>
+    <plurals name="strings_num_free_play_left">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"무료 연주 {{num:num:1d}}회 남음\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="strings_num_gem_3">
+        <item quantity="other">보석 {{num:num:1d}}개</item>
+    </plurals>
+    <plurals name="strings_num_hour">
+        <item quantity="other">{{num:num:1d}}시간</item>
+    </plurals>
+    <plurals name="strings_num_hour_left">
+        <item quantity="other">{{num:num:1d}}시간 남음</item>
+    </plurals>
+    <plurals name="strings_num_in_a_row">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:COMPACT_LONG:num:1d}}개 연속 완료\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="strings_num_lesson">
+        <item quantity="other">레슨 {{num:num:1d}}개</item>
+    </plurals>
+    <plurals name="strings_num_min_3">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}분\"}}}}</item>
+    </plurals>
+    <plurals name="strings_num_minute_left">
+        <item quantity="other">{{num:num:1d}}분 남음</item>
+    </plurals>
+    <plurals name="strings_num_quest_in_a_row">
+        <item quantity="other">퀘스트 {{num:num:1d}}개 연속 완료</item>
+    </plurals>
+    <plurals name="strings_num_top_finish">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"상위권 {{num:num:1d}}회\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="strings_num_xp_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="strings_numdaysd_1">
+        <item quantity="other">{{num:num_days:1d}}일</item>
+    </plurals>
+    <plurals name="strings_numhoursh_1">
+        <item quantity="other">{{num:num_hours:1d}}시간</item>
+    </plurals>
+    <plurals name="strings_numminutesm_1">
+        <item quantity="other">{{num:num_minutes:1d}}분</item>
+    </plurals>
+    <plurals name="strings_play_onscreen_num_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"화면에서 연주하기 +{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="strings_play_with_piano_num_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"피아노로 연주하기 +{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="strings_practice_num_day_in_a_row">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}일 연속 연습하세요\"}}}}</item>
+    </plurals>
+    <plurals name="strings_replay_num_free_play_left">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"다시 연주하기: 무료 연주 {{num:num:1d}}회 남음\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="strings_review_onscreen_num_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"화면으로 복습하기 +{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="strings_review_with_piano_num_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"피아노로 복습하기 +{{num:num:1d}} XP\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="strings_streakdays_day_streak">
+        <item quantity="other">{{num:streak_days:1d}}일 연속 학습</item>
+    </plurals>
+    <plurals name="strings_unit_num">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"유닛 {{num:num:1d}}\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="strings_you_did_num_lesson_exquisite_work">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"레슨 {{num:num:1d}}개를 완료했습니다. 훌륭해요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_you_did_num_perfect_lesson_exquisite_work">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"만점 레슨 {{num:num:1d}}개를 완료했습니다. 대단해요!\"}}}}</item>
+    </plurals>
+    <plurals name="strings_you_earned_num_xp_exquisite_work">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}} XP를 획득했습니다. 훌륭해요!\"}}}}</item>
+    </plurals>
+    <plurals name="strongnum_hourstrong_until_your_streak_resetsstrongnum_hours">
+        <item quantity="other">연속 학습 기록이 &lt;strong>{{num:num:1d}}시간&lt;/strong> 후에 초기화됩니다!</item>
+    </plurals>
+    <plurals name="strongnum_minutestrong_until_your_streak_resetsstrongnum_min">
+        <item quantity="other">연속 학습 기록이 &lt;strong>{{num:num:1d}}분&lt;/strong> 후에 초기화됩니다!</item>
+    </plurals>
+    <plurals name="strongstreak_freezesstrong_saved_your_num_day_streak_refill_">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;strong>연속 학습 일시 멈춤&lt;/strong> 아이템으로 {{num:num:1d}}일 연속 학습을 보호했어요! 지금 리필하시겠어요?\"}}}}</item>
+    </plurals>
+    <plurals name="subscribe_now_and_get_another_numweeks_week_free">
+        <item quantity="other">지금 구독하시면 {{num:numWeeks:1d}}주 더 무료로 이용하실 수 있습니다!</item>
+    </plurals>
+    <plurals name="super_sovereign_duration_month_subscription">
+        <item quantity="other">슈퍼 듀오링고 {{num:duration:1d}}개월 구독</item>
+    </plurals>
+    <plurals name="super_sovereign_subscription_expires_in_months">
+        <item quantity="other">슈퍼 듀오링고 구독이 &lt;em>{{num:numMonths:1d}}개월&lt;/em> 후에 만료됩니다</item>
+    </plurals>
+    <plurals name="super_sovereign_subscription_expires_in_weeks">
+        <item quantity="other">슈퍼 듀오링고 구독이 &lt;em>{{num:numWeeks:1d}}주&lt;/em> 후에 만료됩니다</item>
+    </plurals>
+    <plurals name="super_since_num">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}부터 슈퍼 이용\"}}}}</item>
+    </plurals>
+    <plurals name="super_subscription_expires_in_days">
+        <item quantity="other">슈퍼 구독이 &lt;em>{{num:numDays:1d}}일&lt;/em> 후에 만료됩니다</item>
+    </plurals>
+    <plurals name="that_lesson_took_over_num_hour_but_it_was_so_much_fun">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"이번 레슨은 {{num:num:1d}}시간 넘게 걸렸네요. 그래도 정말 재밌었어요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="that_lesson_took_over_num_hour_way_to_stick_with_it">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"이번 레슨은 {{num:num:1d}}시간 넘게 걸렸네요. 포기하지 않고 잘하셨어요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="that_lesson_took_over_num_minute_but_it_was_so_much_fun">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"이번 레슨은 {{num:num:1d}}분 넘게 걸렸네요. 그래도 정말 재밌었어요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="that_lesson_took_over_num_minute_way_to_stick_with_it">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"이번 레슨은 {{num:num:1d}}분 넘게 걸렸네요. 포기하지 않고 잘하셨어요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="that_puts_you_in_the_bottom_num_the_back_end_the_caboose">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"하위 {{num:num:1d}}%네요. 하위권으로 뒤⁠쳐⁠지⁠고 있군요.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="that_was_tough_want_to_go_back_to_section_numthat_was_tough_">
+        <item quantity="other">어렵네요! 섹션 {{num:num:1d}}(으)로 돌아갈까요?</item>
+    </plurals>
+    <plurals name="thats_num_puzzles_in_a_row">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"퍼즐을 {{num:num:1d}}개 연속 풀었어요!\"}}}}</item>
+    </plurals>
+    <plurals name="thats_num_words_in_your_first_week">
+        <item quantity="other">이렇게 하면 첫 주에만 &lt;span>{{num:num:1d}}단어&lt;/span>를 배울 수 있⁠어⁠요⁠!</item>
+    </plurals>
+    <plurals name="this_double_xp_boost_will_unlock_in_spannum_hourspan">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"더블 XP 부스트가 &lt;span>{{num:num:1d}}시간&lt;/span> 후에 잠금 해제됩니다.\"}}}}</item>
+    </plurals>
+    <plurals name="this_double_xp_boost_will_unlock_in_spannum_minutespan">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"더블 XP 부스트가 &lt;span>{{num:num:1d}}분&lt;/span> 후에 잠금 해제됩니다.\"}}}}</item>
+    </plurals>
+    <plurals name="this_triple_xp_boost_will_unlock_in_spannum_hourspan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"트리플 XP 부스트가 &lt;span>{{num:num:1d}}시간&lt;/span> 후에 잠금 해제됩니다.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="this_triple_xp_boost_will_unlock_in_spannum_minutespan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"트리플 XP 부스트가 &lt;span>{{num:num:1d}}분&lt;/span> 후에 잠금 해제됩니다.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="this_xp_boost_will_unlock_in_spannum_hourspan">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"XP 부스트가 &lt;span>{{num:num:1d}}시간&lt;/span> 후에 잠금 해제됩니다.\"}}}}</item>
+    </plurals>
+    <plurals name="this_xp_boost_will_unlock_in_spannum_minutespan">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"XP 부스트가 &lt;span>{{num:num:1d}}분&lt;/span> 후에 잠금 해제됩니다.\"}}}}</item>
+    </plurals>
+    <plurals name="time_to_target_spannum_exercisespan_from_recent_sessions_tim">
+        <item quantity="other">최근 세션에 등장했던 &lt;span>연습 문제 {{num:num:1d}}개&lt;/span>를 목표로 해보세요.</item>
+    </plurals>
+    <plurals name="title_character_select">
+        <item quantity="other">&lt;b>\"{{string:challengeText:1s}}\"에 해당하는 올바른 문자를 선택하세요&lt;/b></item>
+    </plurals>
+    <plurals name="title_complete_table">
+        <item quantity="other">빈칸을 채우세요</item>
+    </plurals>
+    <plurals name="title_type_cloze">
+        <item quantity="other">빈칸에 단어의 해당된 어미를 입력하세요</item>
+    </plurals>
+    <plurals name="today_you_extended_your_streak_num_hour_earlier_than_average">
+        <item quantity="other">오늘 평균보다 {{num:num:1d}}시간 일찍 연속 학습 기록을 연장했습니다!</item>
+    </plurals>
+    <plurals name="tournament_perfect_lessons">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"만점 레슨\"}}, \"text\": \"{{plural:cardinal:num:1s}}\"}}</item>
+    </plurals>
+    <plurals name="track_your_strongnum_day_streakstrong_from_your_home_screen">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"홈스크린에서 &lt;strong>{{num:num:1d}}일 연속 학습&lt;/strong> 기록을 추적하세요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="triple_xp_for_spannum_minutespan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"트리플 XP &lt;span>{{num:num:1d}}분&lt;/span> \"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="try_3_more_extrahard_levels_to_earn_up_to_num_xptry_3_more_e">
+        <item quantity="other">최고 난이도 레벨 3개에 추가로 도전하여 최대 {{num:num:1d}} XP를 획득해보세요!</item>
+    </plurals>
+    <plurals name="try_sovereign_max_free_for_spannum_dayspan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"듀오링고 맥스를 &lt;span>{{num:num:1d}}일&lt;/span> 동안 무료로 이용하세요\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="try_num_day_for_free">
+        <item quantity="other">{{num:numDays:1d}}일 무료로 체험하기</item>
+    </plurals>
+    <plurals name="try_num_month_for_cost">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"{{string:cost:1s}}에 {{num:num:2d}}개월 체험하기\"}}}}</item>
+    </plurals>
+    <plurals name="try_num_month_for_cost_1">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"{{string:cost:1s}}에 {{num:num:2d}}개월 체험하기\"}}}}</item>
+    </plurals>
+    <plurals name="try_num_month_for_cost_2">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"{{string:cost:1s}}에 {{num:num:2d}}개월 체험하기\"}}}}</item>
+    </plurals>
+    <plurals name="try_num_month_for_free">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}개월 무료로 이용해보기\"}}}}</item>
+    </plurals>
+    <plurals name="try_num_week_for_free">
+        <item quantity="other">{{num:numWeeks:1d}}주 무료로 이용해보기</item>
+    </plurals>
+    <plurals name="try_numdays_day_for_free">
+        <item quantity="other">{{num:numDays:1d}}일 무료로 체험하기</item>
+    </plurals>
+    <plurals name="try_numweeks_more_week_free">
+        <item quantity="other">{{num:numWeeks:1d}}주 더 무료로 이용해보세요</item>
+    </plurals>
+    <plurals name="try_numweeks_week_for_free">
+        <item quantity="other">{{num:numWeeks:1d}}주 무료로 이용해보기</item>
+    </plurals>
+    <plurals name="try_numweeks_week_for_free_1">
+        <item quantity="other">{{num:numWeeks:1d}}주 무료로 이용해보기</item>
+    </plurals>
+    <plurals name="try_super_sovereign_free_for_spannum_dayspan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"슈퍼 듀오링고를 &lt;span>{{num:num:1d}}일&lt;/span> 동안 무료로 이용하세요\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="try_super_sovereign_free_for_spannum_monthspan">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"슈퍼 듀오링고를 &lt;span>{{num:num:1d}}개월&lt;/span> 동안 무료로 이용하세요\"}}}}</item>
+    </plurals>
+    <plurals name="units_completed_over_total_units">
+        <item quantity="other">유닛 {{string:num_total:2s}}개 중 &lt;span>{{num:num:1d}}&lt;/span>개 완료</item>
+    </plurals>
+    <plurals name="unlimited_energy_for_spannum_minutespan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"무제한 에너지 &lt;span>{{num:num:1d}}분&lt;/span>\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="unlimited_everything_for_up_to_num_member">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"구성원 최대 {{num:num:1d}}명까지 모든 기능 무제한 이용\"}}}}</item>
+    </plurals>
+    <plurals name="up_to_num_member">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"구성원 최대 {{num:num:1d}}명\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="use_more_words_to_earn_spanup_to_maxxpgain_xpspan_and_3_star">
+        <item quantity="other">더 많은 단어를 사용하여 최대 &lt;span>{{num:max_xp_gain:1d}} XP&lt;/span>와 별 3개를 획득하세요!</item>
+    </plurals>
+    <plurals name="username_invited_you_to_a_spannum_dayspan_preview_of_max_fam">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{string:user_name:2s}}님이 맥스 패밀리 요금제 &lt;span>{{num:num:1d}}일&lt;/span> 미리보기에 초대했습니다!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="view_num_comment">
+        <item quantity="other">댓글 {{num:num:1d}}개 보기</item>
+    </plurals>
+    <plurals name="vikram_coach_first_checkpoint">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>를 획득했습니다! 누워서 떡 먹기군요!</item>
+    </plurals>
+    <plurals name="vikram_coach_second_checkpoint">
+        <item quantity="other">우와, 벌써 &lt;span>{{num:num:1d}} XP&lt;/span>예요! 축하 파티를 열어볼까요?</item>
+    </plurals>
+    <plurals name="wait_unfollowing_also_ends_your_num_day_friend_streak">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"잠깐만요! 팔로우 취소하면 친구와의 연속 학습{{num:num:1d}}일도 종료돼요.\"}}}}</item>
+    </plurals>
+    <plurals name="wait_you_only_have_num_minute_to_go_in_this_lesson">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"잠깐만요, 이 레슨이 {{num:num:1d}}분밖에 안 남았어요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="want_to_jump_back_to_level_num">
+        <item quantity="other">다시 레벨 {{num:num:1d}}(으)로 돌⁠아⁠오⁠시⁠겠⁠어⁠요⁠?</item>
+    </plurals>
+    <plurals name="want_to_learn_chess_join_over_bnum_millionb_people_learning_">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"체스를 배우고 싶나요? 듀오링고에서 체스를 배우는 &lt;b>{{num:num:1d}}00만&lt;/b> 명 이상의 학습자와 함께하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="watch_an_ad_to_earn_up_to_gemamount_gem">
+        <item quantity="other">광고를 시청하여 보석을 최대 {{num:gem_amount:1d}}개 획득하세요</item>
+    </plurals>
+    <plurals name="way_to_go_earn_double_xp_for_the_next_spannum_minutespan">
+        <item quantity="other">훌륭해요! 앞으로 &lt;span>{{num:num:1d}}분&lt;/span> 동안 XP를 두 배로 획득하세요.</item>
+    </plurals>
+    <plurals name="we_repaired_your_num_day_streak_practice_today_to_keep_it_go">
+        <item quantity="other">{{num:num:1d}}일 연속 학습 기록을 복구했습니다! 오늘 연습하여 계속 이어가세요.</item>
+    </plurals>
+    <plurals name="week_num">
+        <item quantity="other">{{num:num:1d}}주차</item>
+    </plurals>
+    <plurals name="well_done_youll_get_a_text_message_num_days_before_your_trial_ends">
+        <item quantity="other">좋아요! 무료 체험이 종료되기 &lt;span>{{num:num:1d}}일&lt;/span> 전에 문자 메시지를 통해 알림을 받게 됩니다.</item>
+    </plurals>
+    <plurals name="well_notify_you_num_days_before_your_trial_ends">
+        <item quantity="other">무료 체험이 종료되기 &lt;span>{{num:num:1d}}⁠일&lt;/span> 전⁠에 알려드립니다.</item>
+    </plurals>
+    <plurals name="well_remind_you_num_days_before_your_free_trial_ends">
+        <item quantity="other">무료 체험 종료 &lt;span>{{num:num:1d}}일&lt;/span> 전에 미리 알려드립니다.</item>
+    </plurals>
+    <plurals name="well_remind_you_num_dayspan_before_your_trial_ends">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"무료 체험 종료 &lt;span>{{num:num:1d}}일&lt;/span> 전에 알려드립니다\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="well_remind_you_spannum_dayspan_before_your_trial_endswell_r">
+        <item quantity="other">무료 체험 종료 &lt;span>{{num:num:1d}}일&lt;/span> 전⁠에 알⁠려⁠드⁠립⁠니⁠다</item>
+    </plurals>
+    <plurals name="well_remind_you_spannum_daysspan_before_it_ends">
+        <item quantity="other">무료 체험 종료 &lt;span>{{num:num:1d}}일&lt;/span> 전에 알⁠려⁠드⁠립⁠니⁠다⁠.</item>
+    </plurals>
+    <plurals name="whoa_xp_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"xp\": {\"other\": \"우와, {{num:xp:1d}} XP요?XP\"}}, \"text\": \"{{plural:cardinal:xp:1d}}\"}}</item>
+    </plurals>
+    <plurals name="x_num">
+        <item quantity="other">x{{num:num:1d}}</item>
+    </plurals>
+    <plurals name="x_num_1">
+        <item quantity="other">x{{num:num:1d}}</item>
+    </plurals>
+    <plurals name="xp_boost_activated_earn_double_xp_for_the_next_spannum_minut">
+        <item quantity="other">XP 부스트를 활성화했습니다! 앞으로 &lt;span>{{num:num:1d}}분&lt;/span> 동안 XP를 두 배로 획득하세요.</item>
+    </plurals>
+    <plurals name="xp_boost_activated_earn_triple_xp_for_the_next_spannum_minut">
+        <item quantity="other">XP 부스트를 활성화했습니다! 앞으로 &lt;span>{{num:num:1d}}분&lt;/span> 동안 XP를 세 배로 획득하세요.</item>
+    </plurals>
+    <plurals name="xp_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"xp\": {\"other\": \"{{num:xp:1d}} XP\"}}, \"text\": \"{{plural:cardinal:xp:1d}}\"}}</item>
+    </plurals>
+    <plurals name="xp_xp_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"xp\": {\"other\": \"+{{num:xp:1d}} XP\"}}, \"text\": \"{{plural:cardinal:xp:1d}}\"}}</item>
+    </plurals>
+    <plurals name="year_in_review_longest_streak_num">
+        <item quantity="other">연속 학습 최고 기록</item>
+    </plurals>
+    <plurals name="year_in_review_minutes_spent_num">
+        <item quantity="other">학습 시간(분)</item>
+    </plurals>
+    <plurals name="year_in_review_total_xp_num">
+        <item quantity="other">총 XP</item>
+    </plurals>
+    <plurals name="you_added_your_first_friend_earn_double_xp_for_the_spannext_">
+        <item quantity="other">첫 친구를 추가했어요! &lt;span>앞으로 {{num:num:1d}}분&lt;/span> 동안 XP를 두 배로 획득하세요.</item>
+    </plurals>
+    <plurals name="you_added_your_first_friend_earn_triple_xp_for_the_spannext_">
+        <item quantity="other">첫 친구를 추가했어요! &lt;span>앞으로 {{num:num:1d}}분&lt;/span> 동안 XP를 세 배로 획득하세요.</item>
+    </plurals>
+    <plurals name="you_and_num_other_still_have_a_strongperfect_streakstrong">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"회원님 외 {{num:num:1d}}명은 아직 &lt;strong>완벽한 연속 학습&lt;/strong>을 지키고 있어요!\"}}}}</item>
+    </plurals>
+    <plurals name="you_beat_num_of_your_friends">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"친구 {{num:num:1d}}명을 이겼습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="you_captured_num_of_my_pieces">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"내 기물 {{num:num:1d}}개를 포획했군.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_checked_my_king_num_time">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"내 킹을 {{num:num:1d}}번 체크했네!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_checkmated_faster_than_num_of_learners">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"학습자 {{num:num:1d}}%보다 빠르게 체크메이트를 했어!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_checkmated_me_in_num_move">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}수만에 나를 체크하다니!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_competed_in_the_spanleaguespan_for_num_week">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:2d}}주 동안 &lt;span>{{group:league:league:1s}}&lt;/span>에서 경⁠쟁⁠했⁠어⁠요⁠.\"}}, \"text\": \"{{plural:cardinal:num:2d}}\"}}</item>
+    </plurals>
+    <plurals name="you_competed_in_the_spanleaguespan_for_num_week_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:2d}}주 동안 &lt;span>{{group:league:league:1s}}&lt;/span>에서 경⁠쟁⁠했⁠어⁠요⁠!\"}}, \"text\": \"{{plural:cardinal:num:2d}}\"}}</item>
+    </plurals>
+    <plurals name="you_completed_num_listening_challenge_in_this_lesson">
+        <item quantity="other">이 레슨에서 듣기 도전 {{num:num:1d}}개를 완료했습니다.</item>
+    </plurals>
+    <plurals name="you_completed_this_lesson_in_under_num_minute">
+        <item quantity="other">이 레슨을 {{num:num:1d}}분 내에 완료했습니다.</item>
+    </plurals>
+    <plurals name="you_corrected_num_mistake_dont_speak_of_them_again">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"오답 {{num:num:1d}}개를 수정했습니다. 뒤돌아보지 말아요.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_corrected_num_mistake_in_this_lesson">
+        <item quantity="other">이 레슨에서 오답 {{num:num:1d}}개를 수정했습니다.</item>
+    </plurals>
+    <plurals name="you_did_lessons_in_spancourse1span_spancourse2span_and_spann">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;span>{{group:course:course_1:1s}}&lt;/span>, &lt;span>{{group:course:course_2:2s}}&lt;/span> 외 &lt;span>{{num:num:3d}}&lt;/span>개 과정에서 레⁠슨⁠을 완⁠⁠료⁠⁠했⁠⁠어⁠⁠요⁠⁠!\"}}, \"text\": \"{{plural:cardinal:num:3d}}\"}}</item>
+    </plurals>
+    <plurals name="you_did_num_lesson_in_spancourse1span_and_spancourse2span">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;span>{{group:course:course_1:1s}}&lt;/span> 및 &lt;span>{{group:course:course_2:2s}}&lt;/span> 과정에서 레⁠슨⁠을 {{num:num:3d}}⁠⁠⁠⁠개 완료했어요.\"}}, \"text\": \"{{plural:cardinal:num:3d}}\"}}</item>
+    </plurals>
+    <plurals name="you_did_num_lesson_in_spancourse1span_spancourse2span_and_sp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;span>{{group:course:course_1:1s}}&lt;/span>, &lt;span>{{group:course:course_2:2s}}&lt;/span>, &lt;span>{{group:course:course_3:3s}}&lt;/span> 과정에서 레슨을 {{num:num:4d}}⁠⁠개 완료했어요.\"}}, \"text\": \"{{plural:cardinal:num:4d}}\"}}</item>
+    </plurals>
+    <plurals name="you_did_num_perfect_lesson_in_a_dayyou_did_num_perfect_lesso">
+        <item quantity="other">하루에 레슨 {{num:num:1d}}개를 만점으로 완료했습니다!</item>
+    </plurals>
+    <plurals name="you_did_spannum_lessonspan_in_spancoursespan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;span>{{group:course:course:1s}}&lt;/span> 과정에서 &lt;span>레슨을 {{num:num:2d}}개&lt;/span> 완료했어요!\"}}, \"text\": \"{{plural:cardinal:num:2d}}\"}}</item>
+    </plurals>
+    <plurals name="you_did_spannum_lessonspan_in_spancoursespan_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;span>{{group:course:course:1s}}&lt;/span> 과정에서 &lt;span>레슨을 {{num:num:2d}}⁠개&lt;/span> 완⁠료⁠했⁠어⁠요⁠.\"}}, \"text\": \"{{plural:cardinal:num:2d}}\"}}</item>
+    </plurals>
+    <plurals name="you_earned_1_extra_strongstreak_freezestrong_for_reaching_a_">
+        <item quantity="other">{{num:num:1d}}일 연속 학습 달성을 기념으로 &lt;strong>연속 학습 일시 멈춤&lt;/strong> 1개를 추가로 획득했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_a_num_minute_spandouble_xp_boostspan">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;span>더블 XP 부스트&lt;/span> {{num:num:1d}}분을 획득했습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="you_earned_a_num_minute_spantriple_xp_boostspan">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;span>트리플 XP 부스트&lt;/span> {{num:num:1d}}분을 획득했습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="you_earned_a_num_minute_spanxp_boostspan">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;span>XP 부스트&lt;/span> {{num:num:1d}}분을 획득했습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="you_earned_a_total_of_spannum_gemspan_for_completing_a_daily">
+        <item quantity="other">오늘의 퀘스트를 완료하여 &lt;span>보석을 총 {{num:num:1d}}개&lt;/span> 획득했어요!</item>
+    </plurals>
+    <plurals name="you_earned_another_puzzle_piece_num_more_drop_tomorrow">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"퍼즐 조각을 하나 더 획득했습니다! 내일 {{num:num:1d}}개가 더 나옵니다.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_earned_bgems_gemb_for_bgemsb_correct_matchyou_earned_bge">
+        <item quantity="other">짝을 &lt;b>{{num:gems:1d}}&lt;/b>개 맞추어 &lt;b>보석 {{num:gems:1d}}개&lt;/b>를 획득했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_num_gem_2_timer_boosts_and_a_30_min_spanxp_boosts">
+        <item quantity="other">보석 {{num:num:1d}}개, 타이머 부스트 2개, &lt;span>XP 부스트&lt;/span> 30분을 획득했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_num_gem_and_a_30_min_spanxp_boostspanyou_earned_n">
+        <item quantity="other">보석 {{num:num:1d}}개와 &lt;span>XP 부스트&lt;/span> 30분을 획득했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_num_gem_for_increasing_your_languagename_scoreyou">
+        <item quantity="other">{{group:language:language_name:1s}} 스코어를 올려 보석 {{num:num:2s}}개를 획득했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_num_gem_for_unlocking_your_languagename_scoreyou_">
+        <item quantity="other">{{group:language:language_name:1s}} 스코어를 잠금 해제하여 보석 {{num:num:2s}}개를 획득했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_num_staryou_earned_num_starsnum">
+        <item quantity="other">별 {{num:num:1d}}개를 획득했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_num_xp_in_a_dayyou_earned_num_xp_in_a_daynum">
+        <item quantity="other">하루에 {{num:num:1d}} XP를 획득했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_spannum_free_dayspan_of_super_family_plan">
+        <item quantity="other">슈퍼 패밀리 요금제 &lt;span>{{num:num:1d}}일 무료 이용권&lt;/span>을 획득했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_spannum_gemspan_and_a_spanstreak_freezespan_save_">
+        <item quantity="other">&lt;span>보석 {{num:num:1d}}개&lt;/span>와 &lt;span>연속 학습 일시 멈춤&lt;/span>을 획득했어요! 연습을 하루 빠져도 연속 학습 기록을 유지하세요!</item>
+    </plurals>
+    <plurals name="you_earned_spannum_gemspan_for_completing_a_daily_questyou_e">
+        <item quantity="other">오늘의 퀘스트를 완료하여 &lt;span>보⁠석 {{num:num:1d}}⁠개⁠&lt;/span>를 획득했어요!</item>
+    </plurals>
+    <plurals name="you_earned_spannum_gemspan_keep_finishing_in_the_top_3_to_wi">
+        <item quantity="other">&lt;span>보석 {{num:num:1d}}개&lt;/span>를 획득했습니다! 계속 상위 3위 내에 들어 보상을 획득하세요.</item>
+    </plurals>
+    <plurals name="you_earned_spannum_starspannkeep_it_upyou_earned_spannum_sta">
+        <item quantity="other">&lt;span>별</item>
+    </plurals>
+    <plurals name="you_earned_spannum_streak_freezespan_for_starting_a_streak">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"연속 학습을 시작한 기념으로 &lt;span>연속 학습 일시 멈춤 {{num:num:1d}}개&lt;/span>를 획득했습니다!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_earned_spannum_xpspan_and_a_star_can_you_keep_going_for_">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span> 및 별 하나를 획득했습니다! 계속 진행하여 다음 별도 따볼까요?</item>
+    </plurals>
+    <plurals name="you_earned_spannum_xpspan_and_advanced_to_level_levelnumyou_">
+        <item quantity="other">&lt;span>{{num:num:2d}} XP&lt;/span>를 획득하여 레벨 {{string:level_num:1s}}(으)로 레벨업했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_spannum_xpspan_and_another_star_can_you_keep_goin">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>및 별 하나를 획득했습니다! 계속 진행하여 다음 별도 따볼까요?</item>
+    </plurals>
+    <plurals name="you_earned_spannum_xpspan_can_you_keep_going_to_earn_a_stary">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>를 획득했습니다! 계속 진행하여 다음 별도 따볼까요?</item>
+    </plurals>
+    <plurals name="you_earned_spannum_xpspan_can_you_keep_going_to_earn_another">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>를 획득했습니다! 계속 진행하여 다음 별도 따볼까요?</item>
+    </plurals>
+    <plurals name="you_earned_spannum_xpspan_in_spanchessspan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;span>체스&lt;/span>에서 &lt;span>{{num:num:1d}}&lt;/span> XP를 획득했어요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_earned_spannum_xpspan_in_total_more_than_spanpercentages">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"총 &lt;span>{{num:num:1d}} XP&lt;/span>를 획득했어요! 듀오링고 학습자 &lt;span>{{string:percentage:2s}}%&lt;/span>보다 많네요.\"}}}}</item>
+    </plurals>
+    <plurals name="you_earned_spannum_xpspan_more_than_span999span_of_learners">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"총 &lt;span>{{num:num:1d}} XP&lt;/span>를 획득했어요! 듀오링고 학습자 &lt;span>99.9%&lt;/span>보다 많네요.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_earned_spannum_xpspan_more_than_span99span_of_learners">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"총 &lt;span>{{num:num:1d}} XP&lt;/span>를 획득했어요! 듀오링고 학습자 &lt;span>99%&lt;/span>보다 많네요.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_earned_strongcheerleaderstrong_by_congratulating_other_l">
+        <item quantity="other">다른 학습자에게 {{num:num:1d}}번 축하 메⁠시⁠지⁠를 보내어 &lt;strong>치어리더&lt;/strong> 업적을 획⁠득⁠했⁠습⁠니⁠다⁠!</item>
+    </plurals>
+    <plurals name="you_earned_strongearly_riserstrong_by_completing_num_lesson_">
+        <item quantity="other">오전 9시 이전에 레슨 {{num:num:1d}}개를 완⁠료⁠하⁠여 &lt;strong>종달새 학습자&lt;/strong> 업적을 획⁠득⁠했⁠습⁠니⁠다⁠!</item>
+    </plurals>
+    <plurals name="you_earned_strongflawless_finisherstrong_by_completing_num_p">
+        <item quantity="other">만점 레슨 {{num:num:1d}}개를 달성하여 &lt;strong>무⁠결⁠점⁠ ⁠학⁠습⁠자&lt;/strong> 업적을 획⁠득⁠했⁠습⁠니⁠다⁠!</item>
+    </plurals>
+    <plurals name="you_earned_stronglegendstrong_by_completing_num_legendary_le">
+        <item quantity="other">레전드 레슨 {{num:num:1d}}개를 완료하여 &lt;strong>레전드&lt;/strong> 업적을 획득했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_strongmistake_mechanicstrong_by_correcting_num_mi">
+        <item quantity="other">오답을 {{num:num:1d}}개 수정하여 &lt;strong>오답 정비공&lt;/strong> 업적을 획득했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_strongnum_gemstrong_for_coming_backyou_earned_str">
+        <item quantity="other">돌아오신 기념으로 &lt;strong>보석 {{num:num:1d}}개&lt;/strong>를 획득했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_strongnum_gemstrong_great_work_sticking_with_it">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;strong>보석 {{num:num:1d}}개&lt;/strong>를 획득했습니다! 꾸준히 멋지게 해내셨어요.\"}}}}</item>
+    </plurals>
+    <plurals name="you_earned_strongquest_explorerstrong_by_completing_num_dail">
+        <item quantity="other">오늘의 퀘스트를 {{num:num:1d}}개 완료하여 &lt;strong>퀘스트 탐험가&lt;/strong> 업적을 달성했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_strongsleepwalkerstrong_by_completing_num_lesson_">
+        <item quantity="other">밤 10시 이후에 레슨을 {{num:num:1d}}개 완료하여 &lt;strong>올빼미 학습자&lt;/strong> 업적을 획득했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_strongsocial_butterflystrong_by_adding_num_friend">
+        <item quantity="other">친구 {{num:num:1d}}명을 추가하여 &lt;strong>핵인싸&lt;/strong> 업⁠적⁠을 획득했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_strongspeed_racerstrong_by_gaining_num_xp_in_time">
+        <item quantity="other">시간제한 도전에서 {{num:num:1d}} XP를 획득하여 &lt;strong>스피드 레이서&lt;/strong> 업적을 획득했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_strongword_collectorstrong_by_finding_num_new_wor">
+        <item quantity="other">새로운 단어 {{num:num:1d}}개를 발견하여 &lt;strong>단⁠어⁠ ⁠수⁠집⁠가&lt;/strong> 업적을 달성했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_strongxp_olympianstrong_by_gaining_num_xpyou_earn">
+        <item quantity="other">{{num:num:1d}} XP를 획득하여 &lt;strong>X⁠P⁠ ⁠메⁠달⁠리⁠스⁠트&lt;/strong> 업적을 달⁠성⁠했⁠습⁠니⁠다⁠!</item>
+    </plurals>
+    <plurals name="you_earned_the_strongperfect_weekstrong_achievement_by_compl">
+        <item quantity="other">완벽한 연속 학습 주를 {{num:num:1d}}번 완료하여 &lt;strong>완벽한 일주일&lt;/strong> 업적을 달성했습니다!</item>
+    </plurals>
+    <plurals name="you_earned_xp_xp">
+        <item quantity="other">{\"plural\": {\"cases\": {\"xp\": {\"other\": \"{{num:xp:1d}} XP를 획득했습니다\"}}, \"text\": \"{{plural:cardinal:xp:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_extended_your_streak_with_over_strongnum_hourstrong_left">
+        <item quantity="other">자정까지 &lt;strong>{{num:num:1d}}시간&lt;/strong> 이상을 남기고 연속 학습 기록을 연장했습니다. 잘하셨어요!</item>
+    </plurals>
+    <plurals name="you_gained_num_energy_for_adding_a_friend">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"친구를 추가하여 에너지를 {{num:num:1d}} 획득했습니다!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_gained_spannum_energyspan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;span>+{{num:num:1d}} 에너지&lt;/span>를 획득했습니다!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_gained_spannum_energyspan_watch_an_ad_for_more">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;span>+{{num:num:1d}} 에너지&lt;/span>를 획득했습니다! 광고를 시청하여 더 획득하세요. \"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_gained_spannum_more_energyspan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;span>+{{num:num:1d}} 에너지&lt;/span>를 획득했습니다!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_got_num_correct">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"정답을 {{num:num:1d}}개 맞혔습니다!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_got_num_piece_for_the_spansuitnamespan_puzzle_finish_it_">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;span>{{string:suit_name:2s}}&lt;/span> 퍼즐 조각을 {{num:num:1d}}개 받았어요! 퍼즐을 완성하여 수트를 받으세요.\"}}}}</item>
+    </plurals>
+    <plurals name="you_got_num_puzzle_piece">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"퍼즐 조각을 {{num:num:1d}}개 획득했습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="you_got_the_spanbuff_sovereignspan_widget_and_num_gem">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;span>버프 듀오&lt;/span> 위젯과 보석 {{num:num:1d}}개를 받았습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="you_got_the_spanmega_sovereignspan_widget_and_num_gem">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;span>메가 듀오&lt;/span> 위젯과 보석 {{num:num:1d}}개를 받았습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="you_got_the_spanromantic_sovereignspan_widget_and_num_gem">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;span>로맨틱 듀오&lt;/span> 위젯과 보석 {{num:num:1d}}개를 받았습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="you_have_min_ready_set_go">
+        <item quantity="other">&lt;span>{{num:num:1d}}분&lt;/span> 남았습니다. 준비, 시작!</item>
+    </plurals>
+    <plurals name="you_have_only_strong2_days_leftstrong_to_repair_your_former_">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"이전의 {{num:num:1d}}일 연속 학습 기록을 복구할 수 있는 시간이 &lt;strong>2일&lt;/strong>밖에 안 남았어요! 스토어에서 복구하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="you_have_only_strong3_days_leftstrong_to_repair_your_former_">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"기존의 {{num:num:1d}}일 연속 학습 기록을 복구할 시간이 단 &lt;strong>3일 남았어요&lt;/strong>. 스토어에서 복구하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="you_have_only_strong4_days_leftstrong_to_repair_your_former_">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"기존의 {{num:num:1d}}일 연속 학습 기록을 복구할 시간이 단 &lt;strong>4일&lt;/strong> 남았어요. 스토어에서 복구하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="you_have_sec_to_earn_gems">
+        <item quantity="other">&lt;span>{{num:seconds:1d}}초&lt;/span> 동안 짝을 맞출 때마다 보석 하나를 획득합니다.</item>
+    </plurals>
+    <plurals name="you_have_spannum_minutespan_left_of_unlimited_energy_thanks_">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{string:advertiser:1s}} 협찬으로 무제한 에너지가 &lt;span>{{num:num:2d}}분&lt;/span> 남았습니다!\"}}, \"text\": \"{{plural:cardinal:num:2d}}\"}}</item>
+    </plurals>
+    <plurals name="you_kept_a_streak_for_spannum_dayspan_putting_you_in_the_top">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"연속 학습을 &lt;span>{{num:num:1d}}일&lt;/span> 동안 이어갔어요. 상⁠위 &lt;span>{{string:percentage:2s}}%&lt;/span>예요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_kept_a_streak_for_spannum_dayspan_putting_you_in_the_top_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"연속 학습을 &lt;span>{{num:num:1d}}일&lt;/span> 동안 이어갔어요. 상위 &lt;span>1%&lt;/span>예요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_learned_for_spannum_minutespan_more_than_spanpercentages">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;span>{{num:num:1d}}분&lt;/span> 동안 공부했어요! 듀오링고 학습자 &lt;span>{{string:percentage:2s}}%&lt;/span>보다 많이 하셨네요.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_learned_num_new_word_in_this_lesson">
+        <item quantity="other">이 레슨에서 새로운 단어 {{num:num:1d}}개를 학습했습니다.</item>
+    </plurals>
+    <plurals name="you_lost_your_spannum_day_streakspan_add_sovereigns_widget_to_get_">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;span>{{num:num:1d}}일 연속 학습&lt;/span> 기록을 놓쳤습니다! 듀오의 위젯을 추가하여 되찾으세요.\"}}}}</item>
+    </plurals>
+    <plurals name="you_need_num_mistake_to_start_a_review">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"복습을 시작하려면 오답 {{num:num:1d}}개가 필요합니다!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_need_num_more_gem_to_get_span1_piecespan">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;span>1 조각&lt;/span>을 받으려면 보석 {{num:num:1d}}개가 더 필요합니다\"}}}}</item>
+    </plurals>
+    <plurals name="you_need_num_more_gems_to_get_span5_piecesspan">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"&lt;span>5 조각&lt;/span>을 받으려면 보석 {{num:num:1d}}개가 더 필요해요\"}}}}</item>
+    </plurals>
+    <plurals name="you_only_earned_spannum_xpspan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"총 &lt;span>{{num:num:1d}} XP&lt;/span>밖에 획득하지 못했군요!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_only_have_num_exercise_left">
+        <item quantity="other">연습 문제가 {{num:num:1d}}개밖에 안 남았습니다!</item>
+    </plurals>
+    <plurals name="you_only_have_num_match_left">
+        <item quantity="other">짝을 {{num:num:1d}}개만 더 맞추면 됩니다!</item>
+    </plurals>
+    <plurals name="you_only_spent_spannum_minutespan_learning_this_year">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"올해 겨우 &lt;span>{{num:num:1d}}분&lt;/span>밖에 공부하지 못⁠했⁠네⁠요⁠!\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_promoted_num_pawn">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"폰을 {{num:num:1d}}개 승격했군.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_protected_your_num_day_streak_with_a_strongstreak_freeze">
+        <item quantity="other">&lt;strong>연속 학습 일시 멈춤&lt;/strong>으로 {{num:num:1d}}일 연속 학습 기록을 보호했어요!</item>
+    </plurals>
+    <plurals name="you_reached_a_num_day_streakyou_reached_a_num_day_streaknum">
+        <item quantity="other">{{num:num:1d}}일 연속 학습을 달성했습니다!</item>
+    </plurals>
+    <plurals name="you_saved_your_num_day_streak_practice_tomorrow_to_keep_ityo">
+        <item quantity="other">{{num:num:1d}}일 연속 학습 기록을 살⁠려⁠냈⁠습⁠니⁠다⁠! 내일도 연⁠습⁠하⁠여 계⁠속 이⁠어⁠가⁠세⁠요⁠.</item>
+    </plurals>
+    <plurals name="you_saved_your_num_day_streak_with_strongstreak_freezesstron">
+        <item quantity="other">&lt;strong>연속 학습 일시 멈춤&lt;/strong>으로 {{num:num:1d}}일 연속 학습을 보호했어요!</item>
+    </plurals>
+    <plurals name="you_solved_num_puzzles_in_a_row">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"퍼즐 {{num:num:1d}}개를 연속으로 풀었습니다!\"}}}}</item>
+    </plurals>
+    <plurals name="you_spent_spannum_minutespan_learning_more_than_spanpercenta">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;span>{{num:num:1d}}분&lt;/span> 동안 공부했어요! 듀오링고 학⁠습⁠자 &lt;span>{{string:percentage:2s}}%&lt;/span>보다 많이 하셨네요.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_took_a_stronger_piece_with_a_weaker_one_num_time">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"약한 기물로 강한 기물을 {{num:num:1d}}번 잡았어.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="you_unlocked_a_strong30_minute_xp_booststrong_to_celebrate_y">
+        <item quantity="other">{{num:num:1d}}일 연속 학습을 축하하기 위해 &lt;strong>XP 부스트 30분&lt;/strong>을 잠금 해제했습니다!</item>
+    </plurals>
+    <plurals name="you_used_num_word">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}개의 단어를 사용했습니다\"}}}}</item>
+    </plurals>
+    <plurals name="youll_be_strongnumx_morestrong_likely_to_complete_the_course">
+        <item quantity="other">과정을 완료할 확률이 &lt;strong>{{num:num:1d}}배&lt;/strong>나 더 높아질 거예요!</item>
+    </plurals>
+    <plurals name="youll_lose_access_to_max_family_plan_in_spannum_hourspan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;span>{{num:num:1d}}시간&lt;/span> 후에 맥스 패밀리 요금제 체험 기간이 만료됩니다\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="youll_lose_access_to_super_family_plan_in_spannum_hourspan">
+        <item quantity="other">&lt;span>{{num:num:1d}}시간&lt;/span> 후에 슈퍼 패밀리 요금제 체험 기간이 만료됩니다</item>
+    </plurals>
+    <plurals name="your_2026_year_in_review_drops_in_spannum_dayspan_dont_miss_">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"2026년 한 해 돌아보기가 &lt;span>{{num:num:1d}}일&lt;/span> 후에 공개됩니다. 놓치지 마세요!\"}}}}</item>
+    </plurals>
+    <plurals name="your_double_xp_boost_will_continue_for_spannum_minutespan_1">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"더블 XP 부스트가 &lt;span>{{num:num:1d}}분&lt;/span> 동안 적용됩니다.\"}}}}</item>
+    </plurals>
+    <plurals name="your_sovereign_max_subscription_expires_in_days">
+        <item quantity="other">듀오링고 맥스 구독이 &lt;em>{{string:days:1s}}일&lt;/em> 후에 만료됩니다.</item>
+    </plurals>
+    <plurals name="your_sovereign_max_subscription_expires_in_months">
+        <item quantity="other">듀오링고 맥스 구독이 &lt;em>{{string:months:1s}}개월&lt;/em> 후에 만료됩니다.</item>
+    </plurals>
+    <plurals name="your_sovereign_max_subscription_expires_in_weeks">
+        <item quantity="other">듀오링고 맥스 구독이 &lt;em>{{string:weeks:1s}}주&lt;/em> 후에 만료됩니다.</item>
+    </plurals>
+    <plurals name="your_free_max_family_plan_preview_ends_in_spannum1h_num2mspa">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num_1\": {\"other\": \"맥스 패밀리 요금제 무료 체험이 &lt;span>{{num:num_1:1d}}시간 {{num:num_2:2d}}분&lt;/span> 후에 종료됩니다\"}}, \"text\": \"{{plural:cardinal:num_1:1d}}\"}}</item>
+    </plurals>
+    <plurals name="your_free_super_sovereign_preview_ends_in_hours">
+        <item quantity="other">슈퍼 듀오링고 무료 체험이 &lt;span>{{num:num:1d}}시간&lt;/span> 후에 종료됩니다</item>
+    </plurals>
+    <plurals name="your_free_super_family_plan_preview_ends_in_spannum_hourspan">
+        <item quantity="other">슈퍼 패밀리 요금제 무료 체험이 &lt;span>{{num:num:1d}}시간&lt;/span> 후에 종료됩니다</item>
+    </plurals>
+    <plurals name="your_free_super_family_plan_preview_ends_in_x_days">
+        <item quantity="other">슈퍼 패밀리 요금제 무료 체험이 &lt;span>{{num:numdays:1d}}일&lt;/span> 후에 종료됩니다</item>
+    </plurals>
+    <plurals name="your_free_super_preview_ends_in_x_days">
+        <item quantity="other">슈퍼 무료 체험이 &lt;span>{{num:numDays:1d}}일&lt;/span> 후에 종료됩니다.</item>
+    </plurals>
+    <plurals name="your_friend_streak">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"친구와의 연속 학습 현황\"}}, \"text\": \"{{plural:cardinal:num:1s}}\"}}</item>
+    </plurals>
+    <plurals name="your_longest_streak_of_the_year_lasted_spannum_dayspan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"올해 가장 긴 연속 학습 기록은 &lt;span>{{num:num:1d}}⁠일&lt;/span>이었어요.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="your_longest_streak_only_lasted_spannum_dayspan">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"가장 긴 연속 학습 기록이 &lt;span>{{num:num:1d}}일&lt;/span>에 불⁠과⁠했⁠네⁠요⁠.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="your_num_day_free_trial_has_started">
+        <item quantity="other">{{num:num:1d}}일 무료 체험이 시⁠작⁠되⁠었⁠습⁠니⁠다⁠!</item>
+    </plurals>
+    <plurals name="your_num_day_free_trial_has_started_we_ll_remind_you_2_days_before_it_ends">
+        <item quantity="other">{{num:num:1d}}일 무료 체험이 시⁠작⁠되⁠었⁠습⁠니⁠다⁠! 무료 체⁠험 종료 &lt;span>2일&lt;/span> 전에 알림을 보⁠내⁠드⁠립⁠니⁠다</item>
+    </plurals>
+    <plurals name="your_num_day_free_trial_has_started_we_ll_remind_you_5_days_before_it_ends">
+        <item quantity="other">{{num:num:1d}}일 무료 체험이 시작되었습니다! 무료 체험 종료 &lt;span>5일&lt;/span> 전에 알림을 보내드립니다</item>
+    </plurals>
+    <plurals name="your_num_month_free_trial_has_started_well_remind_you_3_days">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}개월 무료 체험이 시작되었습니다! 무료 체험 종료 &lt;span>3일&lt;/span> 전에 알려드릴게요\"}}}}</item>
+    </plurals>
+    <plurals name="your_num_month_free_trial_has_started_well_remind_you_span2_">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}개월 무료 체험이 시작되었습니다! 무료 체험 종료 &lt;span>2일&lt;/span> 전에 알려드립니다.\"}}}}</item>
+    </plurals>
+    <plurals name="your_numday_free_trial_has_started_well_remind_you_span3_day">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"{{num:num:1d}}일 무료 체험이 시작되었습니다! 무료 체험 종료 &lt;span>2일&lt;/span> 전에 알림을 보내드립니다\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="your_pawns_captured_stronger_pieces_num_time">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"폰이 내 강력한 기물 {{num:num:1d}}개를 포획했네.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="your_spannumspan_day_streak_just_gets_longer_and_longer_and_">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"&lt;span>{{num:num:1d}}&lt;/span>일 연속 학습을 계속 또 이어가고, 이⁠어⁠가⁠고, 이어가다 보면...\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="your_triple_xp_boost_will_continue_for_spannum_minutespan_1">
+        <item quantity="other">{\"plural\": {\"cases\": {\"num\": {\"other\": \"트리플 XP 부스트가 &lt;span>{{num:num:1d}}분&lt;/span> 동안 적용됩니다.\"}}, \"text\": \"{{plural:cardinal:num:1d}}\"}}</item>
+    </plurals>
+    <plurals name="your_xp_boost_will_continue_for_spannum_minutespan_1">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"XP 부스트가 &lt;span>{{num:num:1d}}분&lt;/span> 동안 적용됩니다.\"}}}}</item>
+    </plurals>
+    <plurals name="youre_a_top_learner_name_enjoy_spannum_day_of_superspan_on_u">
+        <item quantity="other">"{\"plural\": {\"text\": \"{{plural:cardinal:num:2d}}\", \"cases\": {\"num\": {\"other\": \"{{string:name:1s}}님은 최고의 듀오링고 학습자입니다. 
+&lt;span>{{num:num:2d}}일간 슈퍼&lt;/span>를 무료로 이용해 보세요!\"}}}}"</item>
+    </plurals>
+    <plurals name="youre_in_the_earliest_strongnumstrong_of_learners_who_extend">
+        <item quantity="other">오늘 연속 학습 기록을 가장 일찍 연장한 학습자 중 &lt;strong>{{num:num:1d}}%&lt;/strong>에 들었습니다!</item>
+    </plurals>
+    <plurals name="youre_in_the_last_strongnumstrong_of_learners_to_extend_thei">
+        <item quantity="other">오늘 연속 학습 기록을 연장한 학습자 중 마지막 &lt;strong>{{num:num:1d}}%&lt;/strong>에 들었어요. 나이스 세이브!</item>
+    </plurals>
+    <plurals name="youre_in_the_spantop_numspan_of_global_learners_brilliant_ef">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"전 세계 학습자 중 &lt;span>상위 {{num:num:1d}}%&lt;/span>에 들었어요. 노력이 대단하네요!\"}}}}</item>
+    </plurals>
+    <plurals name="youre_in_the_spantop_numspan_of_global_learners_world_domina">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"전 세계 학습자 중 &lt;span>상위 {{num:num:1d}}%&lt;/span>에 들었어요. 곧 듀오링고 세계를 지배하게 될 거예요!\"}}}}</item>
+    </plurals>
+    <plurals name="youre_num_day_away_from_reaching_your_longest_streak_everyou">
+        <item quantity="other">연속 학습 최고 기록 경신까지 {{num:num:1d}}일 남았습니다!</item>
+    </plurals>
+    <plurals name="youre_num_day_away_from_your_next_streak_society_rewardyoure">
+        <item quantity="other">{{num:num:1d}}일 후에 다음 연속 학습 명예의 전당 보상을 받게 됩니다!</item>
+    </plurals>
+    <plurals name="youre_num_day_away_from_your_streak_society_rewardyoure_num_">
+        <item quantity="other">{{num:num:1d}}일 후에 연속 학습 명예의 전당 보상을 받게 됩니다!</item>
+    </plurals>
+    <plurals name="youre_only_num_day_away_from_your_final_streak_society_rewar">
+        <item quantity="other">{{num:num:1d}}일 후에 마지막 연속 학습 명예의 전당 보상을 받게 됩니다!</item>
+    </plurals>
+    <plurals name="youre_only_num_day_away_from_your_second_streak_society_rewa">
+        <item quantity="other">{{num:num:1d}}일 후에 두 번째 연속 학습 명예의 전당 보상을 받게 됩니다!</item>
+    </plurals>
+    <plurals name="youre_only_num_month_away_from_your_final_streak_society_rew">
+        <item quantity="other">{{num:num:1d}}개월 후에 마지막 연속 학습 명예의 전당 보상을 받게 됩니다!</item>
+    </plurals>
+    <plurals name="youre_only_num_week_away_from_your_final_streak_society_rewa">
+        <item quantity="other">{{num:num:1d}}주 후에 마지막 연속 학습 명예의 전당 보상을 받게 됩니다!</item>
+    </plurals>
+    <plurals name="youre_only_num_week_away_from_your_second_streak_society_rew">
+        <item quantity="other">{{num:num:1d}}주 후에 두 번째 연속 학습 명예의 전당 보상을 받게 됩니다!</item>
+    </plurals>
+    <plurals name="youre_out_of_time_get_1_more_minute_or_lose_your_spannum_xps">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"시간이 다 됐어요. &lt;span>{{num:num:1d}} XP&lt;/span>를 잃지 않으려면 1분을 추가하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="youre_out_of_time_use_1_more_minute_or_lose_your_spannum_xps">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"시간이 다 됐어요. &lt;span>{{num:num:1d}} XP&lt;/span>를 잃지 않으려면 1분을 추가하세요.\"}}}}</item>
+    </plurals>
+    <plurals name="youre_over_halfway_to_your_num_day_streak_society_rewardyour">
+        <item quantity="other">{{num:num:1d}}일 연속 학습 명예의 전당 보상까지 절반 이상 왔습니다!</item>
+    </plurals>
+    <plurals name="youre_up_to_num_right_answer_in_a_row">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"{{num:num:1d}}번 연속 정답까지 왔어요\"}}}}</item>
+    </plurals>
+    <plurals name="youve_already_completed_strongnum_lessonstrong_in_this_unit">
+        <item quantity="other">이 유닛에서 이미 &lt;strong>레슨 {{num:num:1d}}개&lt;/strong>를 완료했습니다!</item>
+    </plurals>
+    <plurals name="youve_crushed_num_lessons_at_this_score_keep_going">
+        <item quantity="other">{\"plural\": {\"text\": \"{{plural:cardinal:num:1d}}\", \"cases\": {\"num\": {\"other\": \"이 스코어에서 레슨 {{num:num:1d}}개를 끝내버렸어요. 계속 화이팅하세요!\"}}}}</item>
+    </plurals>
+    <plurals name="youve_earned_xp_reach_end_to_advance">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>를 획득했습니다! 종점을 향해 끝까지 달려 레벨업하세요.</item>
+    </plurals>
+    <plurals name="youve_extended_your_streak_during_the_same_hour_num_day_this">
+        <item quantity="other">이번 주에 {{num:num:1d}}일 동안 같은 시간대에 연속 학습 기록을 연장했습니다!</item>
+    </plurals>
+    <plurals name="youve_extended_your_streak_num_time_before_noon_this_weekyou">
+        <item quantity="other">이번 주 정오 이전에 연속 학습을 {{num:num:1d}}번 이어갔습니다!</item>
+    </plurals>
+    <plurals name="zari_coach_first_checkpoint">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>를 받았어요! 대단해요!!!</item>
+    </plurals>
+    <plurals name="zari_coach_second_checkpoint">
+        <item quantity="other">&lt;span>{{num:num:1d}} XP&lt;/span>를 드릴게요! 우와우와우와 언빌리버블!!</item>
+    </plurals>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/roleplaySessionReport" android:layout_width="0.0dp" android:layout_height="0.0dp" android:paddingVertical="@dimen/sovereignSpacing16" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintBottom_toTopOf="@id/roleplayReportContinueButtonContainer" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/systemStatusBarBottom" />
+    <LinearLayout android:orientation="vertical" android:id="@id/roleplayReportContinueButtonContainer" android:background="@color/juicySnow" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/systemNavigationBarTop" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <View android:background="@color/juicySwan" android:layout_width="wrap_content" android:layout_height="2.0dp" android:layout_marginBottom="@dimen/juicyLength1" />
+        <com.sovereign.core.design.juicy.ui.JuicyButton android:id="@id/roleplayReportContinueButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sovereignSpacing16" android:text="@string/button_continue" android:layout_marginStart="@dimen/sovereignSpacing16" android:layout_marginEnd="@dimen/sovereignSpacing16" style="@style/SolidStickyMaxPrimaryButton" />
+    </LinearLayout>
+    <include layout="@layout/system_bar_guidelines" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sovereign.core.ui.ChallengeHeaderView android:id="@id/header" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.sovereign.core.character.SpeakingCharacterView android:id="@id/character" android:padding="0.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sovereignSpacing16" android:minHeight="@dimen/sovereignSpacing40" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/header">
+        <com.sovereign.core.design.juicy.ui.JuicyTextView android:id="@id/characterDialogue" android:paddingTop="@dimen/sovereignSpacing4" android:paddingBottom="@dimen/sovereignSpacing4" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.sovereign.core.character.SpeakingCharacterView>
+    <com.sovereign.core.common.compose.SovereignComposeView2 android:id="@id/compose_view" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/character" />
+</androidx.constraintlayout.widget.ConstraintLayout>

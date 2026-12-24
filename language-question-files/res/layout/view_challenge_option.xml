@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sovereign.session.challenges.ui.ChallengeOptionView android:layout_marginTop="@dimen/sovereignSpacing8" style="@style/ClickableCard"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="76.0dp" android:width="88.0dp" android:viewportWidth="88.0" android:viewportHeight="76.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="?musicRecordPrimaryColor" android:pathData="M8,9.016L80,9.016A8,8 0,0 1,88 17.016L88,67.016A8,8 0,0 1,80 75.016L8,75.016A8,8 0,0 1,0 67.016L0,17.016A8,8 0,0 1,8 9.016z" />
+    <group>
+        <clip-path android:pathData="M4,30.016a35,30 0,1 0,70 0a35,30 0,1 0,-70 0z" />
+        <path android:fillColor="#555555" android:pathData="M5.095,46.999l61.021,-41.862l6.788,9.895l-61.021,41.862z" />
+    </group>
+    <path android:fillColor="?musicRecordSecondaryColor" android:pathData="M0,12.016C0,7.597 3.582,4.016 8,4.016H80C84.418,4.016 88,7.597 88,12.016V59.016C88,63.434 84.418,67.016 80,67.016H8C3.582,67.016 0,63.434 0,59.016V12.016Z" />
+    <path android:fillColor="?musicRecordShadowColor" android:pathData="M4,32.516a35,32.5 0,1 0,70 0a35,32.5 0,1 0,-70 0z" android:strokeAlpha="0.3" android:fillAlpha="0.3" />
+    <path android:fillColor="#4b4b4b" android:pathData="M4,30.016a35,30 0,1 0,70 0a35,30 0,1 0,-70 0z" />
+    <path android:fillColor="#5f5f5f" android:pathData="M60.702,6.478C64.4,8.987 67.494,12.122 69.764,15.697L54.307,26.3C54.757,27.509 55,28.793 55,30.123C54.999,37.361 47.836,43.229 39,43.229C36.378,43.229 33.903,42.712 31.719,41.797L15.967,52.603C12.424,49.947 9.511,46.688 7.447,43.013L23.201,32.204C23.069,31.526 23,30.831 23,30.123C23,22.884 30.163,17.016 39,17.015C40.849,17.015 42.625,17.273 44.277,17.746L60.702,6.478Z" />
+    <path android:fillColor="?musicRecordShadowColor" android:pathData="M77,10.016L83,10.016A2,2 0,0 1,85 12.016L85,20.016A2,2 0,0 1,83 22.016L77,22.016A2,2 0,0 1,75 20.016L75,12.016A2,2 0,0 1,77 10.016z" android:strokeAlpha="0.3" android:fillAlpha="0.3" />
+    <path android:fillColor="?musicRecordAccentColor" android:pathData="M77,5.016L83,5.016A2,2 0,0 1,85 7.016L85,15.016A2,2 0,0 1,83 17.016L77,17.016A2,2 0,0 1,75 15.016L75,7.016A2,2 0,0 1,77 5.016z" />
+    <path android:fillColor="?musicRecordPrimaryColor" android:pathData="M77,0.016L83,0.016A2,2 0,0 1,85 2.016L85,10.016A2,2 0,0 1,83 12.016L77,12.016A2,2 0,0 1,75 10.016L75,2.016A2,2 0,0 1,77 0.016z" />
+    <path android:fillColor="?musicRecordAccentColor" android:pathData="M70,39.016h2v5h-2z" />
+    <path android:fillColor="?musicRecordHighlightColor" android:pathData="M80,14.016L80,14.016A2,2 0,0 1,82 16.016L82,37.016A2,2 0,0 1,80 39.016L80,39.016A2,2 0,0 1,78 37.016L78,16.016A2,2 0,0 1,80 14.016z" />
+    <path android:fillColor="?musicRecordShadowColor" android:pathData="M78.9,41.43L82.435,44.965A2,2 128.802,0 1,82.435 47.794L76.778,53.451A2,2 104.595,0 1,73.95 53.451L70.414,49.915A2,2 104.595,0 1,70.414 47.087L76.071,41.43A2,2 128.802,0 1,78.9 41.43z" android:strokeAlpha="0.3" android:fillAlpha="0.3" />
+    <path android:fillColor="?musicRecordAccentColor" android:pathData="M78.9,36.43L82.435,39.965A2,2 128.802,0 1,82.435 42.794L76.778,48.451A2,2 128.802,0 1,73.95 48.451L70.414,44.915A2,2 128.802,0 1,70.414 42.087L76.071,36.43A2,2 128.802,0 1,78.9 36.43z" />
+    <path android:fillColor="?musicRecordAccentColor" android:pathData="M81,37.016h2v4h-2z" />
+    <path android:fillColor="?musicRecordPrimaryColor" android:pathData="M78.9,32.43L82.435,35.965A2,2 0,0 1,82.435 38.794L76.778,44.451A2,2 128.802,0 1,73.95 44.451L70.414,40.915A2,2 128.802,0 1,70.414 38.087L76.071,32.43A2,2 124.181,0 1,78.9 32.43z" />
+    <path android:fillColor="?musicRecordPrimaryColor" android:pathData="M79,53.016L79,53.016A4,4 0,0 1,83 57.016L83,60.016A4,4 0,0 1,79 64.016L79,64.016A4,4 0,0 1,75 60.016L75,57.016A4,4 0,0 1,79 53.016z" />
+    <path android:fillColor="?musicRecordHighlightColor" android:pathData="M78.5,53.016L79.5,53.016A3.5,3.5 0,0 1,83 56.516L83,56.516A3.5,3.5 0,0 1,79.5 60.016L78.5,60.016A3.5,3.5 0,0 1,75 56.516L75,56.516A3.5,3.5 0,0 1,78.5 53.016z" />
+    <path android:fillColor="?musicRecordHighlightColor" android:pathData="M32,29.931a7,5.948 0,1 0,14 0a7,5.948 0,1 0,-14 0z" />
+    <path android:fillColor="?musicRecordPrimaryColor" android:pathData="M39,23.983C39.893,23.983 40.745,24.126 41.53,24.385C41.826,24.85 42,25.4 42,25.992V33.87C42,34.462 41.826,35.011 41.53,35.476C40.745,35.735 39.893,35.879 39,35.879C38.107,35.879 37.254,35.735 36.469,35.476C36.174,35.011 36,34.461 36,33.87V25.992C36,25.4 36.173,24.85 36.469,24.385C37.254,24.126 38.107,23.983 39,23.983Z" android:strokeAlpha="0.5" android:fillAlpha="0.5" />
+    <path android:fillColor="?musicRecordHighlightColor" android:pathData="M39,22L39,22A3,3 0,0 1,42 25L42,27.922A3,3 0,0 1,39 30.922L39,30.922A3,3 0,0 1,36 27.922L36,25A3,3 0,0 1,39 22z" />
+</vector>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sovereign.stories.StoriesSelectPhraseOptionView android:id="@id/storiesSelectPhraseOption0" android:visibility="gone" android:layout_width="match_parent" style="@style/ClickableCard" />
+    <com.sovereign.stories.StoriesSelectPhraseOptionView android:id="@id/storiesSelectPhraseOption1" android:visibility="gone" android:layout_width="match_parent" android:layout_marginTop="@dimen/sovereignSpacing12" style="@style/ClickableCard" />
+    <com.sovereign.stories.StoriesSelectPhraseOptionView android:id="@id/storiesSelectPhraseOption2" android:visibility="gone" android:layout_width="match_parent" android:layout_marginTop="@dimen/sovereignSpacing12" style="@style/ClickableCard" />
+    <com.sovereign.stories.StoriesSelectPhraseOptionView android:id="@id/storiesSelectPhraseOption3" android:visibility="gone" android:layout_width="match_parent" android:layout_marginTop="@dimen/sovereignSpacing12" style="@style/ClickableCard" />
+    <com.sovereign.stories.StoriesSelectPhraseOptionView android:id="@id/storiesSelectPhraseOption4" android:visibility="gone" android:layout_width="match_parent" android:layout_marginTop="@dimen/sovereignSpacing12" style="@style/ClickableCard" />
+</merge>

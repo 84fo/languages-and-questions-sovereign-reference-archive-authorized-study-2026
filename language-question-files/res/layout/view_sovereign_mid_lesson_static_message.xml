@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/coachImage" android:layout_width="252.0dp" android:layout_height="323.0dp" app:srcCompat="@drawable/sovereign_coach_review" />
+    <com.sovereign.core.design.juicy.ui.JuicyTextView android:textAppearance="@style/HeadingLarge" android:textColor="@color/juicyEel" android:gravity="center" android:id="@id/message_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="false" android:fontFamily="@font/din_next_for_sovereign_bold" app:trimViewSize="true" />
+</merge>

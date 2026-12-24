@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sovereign.core.design.juicy.ui.JuicyTextView android:textColor="@color/juicyEel" android:id="@id/sectionName" android:paddingTop="@dimen/sovereignSpacing16" android:paddingBottom="@dimen/sovereignSpacing16" style="@style/H2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

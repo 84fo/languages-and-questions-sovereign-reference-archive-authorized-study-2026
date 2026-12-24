@@ -1,0 +1,258 @@
+.class public final enum Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+.super Ljava/lang/Enum;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final synthetic $VALUES:[Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+.field public static final enum FAILURE:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+.field public static final enum INTRO_PATH:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+.field public static final enum INTRO_SESSION_END:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+.field public static final enum INTRO_SKILL_TREE:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+.field public static final enum PATH_PRACTICE:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+.field public static final enum PATH_SKILL:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+.field public static final enum PATH_STORY:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+.field public static final enum PROMO_PRACTICE:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+.field public static final enum PROMO_SKILL:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+.field public static final enum SESSION_END_PRACTICE_PROMO:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+.field public static final enum SESSION_END_PROMO:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+.field public static final synthetic b:Lsbd;
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 14
+
+    new-instance v0, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    const-string v1, "INTRO_SESSION_END"
+
+    const/4 v2, 0x1
+
+    const/4 v2, 0x0
+
+    const-string v3, "intro"
+
+    invoke-direct {v0, v1, v2, v3}, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v0, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->INTRO_SESSION_END:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    new-instance v1, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    const-string v2, "INTRO_SKILL_TREE"
+
+    const/4 v4, 0x1
+
+    invoke-direct {v1, v2, v4, v3}, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v1, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->INTRO_SKILL_TREE:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    new-instance v2, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    const/4 v3, 0x2
+
+    const-string v4, "path"
+
+    const-string v5, "INTRO_PATH"
+
+    invoke-direct {v2, v5, v3, v4}, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v2, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->INTRO_PATH:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    new-instance v3, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    const/4 v4, 0x3
+
+    const-string v5, "failure"
+
+    const-string v6, "FAILURE"
+
+    invoke-direct {v3, v6, v4, v5}, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v3, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->FAILURE:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    new-instance v4, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    const/4 v5, 0x4
+
+    const-string v6, "se_promo"
+
+    const-string v7, "SESSION_END_PROMO"
+
+    invoke-direct {v4, v7, v5, v6}, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v4, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->SESSION_END_PROMO:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    new-instance v5, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    const/4 v6, 0x5
+
+    const-string v7, "skill_practice_promo"
+
+    const-string v8, "SESSION_END_PRACTICE_PROMO"
+
+    invoke-direct {v5, v8, v6, v7}, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v5, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->SESSION_END_PRACTICE_PROMO:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    new-instance v6, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    const/4 v7, 0x6
+
+    const-string v8, "path_skill"
+
+    const-string v9, "PATH_SKILL"
+
+    invoke-direct {v6, v9, v7, v8}, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v6, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->PATH_SKILL:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    new-instance v7, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    const/4 v8, 0x7
+
+    const-string v9, "path_story"
+
+    const-string v10, "PATH_STORY"
+
+    invoke-direct {v7, v10, v8, v9}, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v7, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->PATH_STORY:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    new-instance v8, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    const/16 v9, 0x8
+
+    const-string v10, "path_practice"
+
+    const-string v11, "PATH_PRACTICE"
+
+    invoke-direct {v8, v11, v9, v10}, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v8, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->PATH_PRACTICE:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    new-instance v9, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    const/16 v10, 0x9
+
+    const-string v11, "promo_skill"
+
+    const-string v12, "PROMO_SKILL"
+
+    invoke-direct {v9, v12, v10, v11}, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v9, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->PROMO_SKILL:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    new-instance v10, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    const/16 v11, 0xa
+
+    const-string v12, "promo_practice"
+
+    const-string v13, "PROMO_PRACTICE"
+
+    invoke-direct {v10, v13, v11, v12}, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v10, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->PROMO_PRACTICE:Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    filled-new-array/range {v0 .. v10}, [Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->$VALUES:[Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    new-instance v1, Lsbd;
+
+    invoke-direct {v1, v0}, Lsbd;-><init>([Ljava/lang/Enum;)V
+
+    sput-object v1, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->b:Lsbd;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;ILjava/lang/String;)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    iput-object p3, p0, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->a:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public static getEntries()Lrbd;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lrbd;"
+        }
+    .end annotation
+
+    sget-object v0, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->b:Lsbd;
+
+    return-object v0
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+    .locals 1
+
+    const-class v0, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    return-object p0
+.end method
+
+.method public static values()[Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+    .locals 1
+
+    sget-object v0, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->$VALUES:[Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final getTrackingName()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Lcom/sovereign/legendary/LegendaryAttemptPurchaseOrigin;->a:Ljava/lang/String;
+
+    return-object p0
+.end method

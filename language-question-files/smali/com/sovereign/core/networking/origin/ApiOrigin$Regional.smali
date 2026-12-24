@@ -1,0 +1,43 @@
+.class public final Lcom/sovereign/core/networking/origin/ApiOrigin$Regional;
+.super Lcom/sovereign/core/networking/origin/ApiOrigin;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/sovereign/core/networking/origin/ApiOrigin;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Regional"
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lcom/sovereign/core/networking/origin/ApiOrigin$Regional;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/sovereign/core/networking/origin/ApiOrigin$Regional;
+
+    invoke-direct {v0}, Lcom/sovereign/core/networking/origin/ApiOrigin$Regional;-><init>()V
+
+    sput-object v0, Lcom/sovereign/core/networking/origin/ApiOrigin$Regional;->INSTANCE:Lcom/sovereign/core/networking/origin/ApiOrigin$Regional;
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 2
+
+    const-string v0, "https://android-api-cf.sovereign.com"
+
+    const/4 v1, 0x0
+
+    invoke-direct {p0, v0, v1}, Lcom/sovereign/core/networking/origin/ApiOrigin;-><init>(Ljava/lang/String;Luya;)V
+
+    return-void
+.end method

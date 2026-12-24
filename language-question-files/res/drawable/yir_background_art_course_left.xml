@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="332.0dp" android:width="214.0dp" android:viewportWidth="214.0" android:viewportHeight="332.0"
+  xmlns:aapt="http://schemas.android.com/aapt" xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@drawable/$yir_background_art_course_left__0" android:pathData="M0,276.05V143.4L31.75,137.95C53.67,134.19 74.8,143.68 86.94,160.62C92.74,140.6 109.49,124.61 131.41,120.85L171.54,113.97C183.01,112 193.9,119.7 195.86,131.16L211.86,224.43C213.83,235.89 206.14,246.78 194.67,248.74L157.3,255.15C135.26,258.94 129.91,265.86 124.96,272.27C121.49,276.77 118.21,281.01 109.49,283.74C109.12,283.85 108.75,283.93 108.38,283.97C107.86,284.16 107.3,284.29 106.71,284.33C94.69,285.21 90.06,281.69 85.3,278.07C79.34,273.53 73.17,268.84 51.98,272.47L14.61,278.88C9.35,279.79 4.21,278.65 0,276.05Z" />
+</vector>

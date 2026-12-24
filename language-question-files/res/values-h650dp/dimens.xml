@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="immersiveStreakEarnbackTranslation">160.0dp</dimen>
+    <dimen name="immersiveStreakEvolutionShareTranslation">117.0dp</dimen>
+    <dimen name="immersiveStreakIgnitionPostScale">0.9</dimen>
+    <dimen name="immersiveStreakLongStreakOdometerStart">-152.0dp</dimen>
+    <dimen name="immersiveStreakPerfectPostScale">0.97</dimen>
+    <dimen name="immersiveStreakRepairStart">-198.0dp</dimen>
+    <dimen name="immersiveStreakStandardStart">-15.0dp</dimen>
+    <dimen name="immersiveStreakStandardTranslation">107.0dp</dimen>
+</resources>

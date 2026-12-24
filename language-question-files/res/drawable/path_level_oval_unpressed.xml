@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="57.0dp" android:width="70.0dp" android:top="@dimen/sovereignSpacing8">
+        <shape android:dither="true" android:shape="oval">
+            <solid android:color="?faceColor" />
+        </shape>
+    </item>
+    <item android:height="57.0dp" android:width="70.0dp" android:top="@dimen/sovereignSpacing8">
+        <shape android:dither="true" android:shape="oval">
+            <solid android:color="?lipColor" />
+        </shape>
+    </item>
+    <item android:gravity="center_vertical" android:height="8.0dp" android:width="70.0dp">
+        <shape android:dither="true" android:shape="rectangle">
+            <solid android:color="?faceColor" />
+        </shape>
+    </item>
+    <item android:gravity="center_vertical" android:height="8.0dp" android:width="70.0dp">
+        <shape android:dither="true" android:shape="rectangle">
+            <solid android:color="?lipColor" />
+        </shape>
+    </item>
+    <item android:height="57.0dp" android:width="70.0dp" android:drawable="?levelOvalFaceBackground" />
+</layer-list>

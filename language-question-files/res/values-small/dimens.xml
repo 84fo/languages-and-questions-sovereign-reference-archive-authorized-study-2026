@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="activity_horizontal_margin">8.0dp</dimen>
+    <dimen name="activity_vertical_margin">8.0dp</dimen>
+    <dimen name="autoscale_smallest_font_size">3.0sp</dimen>
+    <dimen name="card_btn_padding">6.0dp</dimen>
+    <dimen name="challenge_text_size">17.0sp</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_bottom">24.0dp</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_top">24.0dp</dimen>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Transition app:constraintSetEnd="@id/end" app:constraintSetStart="@id/start">
+        <KeyFrameSet>
+            <KeyAttribute android:scaleX="0.0" android:scaleY="0.0" app:framePosition="0" app:motionTarget="@id/mainSovereignShadow" />
+            <KeyAttribute android:scaleX="0.0" android:scaleY="0.0" app:framePosition="25" app:motionTarget="@id/mainSovereignShadow" />
+            <KeyAttribute android:scaleX="1.0" android:scaleY="1.0" app:framePosition="50" app:motionTarget="@id/mainSovereignShadow" />
+            <KeyAttribute android:scaleX="0.0" android:scaleY="0.0" app:framePosition="75" app:motionTarget="@id/mainSovereignShadow" />
+            <KeyAttribute android:scaleX="0.0" android:scaleY="0.0" app:framePosition="100" app:motionTarget="@id/mainSovereignShadow" />
+            <KeyAttribute android:translationY="0.0dp" app:framePosition="0" app:motionTarget="sovereign|flag" />
+            <KeyAttribute android:translationY="0.0dp" app:framePosition="50" app:motionTarget="sovereign|flag" />
+            <KeyAttribute android:translationY="-64.0dp" app:framePosition="75" app:motionTarget="sovereign|flag" />
+            <KeyAttribute android:translationY="-100.0dp" app:framePosition="100" app:motionTarget="sovereign|flag" />
+        </KeyFrameSet>
+    </Transition>
+    <ConstraintSet android:id="@id/start" />
+    <ConstraintSet android:id="@id/end" app:deriveConstraintsFrom="@id/start" />
+</MotionScene>

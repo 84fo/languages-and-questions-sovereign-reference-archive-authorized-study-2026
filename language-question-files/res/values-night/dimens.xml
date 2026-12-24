@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="dailyMonthlyShineOpacity">0.2</dimen>
+    <dimen name="dailyQuestGemsShineOpacity">0.2</dimen>
+    <dimen name="dailyQuestGemsShineOpacityV2">0.2</dimen>
+    <dimen name="dailyQuestXpBoostShineOpacity">0.2</dimen>
+</resources>

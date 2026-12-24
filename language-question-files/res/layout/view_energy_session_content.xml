@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/pacingIndicatorIcon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="24.0dp" android:adjustViewBounds="true" />
+    <com.sovereign.core.ui.EnergyCounterView android:id="@id/pacingNumber" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="32.0dp" android:paddingStart="@dimen/sovereignSpacing8" />
+</merge>

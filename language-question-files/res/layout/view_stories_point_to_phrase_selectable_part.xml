@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sovereign.core.design.juicy.ui.CardView android:id="@id/storiesPointToPhraseSelectablePartCard" android:padding="0.0dp" android:layout_width="wrap_content" android:layout_marginTop="@dimen/sovereignSpacing4" android:layout_marginBottom="@dimen/sovereignSpacing4" android:layout_marginStart="@dimen/sovereignSpacing4" android:layout_marginEnd="@dimen/sovereignSpacing4" style="@style/ClickableCard"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sovereign.core.text.JuicyTransliterableTextView android:id="@id/storiesPointToPhraseSelectablePartText" android:paddingTop="@dimen/sovereignSpacing12" android:paddingBottom="@dimen/sovereignSpacing12" android:layout_width="wrap_content" style="@style/Paragraph" />
+</com.sovereign.core.design.juicy.ui.CardView>

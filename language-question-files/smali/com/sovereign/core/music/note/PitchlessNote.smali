@@ -1,0 +1,39 @@
+.class public interface abstract Lcom/sovereign/core/music/note/PitchlessNote;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation runtime Lag00;
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/sovereign/core/music/note/PitchlessNote$Note;,
+        Lcom/sovereign/core/music/note/PitchlessNote$Rest;
+    }
+.end annotation
+
+.annotation runtime Lg8l;
+    discriminator = "isRest"
+.end annotation
+
+
+# static fields
+.field public static final Companion:Lcom/sovereign/core/music/note/a;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    sget-object v0, Lcom/sovereign/core/music/note/a;->a:Lcom/sovereign/core/music/note/a;
+
+    sput-object v0, Lcom/sovereign/core/music/note/PitchlessNote;->Companion:Lcom/sovereign/core/music/note/a;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract getDuration()Lcom/sovereign/core/music/note/MusicDuration;
+.end method

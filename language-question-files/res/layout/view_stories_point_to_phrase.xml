@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sovereign.core.design.juicy.ui.JuicyTextView android:id="@id/storiesPointToPhraseQuestion" android:layout_marginBottom="@dimen/sovereignSpacing12" style="@style/H1" />
+    <com.sovereign.core.androidx.view.SovereignFlowLayout android:gravity="center_vertical" android:id="@id/storiesPointToPhrasePartContainer" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.sovereign.core.design.juicy.challenge.SpeakerView android:id="@id/storiesPointToPhraseSpeaker" android:layout_width="35.0dp" android:layout_height="wrap_content" android:paddingEnd="@dimen/sovereignSpacing8" />
+    </com.sovereign.core.androidx.view.SovereignFlowLayout>
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sovereign.core.rive.RiveWrapperView android:id="@id/riveView" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/textGuideline" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintGuide_percent="0.29" />
+    <com.sovereign.core.design.juicy.ui.JuicyTextView android:textSize="@dimen/juicyLength2AndHalfTextSize" android:textStyle="bold" android:textColor="@color/juicyOwl" android:id="@id/streakText" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleX="0.5" android:scaleY="0.5" android:textAlignment="center" android:paddingHorizontal="@dimen/sovereignSpacing8" app:layout_constraintBottom_toBottomOf="@id/textGuideline" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/textGuideline" />
+</merge>

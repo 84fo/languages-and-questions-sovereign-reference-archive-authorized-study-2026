@@ -1,0 +1,72 @@
+.class public final Lcom/unity3d/ads/core/domain/AndroidHandleOpenUrl$invoke$$inlined$filter$1;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lqdf;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/unity3d/ads/core/domain/AndroidHandleOpenUrl;->invoke(Lcom/unity3d/ads/core/data/model/AdObject;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;ZLql8;)Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lqdf;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic $adObject$inlined:Lcom/unity3d/ads/core/data/model/AdObject;
+
+.field final synthetic $this_unsafeTransform$inlined:Lqdf;
+
+
+# direct methods
+.method public constructor <init>(Lqdf;Lcom/unity3d/ads/core/data/model/AdObject;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/unity3d/ads/core/domain/AndroidHandleOpenUrl$invoke$$inlined$filter$1;->$this_unsafeTransform$inlined:Lqdf;
+
+    iput-object p2, p0, Lcom/unity3d/ads/core/domain/AndroidHandleOpenUrl$invoke$$inlined$filter$1;->$adObject$inlined:Lcom/unity3d/ads/core/data/model/AdObject;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public collect(Ltdf;Lql8;)Ljava/lang/Object;
+    .locals 2
+
+    iget-object v0, p0, Lcom/unity3d/ads/core/domain/AndroidHandleOpenUrl$invoke$$inlined$filter$1;->$this_unsafeTransform$inlined:Lqdf;
+
+    new-instance v1, Lcom/unity3d/ads/core/domain/AndroidHandleOpenUrl$invoke$$inlined$filter$1$2;
+
+    iget-object p0, p0, Lcom/unity3d/ads/core/domain/AndroidHandleOpenUrl$invoke$$inlined$filter$1;->$adObject$inlined:Lcom/unity3d/ads/core/data/model/AdObject;
+
+    invoke-direct {v1, p1, p0}, Lcom/unity3d/ads/core/domain/AndroidHandleOpenUrl$invoke$$inlined$filter$1$2;-><init>(Ltdf;Lcom/unity3d/ads/core/data/model/AdObject;)V
+
+    invoke-interface {v0, v1, p2}, Lqdf;->collect(Ltdf;Lql8;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    sget-object p1, Lkotlin/coroutines/intrinsics/CoroutineSingletons;->COROUTINE_SUSPENDED:Lkotlin/coroutines/intrinsics/CoroutineSingletons;
+
+    if-ne p0, p1, :cond_0
+
+    return-object p0
+
+    :cond_0
+    sget-object p0, Lxv80;->a:Lxv80;
+
+    return-object p0
+.end method

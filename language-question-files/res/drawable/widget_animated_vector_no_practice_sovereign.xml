@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector android:drawable="@drawable/widget_animate_sovereign_no_practice"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <target android:name="eyelid_1" android:animation="@animator/widget_sovereign_open_eyes_animation" />
+    <target android:name="eyelid_2" android:animation="@animator/widget_sovereign_close_eyes_animation" />
+    <target android:name="eyelid_3" android:animation="@animator/widget_sovereign_close_eyes_animation" />
+    <target android:name="eyelid_4" android:animation="@animator/widget_sovereign_close_eyes_animation" />
+    <target android:name="eyelid_5" android:animation="@animator/widget_sovereign_close_eyes_animation" />
+</animated-vector>

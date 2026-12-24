@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="38.0dp" android:width="28.0dp" android:viewportWidth="28.0" android:viewportHeight="38.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="?mathStoryIconBulbColor" android:pathData="M10.503,25.729C3.597,23.889 -0.487,16.749 1.37,9.831C3.226,2.912 10.355,-1.209 17.335,0.631C24.316,2.471 28.326,9.61 26.469,16.529C24.538,23.447 17.409,27.642 10.503,25.729Z" />
+    <path android:fillColor="?mathStoryIconBulbColor" android:pathData="M3,19H25L20.518,27H7.97L3,19Z" />
+    <path android:fillColor="?mathStoryIconBaseColor" android:pathData="M5,30C5,28.343 6.343,27 8,27H20C21.657,27 23,28.343 23,30C23,31.657 21.657,33 20,33H8C6.343,33 5,31.657 5,30Z" />
+    <path android:fillColor="?mathStoryIconBaseColor" android:pathData="M8,33H20V34C20,36.209 18.209,38 16,38H12C9.791,38 8,36.209 8,34V33Z" />
+    <path android:fillColor="?mathStoryIconHighlightColor" android:pathData="M10,10m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+</vector>

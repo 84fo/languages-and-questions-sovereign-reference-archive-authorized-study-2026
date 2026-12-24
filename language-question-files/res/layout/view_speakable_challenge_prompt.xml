@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sovereign.core.design.juicy.ui.JuicyTextView android:id="@id/hintablePrompt" android:clipToPadding="false" android:layout_width="wrap_content" android:lineSpacingExtra="@dimen/sovereignSpacing16" android:lineSpacingMultiplier="1.0" app:layout_constrainedWidth="true" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:trimViewSize="true" style="@style/HintedText" />
+    <com.sovereign.session.challenges.SpeakerCardView android:id="@id/nonCharacterSpeakerView" android:visibility="gone" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/SpeakerButton" />
+    <com.sovereign.core.design.juicy.challenge.SpeakerView android:id="@id/characterSpeakerView" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.sovereign.session.challenges.hintabletext.TextWrapConstraintHelper android:id="@id/textWrapConstraintHelper" android:layout_width="0.0dp" android:layout_height="0.0dp" app:constraint_referenced_ids="hintablePrompt,nonCharacterSpeakerView,characterSpeakerView" />
+</merge>

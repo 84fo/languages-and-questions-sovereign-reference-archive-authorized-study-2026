@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="381.0dp" android:width="300.0dp" android:viewportWidth="300.0" android:viewportHeight="381.0"
+  xmlns:aapt="http://schemas.android.com/aapt" xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <clip-path android:pathData="M0,0h300v381h-300z" />
+        <path android:fillColor="@drawable/$year_in_review_tsl_share_card_background__0" android:pathData="M0,0h300v381h-300z" />
+        <path android:fillColor="#fefdfe" android:pathData="M240.53,151.19L242.82,157.02L247.93,158.87C248.45,159.06 248.68,159.54 248.44,159.95C248.33,160.13 248.15,160.27 247.93,160.36L242.82,162.2L240.53,168.04C240.36,168.47 239.77,168.71 239.23,168.57C238.9,168.49 238.64,168.29 238.54,168.04L236.24,162.2L231.14,160.36C230.62,160.17 230.39,159.68 230.63,159.27C230.73,159.09 230.91,158.95 231.14,158.87L236.24,157.02L238.54,151.19C238.71,150.76 239.29,150.51 239.84,150.65C240.17,150.73 240.43,150.93 240.53,151.19Z" android:fillType="evenOdd" />
+        <path android:fillColor="#ffffff" android:pathData="M27.47,277.47m-3.47,0a3.47,3.47 0,1 1,6.95 0a3.47,3.47 0,1 1,-6.95 0" android:strokeAlpha="0.6" android:fillAlpha="0.6" />
+        <path android:fillColor="#ffffff" android:pathData="M265.04,178.13C264.31,177.39 264.31,176.2 265.04,175.47L268.43,172.08C269.17,171.34 270.36,171.34 271.09,172.08L274.48,175.47C275.22,176.2 275.22,177.39 274.48,178.13L271.09,181.52C270.36,182.26 269.17,182.26 268.43,181.52L265.04,178.13Z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+    </group>
+</vector>

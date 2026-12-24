@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/cardIcon" android:layout_width="40.0dp" android:layout_height="@dimen/juicyLength2AndQuarter" android:src="@drawable/cards_letter" android:layout_marginStart="@dimen/sovereignSpacing16" app:layout_constraintEnd_toStartOf="@id/grammarSectionHeader" app:layout_constraintStart_toStartOf="parent" />
+    <com.sovereign.core.design.juicy.ui.JuicyTextView android:textColor="@color/juicyEel" android:id="@id/grammarSectionHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/grammar_concepts" android:layout_marginStart="@dimen/sovereignSpacing12" app:layout_constraintStart_toEndOf="@id/cardIcon" style="@style/H1" />
+    <com.sovereign.home.path.SectionOverviewGrammarConceptsView android:id="@id/grammarConcepts" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="@dimen/sovereignSpacing16" app:layout_constraintTop_toBottomOf="@id/grammarSectionHeader" />
+</merge>

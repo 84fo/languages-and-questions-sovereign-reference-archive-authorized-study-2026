@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/juicySnow" android:padding="@dimen/sovereignSpacing16" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sovereign.core.design.juicy.ui.JuicyTextView android:gravity="center_horizontal" android:id="@id/title" android:layout_width="match_parent" style="@style/H1" />
+    <com.sovereign.core.design.juicy.ui.JuicyTextInput android:id="@id/lesson" android:layout_width="match_parent" android:layout_marginTop="@dimen/sovereignSpacing16" android:hint="@string/session_override_lesson_hint" android:inputType="number" style="@style/OutlineInput" />
+    <com.sovereign.core.design.juicy.ui.JuicyButton android:id="@id/startOverride" android:layout_width="match_parent" android:layout_marginTop="@dimen/sovereignSpacing16" android:text="@string/session_override_start" android:textAllCaps="true" style="@style/SolidButton" />
+    <com.sovereign.core.design.juicy.ui.JuicyButton android:id="@id/startNext" android:layout_width="match_parent" android:layout_marginTop="@dimen/sovereignSpacing16" android:text="@string/session_override_start_next" android:textAllCaps="true" style="@style/OutlineButton" />
+    <com.sovereign.core.design.juicy.ui.JuicyButton android:id="@id/cancel" android:layout_width="match_parent" android:layout_marginTop="@dimen/sovereignSpacing16" android:text="@string/action_cancel" android:textAllCaps="true" style="@style/TransparentButton" />
+</LinearLayout>

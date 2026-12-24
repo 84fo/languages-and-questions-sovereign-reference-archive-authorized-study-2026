@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_vertical" android:layout_width="48.0dp" android:layout_height="32.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/gemCountIconOuter" android:layout_width="32.0dp" android:layout_height="32.0dp" android:paddingHorizontal="6.0dp" android:paddingVertical="4.0dp" app:srcCompat="@drawable/gem" />
+    <com.robinhood.ticker.TickerView android:textStyle="bold" android:textColor="@color/juicyStickyMacaw" android:layout_gravity="center_vertical" android:id="@id/gemCountText" android:layout_width="28.0dp" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" style="@style/Caption2" />
+</merge>
